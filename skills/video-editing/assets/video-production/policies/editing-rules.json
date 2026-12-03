@@ -1,0 +1,3049 @@
+{
+  "schemaVersion": 2,
+  "sources": [
+    {
+      "path": "references/enforced-execution.md",
+      "sha256": "3c601e7a7c4725f14511332e7c7a3ead17deb31d543d2a472e43a6fd08f5731a"
+    },
+    {
+      "path": "references/artifact-preservation.md",
+      "sha256": "bbd661c7beae8140857ef0ae131293a252ae45eece10d4c7640f1e8fe670bdf5"
+    },
+    {
+      "path": "references/background-and-type-review.md",
+      "sha256": "1171509986994eefacddba71528a01f431e8fac77504330f732d08a2df9dd52c"
+    },
+    {
+      "path": "references/beat-sheet.md",
+      "sha256": "6e4c244caa04c871378e825f8cf49a4dff076861660f7824734a8803868d6a9e"
+    },
+    {
+      "path": "references/caption-safe-zone.md",
+      "sha256": "23e8c68b65e56bb1dea5b677f9b103f6da587ebba638b683320fae2cf8882ccc"
+    },
+    {
+      "path": "references/editing-state-machine.md",
+      "sha256": "5250e8b253757de623b0dc86d8b6827b244afef972418d69f071a035e010109c"
+    },
+    {
+      "path": "references/editing-workflow.md",
+      "sha256": "9fcc416c7aa99d949db7778e920a99cba494b02403cbc152f90fa8bc2df27552"
+    },
+    {
+      "path": "references/editorial-decisions.md",
+      "sha256": "5095dc7aa1ce9381f2e72f967ab24807af5876b20ab3eb065e683e37f8316fb3"
+    },
+    {
+      "path": "references/editorial-execution.md",
+      "sha256": "9e6f07952c799e473236987a5144d5839f69e93268898802f3e1c58678745156"
+    },
+    {
+      "path": "references/editorial-methods.md",
+      "sha256": "bfbc9f81ace3b65cf7e24031953e7542da053411fbdcb15c0a04301dc3b5e356"
+    },
+    {
+      "path": "references/emotion-and-sound.md",
+      "sha256": "f84e418f78a7f497e7be8e8d41cadc8c5463d1268db6e69aa12b8b525739494c"
+    },
+    {
+      "path": "references/execution-conditions.md",
+      "sha256": "b5c2dd539d3e01fac7009983fa85a341fc2f7a012b5fe3b166f0bc16cab58ba9"
+    },
+    {
+      "path": "references/execution-obligations.md",
+      "sha256": "6c001f0c30d754c54fdb72e49a740b2ddcdf4d56d1714b035bcb6a2c344fbc00"
+    },
+    {
+      "path": "references/feedback-transfer.md",
+      "sha256": "c02591363f64ac4e895d5266ea5471624011497f8773b3baaf6f928d74d3adec"
+    },
+    {
+      "path": "references/maintenance.md",
+      "sha256": "d92a145be7e2f4d1064f9e64947cac02639d33b0497a0d740dd0ec50e2874617"
+    },
+    {
+      "path": "references/motion-variety.md",
+      "sha256": "749ae8240a9dc55660bfdb5c1dbf9d9659d2f1af9a61d2cef1b153b1457296b3"
+    },
+    {
+      "path": "references/native-library-contract.md",
+      "sha256": "c8bbcfa088c9d44fa2e7a4e64de8d0978d4a0816a0de619f8f48cf93a7e70047"
+    },
+    {
+      "path": "references/native-render-quality.md",
+      "sha256": "9ef4f95703ec6222603fd8d9edf05233bde469972d58487f73e4a10580c5ee8b"
+    },
+    {
+      "path": "references/native-selection.md",
+      "sha256": "c93e3e63c4fc41c9058afb818d1579ba44ba135398f178cb912df62b48f4aeea"
+    },
+    {
+      "path": "references/panel-first-method.md",
+      "sha256": "02eaaec659abc07944ca62cb4e1624a9b9e4c30de8b887b52fa0006f918eb1d3"
+    },
+    {
+      "path": "references/pilot-feedback.md",
+      "sha256": "c4771516d76aa7aab2711d6ef5578363c36edcbf9bf0cc44af617088f990f9f1"
+    },
+    {
+      "path": "references/preproduction.md",
+      "sha256": "6fe6d557eaf138f0eb5aaa46bfd00ce9eb200978d413ef65bb83eb1cff6afa26"
+    },
+    {
+      "path": "references/quality.md",
+      "sha256": "0e5f5438746f28fec2935ac526e0a904b7feb143cd045ad2ffd5be85a9530ef2"
+    },
+    {
+      "path": "references/semantic-segments.md",
+      "sha256": "b5a7f644fa144386306630717dd52de1c154c2fe6aef52d8c29ab781cbab454c"
+    },
+    {
+      "path": "references/sound-and-delivery.md",
+      "sha256": "a344bcb72e730c0f974187d200ee5d33974ba4933e7e8be1a52e5dd77756dca7"
+    },
+    {
+      "path": "references/sound-decisions.md",
+      "sha256": "1f59c25e63e8a9e16b2e5702b314edca863a963f846114120fab964adcd37443"
+    },
+    {
+      "path": "references/sound-judgment.md",
+      "sha256": "cfe20714f9b6f4732e5831633144f0adbd36edf319df98adba28a0e88be67c8f"
+    },
+    {
+      "path": "references/sound-mix-execution.md",
+      "sha256": "d2391ced5c0288cf8c974af8d49d7a601a62816c6b399ac088921fc1c3e26bb2"
+    },
+    {
+      "path": "references/style-implementation.md",
+      "sha256": "f1259a06846c87f707b6894a17a963bdb6976315f263bfdf0042191aa0a4ca61"
+    },
+    {
+      "path": "references/style-isolation.md",
+      "sha256": "4346d47c2aff5db6c8b9f7e2c26dfe7c3603275d331a8e8b6bf598b3a3ab7ef0"
+    },
+    {
+      "path": "references/style-pack.md",
+      "sha256": "4582c5cd3e70605009364525f566d64b7cbf3daef59b4c6970fe0580bc271d68"
+    },
+    {
+      "path": "installed-skill-entrypoint",
+      "sha256": "474779dd08ff3776fcb816faabe4220872f647bf6f5313e8f55699dd1e87b478",
+      "embeddedText": "---\nname: video-editing\ndescription: 使用指定的已登记风格剪辑或修订新视频，共用内容判断、动效与音效库、渲染混音和验收；允许本期风格微调。需要从新参考建立风格时先使用 video-style-extraction。\n---\n\n# 统一剪辑：指定风格，按内容编排\n\n负责新视频与修片。风格包是可覆盖的表现偏好；内容目标、关系与材料身份仍需本期判断。不得将某风格的认可视为当前成片认可。用户当次范围、素材与交付要求优先。\n\n## 入口和依赖\n\n使用 `scripts/production.py styles` 查看准确风格ID，`check --style <id>`核查资源。准确登记以styles命令为准。加载所选profile的designIdentity及设计参考，实际查看其原HTML面板、真实背景、角色字体、人物/资料实景和动态阶段；只有色板与字体路径不构成风格恢复。只加载所选风格，其余包不是默认候选皮肤。用户指定其一就加载该包，不重做风格发现；名称未知或要求新参考时交给同级 `video-style-extraction`。未指定风格时先按当前会话明确选择，不擅自默认XIXI。\n\n唯一共享底座：技能根同级 `.shared/video-production/`。选组前完整读其 [选型执行方法](assets/video-production/references/native-selection.md)、[编排与修订](assets/video-production/references/editorial-decisions.md)、[风格隔离](assets/video-production/references/style-isolation.md)，再读 [统一工作流](assets/video-production/references/editing-workflow.md)、[风格包合同](assets/video-production/references/style-pack.md)、[原生调用合同](assets/video-production/references/native-library-contract.md)。共同方法在 `.shared/editorial-methods/`，按工程冻结副本读CONTINUATION、workflow/invariants和当前所需M1–M8。源库只读。分别安装的两个入口按同一套运行规则工作。\n\n## 创建、继续与局部覆盖\n\n创建独立实例：\n\n    python scripts/production.py init --style <id> --source <新原片> --run <独立目录> --scope full\n\n用户只要样段时改 `--scope pilot --seconds <实际范围>`；修片用revision并在计划标明范围。明确整片授权不因风格默认30秒而停下。初始化仅保存原输入、风格／方法／底座版本、资源绑定和声音简报，不自动完成剪辑。\n\n继续现有工程用 `resume --run <目录>`，读取该工程的style、方法与production-runtime快照，不把最新版风格覆盖旧片。旧格式工程先检查其已有记录，迁移方案及版本写入独立目录，原片不动。\n\n`--overrides <JSON>`只改变本期roles、visualTokens和editingPreferences；不得借覆盖伪造认可或变更工具路径。不写回共享风格。要永久修改风格时由明确风格维护任务更新版本。\n\n## 方法必须进入执行\n\n**所有剪辑要求按[执行条件总表](assets/video-production/references/execution-conditions.md)进入制作关卡，而不是仅阅读建议。** 每条必须映射到当前阶段的真实计划/输入/样片/编码证据或有理由的不适用；制作前缺失不得开做，实际调用不符不得渲染/混音，失败回到责任阶段。优先寻找本地素材或者用户提供的素材，并且再用MG／SVG辅助原生基础动效；不是找不到素材才准使用MG/SVG。新工程使用执行合同v2和冻结的逐条规则书；执行合同只允许规定的当前文件/JSON节点，不接收任意证据。每条方法规则绑定负责状态和实际阶段观察；缺项不得推进。具体接口与字段见[强约束执行协议](assets/video-production/references/enforced-execution.md)。\n\n开工先读[语义分段与禁止循环](assets/video-production/references/semantic-segments.md)。先理解全片，但按约一分钟、语义自然闭合的段落逐段精剪、内部验收、编码，最后拼接；跨段共用已用动效账。禁止轮换前段动效序列，禁止独立任务重复画面/字幕组、同机制或同轮廓；仅真实章节切换等导航动效可例外，旧文档的泛化“有必要性即可重复”不再放行。优先寻找本地素材或者用户提供的素材，并且再用有表达职责的MG／SVG辅助原生基础动效，进入其支持槽；不以素材不足作为使用MG/SVG的前提。画面/字幕/音效/音乐必须随当前口播意义、情绪、作用与真实词点编排。preflight在制作前核当前语义段、跨段复用及素材决策，不能先循环制作再补理由。\n\n**先按方法形成完整方案，再制作，不能先做后补表。** 开工先读共享[前置制作](assets/video-production/references/preproduction.md)：在现有 selection-plan 的每个真实句群中一起落实语义/情绪、原生画面、字幕、声音和音乐；sound-decisions 用 beatIds 接到同一计划。先完成本片人声/代表主声与持续辅声校准，再运行 `production.py preflight --run <工程>`。计划存在缺项时只做材料准备/候选查看/声音校准，不启动整段原生制作和混音。声音请求用 `compile-sound` 从当前计划生成，画面实际 job 必须绑定该句群 renderInput；不临时另写一套声点和布局。质量检查负责发现执行偏差，不代替前置剪辑判断。局部改动只重做受影响计划与证据，已确认且未变的内容按精确复用收据继承。\n\n**必须按[制作状态机](assets/video-production/references/editing-state-machine.md)推进**：全文与风格/当次反馈冻结后，对实际句群依次完成分析→真实候选比较→词点编排→内部样段复查→正式编码→表达复查→可交付。每次推进用共享 `scripts/editing_state.py` 绑定实际证据与ruleObservations；失败退回负责环节，改动使受影响下游证据失效。未经对应状态不开始正式制作或交付，不能先选熟悉动效再倒填理由。内部样段是内部检查，不增加用户审批；已认可且确实未改的片段按精确复用收据继承，不重渲染/重逐帧检查。程序只核顺序、证据身份和明确失败，不认证情绪/审美；观察必须来自真实样片与当前编码。\n\n新剪辑与重剪先读共享 [执行义务](assets/video-production/references/execution-obligations.md)。不能把读过方法、字段通过或实际调用过原生组当作方法已落实。逐项把用户明确画面要求和本期显著表达机会写入 selection-plan.expressionObligations；交付复查必须核当前编码、绘制链及人声优先测量。检查失败就在授权范围内修正，不新增用户审批停顿，不用待审绕过。旧工程保持快照；明确修订时在独立版本记录升级。\n\n## 跨风格复核\n\n开始排案时读[跨风格的句群判断与导出复核](assets/video-production/references/editorial-regression.md)。把本句应记住的原话、并列词点与原件阅读目标接入已有 beat。修片扩展到全片同类事件，保留指定例外。高清派生版逐份运行 compare-export 并在 review-render 核对当前母版与输出；参考文档给出字段和可运行命令。\n\n## 本期剪辑\n\n同片续剪、样片反馈学习或分段测试时，先读 [反馈迁移](assets/video-production/references/feedback-transfer.md)，按工作区 `剪辑任务/接续索引.json` 的原片身份恢复认可版本、当片设置及待改项。下一段必须把适用方法映射到新的句群和当前编码证据，不复制前段组序列/时码；写入skill只算接入，后段实剪后才能报告迁移验证。用户暂不剪片时仅保存接续，不启动渲染。\n\n完整落实 [剪辑判断到编码的执行闭环](assets/video-production/references/editorial-execution.md)。尤其按观看任务选择状态变化，比较真实候选，区分入场过程/稳定阅读，逐项回应本期用户已指出的问题。原生调用或计划字段通过都不证明表达成立。\n\n初始化后先完成本期 `analysis/style-review.json` 和 `selection-plan.json`，允许句群简记。所选风格的整体设计基准、后续角色级修订与本期覆盖分别记录，不以最新主字幕截图覆盖所有字体/构图。不复制旧案例台词或组序列，也不因排除案例而丢失原风格面板的设计证据。\n\n执行资源路径用 `analysis/style-resolved.json`，不要按当前工作目录猜包内相对路径。用户确认的角色字面颜色优先锁定，不能为处理浅背景静默换黑字；先处理允许的阴影、阅读面或原生构图。仅在用户允许背景适配的角色中，按surfaceColors与真实背景成对选择，用共享 `role_surface.py` 检查实际字形区域。主字幕的明确外观约定与其他角色分开处理。\n\n\n1. 探测并完整理解原声／文案，校正否定数字单位，建立源时间到剪后映射。划句群，写观看任务、真实关系、上下文和情绪，不按每行字幕起镜。\n2. 给每个句群写前状态→变化→读稳／恢复与观看任务，比较素材、人物、文字和声音的职责与不新增候选。用当前风格的材质、字级、运动和声音偏好筛选，不能反过来用固定布局改内容。简单句群可简记。\n3. 按表达任务在单独画面动效、单独辅助字幕动效、两者搭配、原景/停留之间选择；不强制每句联合选型或配齐两类，不设数量/比例，也不按固定句型触发。不要默认只查画面组；是否深入比较另一类，取决于当前表达收益、可行替代和段落惯性。组合要有各自贡献与阅读主次；单用/留白可简记并复用已有理由，详见共享native-selection的取舍方法。\n\n   查询共享正式及补充目录，按完整选型方法比较真实样片与合同，积极设计画面组和辅助字效的职责配合。显著任务、阅读接管和重复机制不能只写“轻盈克制/统一风格”就定案；比较实际替代与留白，并说明关系、容量、时钟、人物/媒体和风格的优劣。\n\n   按来源UID解析真实入口、合同和输入；核媒体类型、数量、人物几何、时钟／出口、高清与边缘能力。所有风格可选同一全库，不固化组序列或ID白名单。原生组拥有全局布局／人物／容器与运动；作者素材只进入真实支持槽。\n4. 先保留竖版口播已约定的独立读区，读 [主字幕位置与安全](assets/video-production/references/caption-safe-zone.md) 及本期caption-placement.json。当前9:16参考目标字顶约71.46%画高，1080×1920约1372，读区约1356–1460；只迁移位置，不继承其他风格字体。资料/人物围绕读区安排，空间不足用原生参数、材料留白或换机制，不能把主字幕下推到平台UI区。\n\n   按本期真实词钟安排入、落、读、退和相邻交接。允许人物主导、资料主导、短时无人像或稳定原景。主字幕固定且自然字形，位置／隐藏接管按style与当前任务；重要语言不丢，所有字按真实墨迹及UI检查。\n\n   **字幕动效不得擅自上置**：只有原生完整动效组本身设计在顶部的字幕动效可以保留顶部位置；其他字幕动效不准放到顶部，不能为给人物或资料腾空间而把中部／下部字效移到头顶，也不能通过整体平移、裁切或缩放观察画布伪装成原生顶部设计。先核原生样片／合同和实际字层位置，再在其原有位置关系内编排；空间不足换组或调整人物／资料。此规则约束动效字幕，不把固定主口播字幕连带改位。详见共享caption-safe-zone。\n\n   安全区覆盖辅助标题、章节和槽内图字；原生局部坐标须核最终合成后的墨迹。已知稳定阅读越界先修复；有意入退场仅凭实际编码、原生时钟及界内读稳证据逐项解释，见caption-safe-zone。不能把“待审”或未完成全字清单当作放过已知问题的理由。\n5. 配声前完整读 [声音判断](assets/video-production/references/sound-judgment.md)、[情绪与音画联动](assets/video-production/references/emotion-and-sound.md)、[声音执行与交付](assets/video-production/references/sound-and-delivery.md)。显著情绪要记录当前状态/变化/恢复及采用或克制理由；不能所有情绪只靠静态主字幕或用“风格轻盈”一概留白。使用共享sound工具比较主语义／情绪与辅动作、持续／尾音、留白理由；不继承旧曲目、增益、数量或时点。显著机会需主动判断，不能等用户逐词提醒。混音执行 [声体与遮蔽检查](assets/video-production/references/sound-mix-execution.md)，逐源校准后用 `tool sound-mix` 核真实分轨；不套全片统一低增益，风格轻盈不等于主声消失。动作删除就检查并移除对应旧声音。\n6. **强制禁止循环和独立重复**：画面与辅助字幕分别按真实独立出场检查同UID、同机制和同轮廓。仅真实章节导航可凭边界证据重复；“同对象比较、不同任务、换素材、统一风格、写必要性”都不豁免。未中断的同实例同任务连续状态是一次出场；精确保留认可片按继承收据核验。排案、实际调用后和交付共用同一判定。\n\n   在现有beat-sheet、sound-decisions、motion-usage、text-safe-zone记录理由和实际收据。先运行 `validate-edit-plan --run <工程>`，处理风格/读区/缺决策记录问题，再做本期原生样段。该工具检查当前证据和字段，不代替真实选型判断。用共享渲染／混音／检查工具落实，不用“套了风格”冒称实际原生调用。真实编码阶段、邻镜、解码、音画同步与直接视听范围分别记录。\n\n用户要求改词、替字、隐藏某个词或调整其发音时，先按[逐词修订与导出核对](references/word-revision.md)定位画面字幕、口播主字幕、素材原字与声音，逐处登记允许改动的字符和轨道。运行 scripts/check_word_edit.py 对照完整句及受保护层，再对每个正式导出逐项核实画面和音轨。\n\n## 样片集中反馈\n\n样片交付默认用[可编辑样片审核流程](assets/video-production/references/pilot-feedback.md)：同时间线无字底片＋真实字体轨道供角色字号、加粗/斜体、阴影、描边和字距预览，支持全局与本段样式覆盖；指定时间段的真实画面/字幕组搭配及库原样预览，本段/整体意见整批保存。不能放大烘焙视频冒充改字体，不能把选组/保存说成已重渲染。用户明确不要此页时遵从。\n\n继续修片先读工程 `feedback/latest.json`，用共享 `feedback-plan` 建逐项落实账，在独立修订统一执行与核验，不要求用户重述全部意见。当前片覆盖、长期风格候选和通用判断分别维护；认可范围明确后发布适用的风格新版本，旧片时间表与组顺序不成为配方。审核工具扩展不替换当前工程的冻结渲染快照。\n\n## 工具入口\n\n每段完成后运行complete-segment封存真实编码、ready状态、最终检查和实际动效账；后段使用新独立实例及前段完成收据，不能回写前段计划造成证据失效。全片最后运行assembly-preflight核完整有序收据链，之后按原生/编码合同拼接并检查接缝。\n\n每次最终编码之后运行 `scripts/production.py review-render --run <工程>`。编码、语义观察、全部字层、实际动效区间和实际混音须关联当前输出；未知/缺项留在报告。统一encode在可识别工程内自动写这份复查，package-run默认重查，显式待审包用--pending-review并保留缺项。它不新增用户审批或强制逐镜确认，也不认证审美通过。\n\n运行 `scripts/production.py --help`。`validate-edit-plan`核本期风格查看记录、候选依据、表意职责、角色保护和主字幕位置；caption-audit仍负责实际全帧墨迹检查。`native-inspect --uid <source:id>`读取真实目录路由；`render-native`对已读合同且准备好的商业库job调用真实adapter。其他来源须按合同的实际脚本／函数执行，不能猜统一命令。`mix`调用同一原生SFX混音器；完整人声／音乐／FX混合按本期PCM分轨及实际源合同完成。\n\n`tool`转发audit-native、check-resources、build-panel、validate-panel、caption-audit（显式传当前边界）、motion-audit、sound、sfx、manifest、package-run，以及feedback-panel／feedback-server／feedback-plan。先查看对应帮助；初始化／静态核验不认证任意输入自动剪辑成功。\n\n具体读 [共用品质](assets/video-production/references/quality.md)、[高清](assets/video-production/references/native-render-quality.md)、[句群记录](assets/video-production/references/beat-sheet.md)、[声音记录](assets/video-production/references/sound-decisions.md)。不同风格共享精度、alpha、混音、编码与QA；profile只描述表现差异。\n\n交付按用户本期范围；已授权整片在内部必要样段检查后继续。要求先审样段则等待该范围反馈。不额外加素材／字体逐项审批。只改skill的请求不启动剪片。报告HTML，用户明确不要HTML成片页则遵循。未连续看或直接听要说明。此入口不授权发布或发消息。\n\n后续更新按[分层维护](assets/video-production/references/maintenance.md)处理：通用方法、风格、制作工具各维护一处，旧入口不再积累重复实现。\n\n## 公开版安装\n\n解压后保留本 Skill 目录及 assets 内的制作底座，先按 [安装说明](references/public-install.md) 配置你自己的风格、动效与声音。\n"
+    }
+  ],
+  "rules": [
+    {
+      "id": "enforced-execution-116e8f05e216",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 5,
+      "text": "新工程冻结底座1.4.0、所选风格和共同方法。旧成片、旧运行快照、源引擎不改。当前只修skill不启动剪片。用户整片授权不新增逐段审批。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-453b5d11411a",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 7,
+      "text": "1. init按原片SHA查工作区剪辑任务/接续索引.json并核continuation真实原片身份，自动写feedback-discovery/feedback-memory。索引声明hash过期时读取当前真实文件并绑定其hash，原片身份不符或文件丢失阻断。续剪不得靠不写feedbackTransferRequired跳过。反馈改变后refresh-feedback并重新判断受影响句群；不将自动导入等同已落实。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-3fce21165a36",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 8,
+      "text": "2. 先理解全文、转录校正、论证情绪路径、观看任务及语义边界。analysis/source-probe.json有sourceSha256、streams、timeMapping、transcript(path/sha256)。本片倍速/音高来自授权，1.1只属本片，不变成别片默认。当前source-probe和voiceBrief必须同源。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-657691c1f852",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 9,
+      "text": "3. 首段selection-plan.segmentExecution声明完整语义段列表（id/beatIds/semanticBoundaryReason/timelineRange/status），范围连续；只有当前active。每段约一分钟但允许自然语义边界，不硬切。当前durationSeconds为本段长度，词点及编码用本段局部时钟，全局位置由timelineRange保存。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-971178ff08ec",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 10,
+      "text": "4. 仅当前段beats准备完整分析、候选、编舞、声乐方案；未来段可只保留全文提纲。guard和validate-edit-plan只核当前段，声音机会/编译/混音不得跨段。新段必须独立实例；前段ready后complete-segment生成不可覆写收据，下一实例的segments前项引用completionReceipt。前段不能只写complete；真实output/review/usage/state/plan及递归前驱都核身份，动效账直接从这些收据的实际usage生成。最后assembly-preflight核所有收据有序完整后拼接，仅复查新接缝。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-55ef273c9d67",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 11,
+      "text": "5. analysis/execution-contract.json由execution-contract命令生成，12类职责只能引用SPECS规定的规范路径和JSON节点，failureReturn由程序决定。不是人工任意application+文件。材料/声乐/原生输入变更后重建受影响合同；状态机改变本身不会使合同假过期。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-eb457cab20f1",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 12,
+      "text": "6. preflight成功后才正式原生制作/混音。实际job的UID、路径、SHA必须是当前段的选择，音效请求由compile-sound从当前sound-decisions派生。encode核当前段状态、方案和输入时长；其他来源后端执行前同样调用guard和preproduction.require，真实调用收据绑定当前输入及注册源码，不用自绘全屏替代。独立素材、候选预览、slotProbe和代表声校准可提前，它们不能宣称正式制作已完成。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-9f271bc8f30c",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 16,
+      "text": "policies/editing-rules.json覆盖全部共享剪辑方法段落，逐条保留原文、出处、行号、phase与failureReturn；它随底座冻结，引用的方法变化即失效。原方法全文仍为选型/编舞/声音判断依据，不以大类替代细则。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-4122b9682724",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 18,
+      "text": "advance在analyzed/compared/choreographed/pilot_checked/reviewed阶段需ruleObservations:[{ruleIds:[...],result:pass|not-applicable,observed,evidence:{path,sha256},notApplicableReason?}]。同一观察可覆盖同一来源中确实一起检验的相关规则；不得跨不同方法文件一笔带过。观察应具体到本句与当前样片，不得复制通用“已遵守”。不适用须有本句不适用理由；用户明确要求不得用不适用撤销，除非有当前用户变更依据。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-4cb0b5ea400e",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 20,
+      "text": "证据来源由阶段限定：分析使用当前转录/源探测/授权；比较使用真实候选预览和原生合同；编排使用当前词点、实际job、声乐和字幕位置方案；内部检查使用真实样片截图和校准测量；编码复查使用当前编码登记的帧、混音、绘制链、播放器及反馈证据。任意无关文件、未来样片、旧输出不放行。程序能核来源和完整性，不能识别不诚实观察；必须实际查看，不能声称自动保证审美。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-cf4b88980194",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 24,
+      "text": "每句materialDecision含strategy、reason、searchRoots、searchEvidence(path/sha256)、sources及auxiliaryPlan。搜索证据含roots/queries/results（允许真实空结果）。优先寻找本地素材或者用户提供的素材，并且再用MG/SVG辅助原生基础动效；auxiliaryPlan必须决定use或hold并说明表达职责，不要求每句堆装饰。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-bd38f8814e6c",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 26,
+      "text": "nativeChoices.mediaBindings逐项含source(path/sha256)、inputPointer、nativeSlot、mediaType、contract(path/sha256)、slotProbe(path/sha256)。contract必须是目录为该UID登记的原生合同；槽名必须存在target.media_slots/current.media_slots/parameterProfiles.slotOwnership，或contractSlotPointer精确指向合同中的同名槽声明；输入路径必须在这个真实槽下，不能metadata/notes。商业组用/config/media/<slot>/path等真实格式，其他组按原生slotPath（例如visual.document）保留。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-ec5f9d08190f",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 28,
+      "text": "slotProbe核同UID/同槽/同媒体类型/同inputPointer，引用input/output/nativeReceipt/consumerSource（真实源引擎内文件）、frameNumbers/consumedPointers/observed。输入须与当前job一致；图片不冒充视频，SVG不冒充原组未支持的格式。原生槽能力不明时先做独立试调用并查源，不填不存在槽名通过。最终实际收据仍须对应当前job；slotProbe不能代替正式片段的编码检查。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-aa6c46dd3ab5",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 32,
+      "text": "新增检查统一返回failureReturn。生产require失败自动删除当前受影响句群从责任阶段往后的门禁，保留历史并登记issues；缺分析/反馈回analyzed、选组/材料/重复回compared、词点/声音/job回choreographed、内部质量回pilot_checked。后续guard拒绝继续，修复后通过真实复核才能清理blocker，已失效阶段仍须重做。advance自身失败也记录责任阶段，不能凭手写状态跳步。最终review失败退回并保留问题，不以pending-review放行。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-219c7cc0f9ca",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 34,
+      "text": "原始认可且未变片段只用inherit核认可证据和packet-copy/decoded-hash精确范围。exactApprovedReuse布尔字段禁用。静态主字幕不做动效；非原生顶部设计的字效不得上移，逐层nativePosition/finalPosition及原生顶部证据都必填。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-5fc832a06cf1",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 36,
+      "text": "声音保留语义、情绪、运动三轴与主辅/持续/尾音/留白理由；当前人声校准、声体/音乐遮蔽、原生事件时点时长、音乐候选与实际PCM必须过既有专用检查。高清看峰值显示像素、源采样、字体/蒙版/alpha及当前编码；不以1080容器或高码率替代。交付仍核真实播放跳转和新接缝；未直接听/未连续看如实单列，不伪造。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-71f1bcf11c8f",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 39,
+      "text": "同一语义段的程序性规则可集中写一次阶段观察集；各句群用ruleObservationSet:{path,pointer,sha256}引用该阶段JSON子节点，节点必须带当前segmentId、完整active beatIds和ruleObservations。后续阶段用不同JSON节点，避免新增后段观察使已核验阶段失效。分析/候选/词点/构图/声乐仍逐句群实际决定；集中观察不能撤销这些既有字段和真实样片条件，不重复抄写整套规则文本。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-7caa58c77709",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 41,
+      "text": "init还会把入口规则、当前风格designIdentity和冻结共同方法中的判断要求合成analysis/project-rule-book.json；运行过程中不能通过删项目规则书只用公共大类。以本工程规则书的实际数量和来源为准，不把某次统计数冻结为目标。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-28b5ca28730c",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 43,
+      "text": "下一段使用init --previous-segment <前段segment-complete.json> --run <新独立实例>及同一原片/风格。入口自动核前段收据并推进下一active、继承已封存前驱，不能手动清空前段动效账。未来beatIds只是范围声明，完整分析和实际配置只编写当前段。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "enforced-execution-2671fd789231",
+      "phase": "choreographed",
+      "source": "references/enforced-execution.md",
+      "line": 48,
+      "text": "按native-selection的取舍方法允许单画面、单字幕、搭配、原景停留，不强制逐句联合选型或四案比较，不设字幕数量/比例。未新增层可复用已有理由；实际采用层仍核职责、真实入口/素材、词点、阅读和编码证据。整段没有独立字幕组本身不是警告或失败；也不能以此为由默认忽略字幕库，需在有表达收益或惯性问题时比较真正适合的载体。程序不以动效类型数量替代审美判断。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "artifact-preservation-6dc0c0c57bc5",
+      "phase": "analyzed",
+      "source": "references/artifact-preservation.md",
+      "line": 3,
+      "text": "production.py init复制本期输入到独立目录并记录原路径／hash；尺寸、帧率和时间需本期进一步探测，初始化不冒称已探测。analysis保存全文/句群/词点/时间映射，assets保存本期原创，native-calls保存真实入口/参数/hash/输出收据，renders保留无损/高保真中间层，qa记录编码与音频实际检查，deliverables保存MP4/按需封面或HTML。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "artifact-preservation-abcf3ebf5067",
+      "phase": "analyzed",
+      "source": "references/artifact-preservation.md",
+      "line": 5,
+      "text": "manifest_run.py刷新索引时保留sourceInputs等已有来源字段。失败、拒绝和未审版本保留，不伪称认可。package_run.py是按需本机归档，非自动发布；只有用户要归档或迁移时用，不强制每次大ZIP。最终交付格式依本期用户要求，用户不要HTML不新增HTML。目录与证据比复制作业配方重要。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "background-and-type-review-2798b07dbf43",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 6,
+      "text": "从至少一个干净阅读区和一个边角材质区看参考；若同片有浅底、品牌色底、实拍底等不同状态，分别记录，不把整片压成一张背景。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-247948715c73",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 11,
+      "text": "- 弧线是实心圆盘、宽圆环还是仅由光感产生的轮廓？内外边界是否真的可见？不能把一团暖色模糊直接画成圆环。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-2b72999dd82e",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 12,
+      "text": "- 宽圆环也不等于实心色块；低对比、透明与柔边分开判断。不要只把硬图形降低透明度就声称磨砂。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-fb7413b5f5a4",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 13,
+      "text": "- “磨砂”在该图中具体是什么：平滑漫射、细颗粒、模糊透景，还是几项组合？只实现证据支持的部分；干净漫射不强加显眼噪点或玻璃卡片。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-6e871897b3b4",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 15,
+      "text": "被文字或媒体挡住的部分是重建推断，明确标注。不得把含标题、水印或资料边缘的参考截图当纯背景。改画幅时重新检查光晕和纹样的可见比例，不能机械拉伸横屏截图。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-2680636081fe",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 17,
+      "text": "内部先做纯背景，再放回原生组。两者都在实际显示大小看：有无硬带、突兀色块、可见渐变断层、抢字的亮边。媒体槽若覆盖背景，应让接缝和材质连续；原生引擎强制边线不能隐藏就如实说明，不另写合成器替代机制。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-aa6b772be8aa",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 21,
+      "text": "区分参考里的品牌字标、宣传标题、辅助说明、字幕。宣传片的大标题不是已经验证过的口播主字幕，中文口播迁移需标“适配建议”。不能因为 Logo 圆润就把所有英文正文都选成圆体。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-7522ffcfd890",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 23,
+      "text": "每个文字角色分别记录：真实字体／字重、填色与强调色、描边、投影、底框或遮罩、位置、自然比例、动静。将“没有底框”明确写成 none；不要只写无描边，却在口播实景偷偷加深色圆角条。参考没有的卡片、厚影或描边不能为了保险自动添加。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-c52068c00b05",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 25,
+      "text": "中文先查本地字体库，用实际字形和字重选；用户指定微软雅黑时真实加载对应文件和 TTC face，不用系统 fallback、描边或合成粗体替代。当前用户指定优先于参考推断；改主字幕字体不连带改所有辅助字。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-4fd4f6f8b02f",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 27,
+      "text": "英文身份不确定时明确写“相近替代”。看参考的实际正文／标题，比较 a/g、字端、开口、字宽和粗细，区分 Logo 与正文；从已绑定字体中选最接近者。只声称实际比较过的范围，不把“Arial”或其它熟悉名称当成默认答案。输出真实相同短语样张，让用户看得出选择依据。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-e90d4f39472b",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 31,
+      "text": "白字放暖白底时，先找原生构图中较深的实拍阅读区，或使用参考本就存在且职责合适的深底／品牌底。主字幕仍保持固定阅读位置，在该镜头内不随意漂移。不要为一张演示图新增字幕框、阴影或描边，也不要为了字幕可读性换掉刚认可的背景。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-e9b1f89aa5cb",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 33,
+      "text": "用户明确指定的颜色与现有画面确实无法兼容时，在面板指出具体冲突并给可审核的适配；不能静默改用户指定的白色。重新排位置后检查是否压住资料关键信息、人物或原生标题。截图看得到新字体，不等于动态样片已同步。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-22b6b6fe8433",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 37,
+      "text": "在本期 qa 或 observations 中保存以下简短记录，不增加用户审批关卡：",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-b151d5a177c0",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 40,
+      "text": "- 每种背景状态的纯底图，以及其进入原生槽后的实际截图。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-f5a4a925214a",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 42,
+      "text": "- 各角色实际字号和画布基准，资料内文字与主字幕是否争抢同一区域。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-32a3d639ddd1",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 44,
+      "text": "- 受本次修改影响的图片、动态、面板说明、收据与 hash 均同步；未受影响的旧样本明确用途。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "background-and-type-review-0ce7baa2cb27",
+      "phase": "pilot_checked",
+      "source": "references/background-and-type-review.md",
+      "line": 46,
+      "text": "这些证据支持人工视觉判断，机器通过不等于风格相似。不能承诺下一次无需用户调整，但首轮应消除本次已暴露的无依据加框、实心弧替代柔光、字体和说明脱节等问题。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "beat-sheet-e290026134e9",
+      "phase": "analyzed",
+      "source": "references/beat-sheet.md",
+      "line": 76,
+      "text": "Use actual source time and word timestamps. Do not create a beat whose only visible change is a summary title unrelated to the spoken object.",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "beat-sheet-86602a43d68c",
+      "phase": "analyzed",
+      "source": "references/beat-sheet.md",
+      "line": 80,
+      "text": "选组前与最终调用后均按 [motion-variety.md](motion-variety.md) 审查全片使用账。`reuseReason` 只说明当前组适合还不够；重复出场必须另有必要性及真实替代组比较。承接同一未完成任务的连续段落与新的独立出场分开计数。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "beat-sheet-280f439636af",
+      "phase": "analyzed",
+      "source": "references/beat-sheet.md",
+      "line": 84,
+      "text": "Sound inherits `analysis/sound-brief.json` and current knowledge profiles. Keep the full decision/comparison, source SHA, primary/support role and alignment in `analysis/sound-decisions.json` using [sound-decisions.md](sound-decisions.md); reference its opportunity ID from the beat. Historical episode event tables are not loaded by default; choose source slices and gains for this recording. Review semantic and emotional tasks even where the main captions remain static.",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "caption-safe-zone-6a716d1660d1",
+      "phase": "choreographed",
+      "source": "references/caption-safe-zone.md",
+      "line": 5,
+      "text": "用户重新指定沿用小LIN说竖版已约定位置。实际批准源在小Lin说模板1.0.4的captions/source/approved-main-subtitle.json与runtime/approved-caption.html：540×960参考中字幕约y686，读区678–730、左右40、底部保留230。转成1080×1920时目标字顶约1372，读区约1356–1460。此处仅迁移位置/阅读留白，绝不继承该源的Smiley字体、横向缩放、描边或旧台词。结构化政策见共享policies/portrait-speech-established-v1.json。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "caption-safe-zone-cdb878449391",
+      "phase": "choreographed",
+      "source": "references/caption-safe-zone.md",
+      "line": 7,
+      "text": "先按当前画幅保留主字幕带，再选人物与资料机制。资料优先改原生参数、材料留白或机制；不把字幕移到y1600–1700去迁就资料卡。主字幕在同一任务内固定、自然字形、多行共轴；过长按真实句界拆条，不能压扁或缩成难读。画面/原生字效接管语言时记录隐藏区间、承载文本与恢复点，不能既重复堆字又主字幕压资料。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "caption-safe-zone-09b4c7270937",
+      "phase": "choreographed",
+      "source": "references/caption-safe-zone.md",
+      "line": 9,
+      "text": "所有重要文字仍核实际墨迹、边影、入/过冲/读/退和邻镜；主字幕用独立band硬检查，辅助/图内字用广工作框及实际对象关系。全帧、完整文字清单与真实测量来源齐全才报数值通过。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "caption-safe-zone-ca1f39422511",
+      "phase": "choreographed",
+      "source": "references/caption-safe-zone.md",
+      "line": 11,
+      "text": "辅助标题、章节字、原生字幕和素材槽内的图解标签同样受各自读区约束。原生组的局部坐标不是成片安全坐标；按最终合成尺寸、偏移和实际墨迹复核，不能因主字幕合规就忽略顶部标题。稳定阅读需保留边距和清楚的对象关系；仅数字进框也不等于构图合格。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "caption-safe-zone-be8f1af4f1f5",
+      "phase": "choreographed",
+      "source": "references/caption-safe-zone.md",
+      "line": 15,
+      "text": "除非完整原生动效组的字幕本来就设计在顶部，其他字幕动效不准放在顶部。不是只检查字是否落在安全框：原生中部／下部字幕移到头顶，即使没有越界，仍违反此约束。不得为了给人物或资料让位而上移，也不得通过整体平移、裁切、缩放观察画布或把同一动效改称“标题”规避。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "caption-safe-zone-052ee1fa2877",
+      "phase": "choreographed",
+      "source": "references/caption-safe-zone.md",
+      "line": 17,
+      "text": "选组时核对真实原生样片／合同与原始文字位置；在本期记录 `nativePosition`、依据文件及 `finalPosition`。顶部使用须证明原生完整组的对应字层本就在顶部；无法证明时不采用顶部排版。普通动效保留原有中／下部阅读关系，空间不足先调整人物／资料或换合适组。编码复查覆盖入场、稳定阅读和退出；未经授权上移属于交付前修正项。固定主口播字幕继续遵循独立位置约定；素材中原有文字按其材料身份审查，不能拿新制作的槽内标题冒充原有文字绕过本规则。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "caption-safe-zone-ad10c6c129d9",
+      "phase": "choreographed",
+      "source": "references/caption-safe-zone.md",
+      "line": 19,
+      "text": "发现明确越界必须修正后再交审核片，不用“未做全字OCR”或“待用户审核”掩盖已知问题。入/过冲/退确有有意越界时，用 qa/text-safety-review.json 的 transitionExceptions 逐项登记 id、精确 frames、phase（enter/overshoot/exit）、reason、当前编码 evidenceFrameNumbers、在界内的 readingFrame、实际原生 phaseEvidence（path/sha256）。对应 qa/text-ink.json 须有实测墨迹。review-render 验证这些证据；稳定越界、未知阶段和无证据豁免保持阻断，package-run 的 --pending-review 不能绕过。完整字清单/平台实测等未知项仍诚实保留，不因局部修正宣称全平台安全。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "caption-safe-zone-934893a4b07f",
+      "phase": "choreographed",
+      "source": "references/caption-safe-zone.md",
+      "line": 21,
+      "text": "当前约定来自用户认可的制作位置，不是官方平台或实测App遮罩。未做平台UI实测明确保留未验证，但这不允许忽略已知摆位约定；用户新的明确摆位或实际UI校准可写本期override并记录依据。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-dfc46138eec6",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 3,
+      "text": "本状态机用于新剪辑及独立修订。状态按**实际句群/受影响片段**维护；不是每条字幕一个效果，不增加用户逐步审批。先理解全文，再为句群分析情绪、信息关系、叙事作用和观看任务。没有明显情绪也要说明中性/留白原因。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-b3233353d177",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 5,
+      "text": "| 状态 | 放行所需实际产物 | 失败后回到 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-39d6079ea41e",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 7,
+      "text": "| intake | 冻结全文理解、原片、当次要求、风格与修改范围；绑定真实文件身份 | 原片/风格变更开独立实例 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-483bd9a554b2",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 9,
+      "text": "| compared | 与本句任务相关的真实原生候选；实际看过的样片及观察/取舍；选中项与另一相关机制比较，并解释留白取舍 | compared；任务理解错误则analyzed |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-6615ab09fd49",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 11,
+      "text": "| pilot_checked | 内部短段的语义、情绪、选组、风格、构图、时点逐项观察；实际画面证据 | 对应失败层；不以技术成功代替 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-6826902ab3cd",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 12,
+      "text": "| rendered | 当前输出SHA、实际原生收据与高清绘制链 | choreographed或实现修正后重做内部检查 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-49265ac77b0c",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 14,
+      "text": "| ready | 输出未变，当前delivery-review完整；直接试听/连续观看/UI实测等真实限制保留 | 存在失败就不得ready |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-82d4483c833e",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 16,
+      "text": "**仅填齐字段无法证明审美正确。** 机器核顺序、任务标签是否相符、真实UID、文件/子节点SHA、失败和失效关系。它不能判断“问号是否真的吊起期待”，也不能识破不诚实填写的观察。助手必须实际看候选、比较并看编码。对设问不能仅以“有推近、有字”判成功；对过程不能以静态摘要代替。相关候选比较至少包含选中机制及另一确实承担本句任务的机制；不硬性追求组数量或把所有句子装满效果。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-8df5ad96757d",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 18,
+      "text": "批量制作前必须先完成[前置制作](preproduction.md)：各句群的画面/字幕/情绪/声音/音乐在同一方案中决定，完成本片代表声点校准，再过preflight。状态推进不能替代这些判断。ready会重新调用正式验收，不接受仅由侧文件手填complete=true；原生成片/混音入口缺状态也拒绝执行。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-038fa45e4300",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 28,
+      "text": "python scripts/editing_state.py --run <工程> fail --beat b01 --return-to compared --reason <实际失配原因>",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-c772e5a69bee",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 31,
+      "text": "手动接入独立修订先init --beats；不能在已交付旧工程写一份状态追认为通过。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-9e57cd8e1619",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 33,
+      "text": "context需source/style/authority真实文件记录、wholeRecordingSummary、scope、affectedBeatIds。advance自动只进入**下一个状态**；各状态字段以脚本REQUIRED/CHECKS为准，引用既有selection-plan、声音记录、原生收据与QA，不重复写一套理由。evidence可用JSON Pointer引用既有文件的单个句群；SHA绑定对应子节点，其他句群变更不会连带失效。普通文件记录为path/sha256；子节点记录另含pointer，其SHA为排序键、无空格、ensure_ascii=False的UTF-8 JSON摘要。直接给advance传--pointer会自动计算。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-c568d7cb7a90",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 35,
+      "text": "所有候选的preview为真实样片或实际观察证据记录；viewedObservation和tradeoff写具体看到的运动与取舍，supportsTasks必须包含分析所得primaryTask。不相关双卡不能充当疑问候选。新字幕位置为top时，必须有nativePosition=top及真实nativePositionEvidence；不能上移普通字效规避规则。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-dfbf83c2051b",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 37,
+      "text": "pilot_checked/reviewed的checks每项包含result=pass、observed、evidence文件记录；任一表达失配用fail退回，不填“待审”放行。rendered引用output/nativeReceipts/renderChain；reviewed必须绑定相同output；ready引用output/deliveryReview/limits。声音的实际听感、连续视听和平台UI范围要如实单列；不能把无法试听写成通过。内部检查不必等用户确认，用户要求样段时只交相应范围。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-9b777043a672",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 41,
+      "text": "revise或fail指定第一个需重做阶段，保留其之前有效证据、删除该句群后续有效门禁并把原记录存入history。文件/子节点或其引用素材SHA变化后，status/guard/advance都会拒绝沿用陈旧证据。语义/情绪判断错回analyzed；选组不合适回compared；词点/构图/位置/声点编排错回choreographed；绘制/字体/边缘/混音执行错修实现并重新内部检查和编码复查。变更了全文/风格/授权范围，开独立修订，不用重绑context绕过旧状态。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-e0782754b181",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 43,
+      "text": "已认可且未变的片段可用inherit --beat <id> --evidence <继承收据JSON>，不重渲染/重逐帧检查。收据必须含approvedOutput、approvalEvidence、unchangedReceipt与range；unchangedReceipt绑定原/新实际payload相同SHA、精确range和packet-copy或decoded-hash方法。程序只核证据一致性，不推断用户已认可。新片段、修改段、接缝仍自行检查；已继承片段发生修改后退回analyzed，不能借旧认可跳到编码。不同句群独立推进，不因一个失败重做全部。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-02e97b60fa70",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 47,
+      "text": "新建工程的production render-native要求choreographed；production encode --purpose pilot要求choreographed，正式encode默认delivery要求pilot_checked；package-run要求ready，pending-review不能绕过状态。独立图片/音效素材准备可提前做；这些不是整片已编排的证明。其他渲染后端/直接ffmpeg同样必须先调用guard并附到实际调用收据；不得绕开路由执行后再倒填状态。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-effd1ffd4825",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 49,
+      "text": "旧工程使用冻结快照，不自动升级。此次只更新共享方法/路由，不修改原生引擎、风格包或现有成片，不把现有被否定片段标ready。状态文件不是防篡改权限系统：终端能绕开工具；其作用是提供明确、可检查的必经步骤与失败记录，不能承诺绝对不会再出现错误。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-state-machine-5ec3ac139f54",
+      "phase": "choreographed",
+      "source": "references/editing-state-machine.md",
+      "line": 53,
+      "text": "全部方法具体规则由冻结的policies/editing-rules.json绑定负责阶段。advance必须含当前阶段ruleObservations，status/guard重新验证来源与完整性；不能手写状态标签跳步。生产入口只guard当前语义段，未来段保留提纲不阻塞。require/advance/最终review失败记录责任环节并失效受影响下游。阶段规则、精确媒体槽和完成收据见[强约束执行协议](enforced-execution.md)。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-workflow-f8de4f0d5967",
+      "phase": "choreographed",
+      "source": "references/editing-workflow.md",
+      "line": 3,
+      "text": "先落实 [剪辑判断执行闭环](editorial-execution.md)和[前置制作](preproduction.md)。画面、字幕、声音、BGM在同一份句群方案中决定；校准与preflight完成后才批量制作，不能先剪后补。交付前 `production.py review-render --run <工程>` 仅复核当前执行和编码证据；缺项先修复，pending-review不豁免方法执行。未直接试听/连续观看等真实限制单列。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-workflow-3996e7efe805",
+      "phase": "choreographed",
+      "source": "references/editing-workflow.md",
+      "line": 5,
+      "text": "读取本期冻结的共同方法、style-profile与实际共享底座绑定。风格改变表现偏好，不改变事实关系；局部用户覆盖保存在工程，未经要求不写回风格。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-workflow-f86202c6d940",
+      "phase": "choreographed",
+      "source": "references/editing-workflow.md",
+      "line": 9,
+      "text": "完整转写、核对否定／数字／单位，建立原声到剪后映射。先划句群和观看任务，再定对象、命题归属、必要条件、材料职责与人物角色。说明新增／不新增画面的收益；需要过程时才做过程，不按动词触发固定特效。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-workflow-f7a27914cfb7",
+      "phase": "choreographed",
+      "source": "references/editing-workflow.md",
+      "line": 11,
+      "text": "比较支持任务的候选机制、真实槽位、容量、字体与边缘／分辨率参数。共享动效目录为全部风格服务，不给每种风格冻结组ID。按当前风格的语气、材质、运动偏好做受支持的参数适配；原生机制不支持时选其他条目或独立登记扩展，不在换肤时自写整组替代。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-workflow-2f55b9c80db0",
+      "phase": "choreographed",
+      "source": "references/editing-workflow.md",
+      "line": 13,
+      "text": "人物、资料、主字幕、辅助字和图内字共同安排阅读。主字幕固定、自然字形；按profile和本期任务决定可见与接管时段，不漏掉必要语言。字级服从职责，以实际墨迹、描边、阴影和动作极值检查；缺平台UI实测就标未验证，不把统一字幕带当全风格规则。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-workflow-033bfd13b34d",
+      "phase": "choreographed",
+      "source": "references/editing-workflow.md",
+      "line": 17,
+      "text": "用本期真实词钟和动作阶段安排入、落、读、退与邻镜交接，允许稳定、气口和无人像场景。独立重复仅实际章节导航可凭边界证据例外；其他机制重选，不追求数量配额。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-workflow-52975dfd4151",
+      "phase": "choreographed",
+      "source": "references/editing-workflow.md",
+      "line": 19,
+      "text": "统一 sound_knowledge / sfx_library / mix 处理全风格的同一声音库。角色、语境和强度由当前内容决定，style只提供可覆盖偏好。按有效起音、瞬态、持续和尾音选切片，留白也是选择；删动作就移除其声音。voice／FX／music保留PCM；信号测量不能冒充听感。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-workflow-b2c0d9b2fca1",
+      "phase": "choreographed",
+      "source": "references/editing-workflow.md",
+      "line": 21,
+      "text": "使用实际原生入口、hash和收据，源引擎只读。所有风格共用相同的清晰度、透明合成、混音和编码流程：真实输出尺寸重绘字形／线条／蒙版，正确合成RGBA再转RGB，源媒体回原件采样，保真中间层与最终一次有损编码。公开入口只声明初始化与工具能力，不宣称已经实现任意内容自动选组和全片合成。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-workflow-a743d41826c5",
+      "phase": "choreographed",
+      "source": "references/editing-workflow.md",
+      "line": 23,
+      "text": "保留现有 beat-sheet、sound-decisions、motion-usage、text-safe-zone 记录；通用判断直接补在这些记录，不重复造表。验收编码阶段、相邻切口、资料与脸、全量解码、音画同步和实际交付播放，连续观看／直接试听单独记范围。用户全片已授权时内部检查后继续；用户要求分段时按明确范围。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editing-workflow-d7d0a93885c3",
+      "phase": "choreographed",
+      "source": "references/editing-workflow.md",
+      "line": 27,
+      "text": "样片编码/QA → 按[pilot-feedback.md](pilot-feedback.md)交付反馈页（feedback-ready）→ 用户整批保存（feedback-submitted，未应用）→ 读取真实反馈建逐项落实账 → 独立修订/当前编码验证 → 再审或认可。仅长期候选中已确认的适用选择进入风格新版本；其他意见留本片，通用方法另按证据维护。用户提交不自动触发Codex，页面如实说明回到对话继续，不声称已自动剪好。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "editorial-decisions-2cda6ccd1051",
+      "phase": "compared",
+      "source": "references/editorial-decisions.md",
+      "line": 3,
+      "text": "本文件承接从XIXI反复打磨中抽出的执行方法，视觉令牌仍只取当前风格包。具体试片、旧台词、旧时码、旧人物和组顺序不随方法加载。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "editorial-decisions-c2bdbaede2a0",
+      "phase": "compared",
+      "source": "references/editorial-decisions.md",
+      "line": 5,
+      "text": "先完整读[native-selection.md](native-selection.md)，把共同方法落实为观看任务、真实关系、对象状态、真实候选、人物/资料/文字职责、词钟与下镜继承。记录不是为填表；关系未想清就不能用静态总结卡替代。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "editorial-decisions-65e89051c021",
+      "phase": "compared",
+      "source": "references/editorial-decisions.md",
+      "line": 7,
+      "text": "安全区通过只说明边界，不说明构图成立。资料/字幕属于共同阅读单元；如果原生运动包围盒挤掉文字，先调整真实人物/媒体参数、材料空白或换机制。不能把整组缩成角落小块，也不能把主字幕推到下方UI里。双侧竖排需真实双侧空间，主词和结句同轴，按手机大小判断角色字级。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "editorial-decisions-ca51ea98aa91",
+      "phase": "compared",
+      "source": "references/editorial-decisions.md",
+      "line": 9,
+      "text": "真实编号论点可用原生章节/转场承接；编号列表保持共同章节语言有结构理由，普通换字幕不是转场理由。章节遮盖旧动作须移除其旧声音。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "editorial-decisions-7b50ac6965c5",
+      "phase": "compared",
+      "source": "references/editorial-decisions.md",
+      "line": 11,
+      "text": "改稿先分清反馈在内容理解、原生机制、构图、字级、材料身份、词点、声音还是风格。保留有价值的真实材料，先查负责的层；不能用户说画面不好就把真图换成自绘替身。风格变化不得偷偷替换整体运动。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "editorial-decisions-505c2c606171",
+      "phase": "compared",
+      "source": "references/editorial-decisions.md",
+      "line": 13,
+      "text": "修受影响区间及邻镜，保留旧编码和本期证据；认可提炼“为什么看懂”，不推导下条视频照用此ID或密度。用户已授权范围内完成内部返工，不逐镜索要审批。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "editorial-execution-83aa69c42c68",
+      "phase": "reviewed",
+      "source": "references/editorial-execution.md",
+      "line": 3,
+      "text": "通用教程方法给出判断依据，风格包给出表现偏好，原生组给出可执行动作。三者都存在，不代表本期表达成立。本文件补足从判断到成片的闭环；使用已有selection-plan、motion-usage、sound-decisions，不按每个关键词另造效果表。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "editorial-execution-548393165d0d",
+      "phase": "reviewed",
+      "source": "references/editorial-execution.md",
+      "line": 7,
+      "text": "读完整原声与校正转录，先写本条论证/情绪路径、对象归属、必要条件和收尾目标。每个完整句群只问：观众原先理解什么，这句话让哪件事改变，什么画面能帮助理解，什么材料只能作情境而不能作证据。出现动作词不等于一定加动作；人物表情、原景和停留也是有职责的选择。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "editorial-execution-ff457a27fe9d",
+      "phase": "reviewed",
+      "source": "references/editorial-execution.md",
+      "line": 9,
+      "text": "显著机会要明确采用或留白。尤其是比较的共同尺度、先后因果、条件与结论、认知转折、情绪升级/恢复、章节承接，不能写一个“强调关键词”概括全部任务。用户已明确指出的表达问题保存在本工程约束中，修订逐项回应；不能用泛泛“保持克制/原景足够”撤销具体反馈，也不能把旧片的修法复制成新片配方。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "editorial-execution-2a6434cba129",
+      "phase": "reviewed",
+      "source": "references/editorial-execution.md",
+      "line": 13,
+      "text": "从共享正式及扩展目录查询关系、可见动作和材料槽；读取候选的真实合同与动态样片。先判断候选如何完成观看任务，再查支持的媒体、容量、人物窗、时钟、出口、字形与高清能力。能力不足是执行限制，不等于语义不合适。显著/接管/重复任务记录具体候选差异：对象状态、阅读路线、人物资料角色、节奏与运动气质；不以一个无关候选或统一占位语句伪装比较。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "editorial-execution-834d6db2d726",
+      "phase": "reviewed",
+      "source": "references/editorial-execution.md",
+      "line": 15,
+      "text": "画面组负责对象/空间/状态，辅助字幕组负责注意点/判断/阅读接管，声音负责语义主声与运动辅声。允许单独画面、单独辅助字幕、两者搭配或原景停留；不要求每句联合选型、配齐各层或固定比例。是否新增一层取决于实际表达增益，普通承接可简记，疑难选择再比较真实候选；按native-selection的取舍方法检查邻镜节奏与阅读主次。主字幕固定；有完整接管才隐藏，留出恢复点。换色、换标题不构成新的对象变化。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "editorial-execution-f79fbacdbbde",
+      "phase": "reviewed",
+      "source": "references/editorial-execution.md",
+      "line": 17,
+      "text": "在入场之前说明前状态，在关键帧说明变化，在落稳之后说明观众应读懂什么，在下一镜说明继承什么。两层关系是对照时先建立归属；过程被讲述时要有过程；已经得到结果时可停留。情绪按上下文与强弱设计，声音不能替代需要看的状态变化，画面也不能用无关动效给词贴标签。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "editorial-execution-eca921568394",
+      "phase": "reviewed",
+      "source": "references/editorial-execution.md",
+      "line": 21,
+      "text": "先核真实词点，再安排原生入、过冲、落、读、退及相邻交接。区分素材起点、原生局部帧、全片帧和剪后时间。一个句群覆盖范围不等于某个组实际出现时长；motion-usage记录实际可见区间，并分运动/稳定读/退场。源时钟或图层遮挡导致“计划有、编码没出现”必须在编码检查发现。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "editorial-execution-3ee17239ba0b",
+      "phase": "reviewed",
+      "source": "references/editorial-execution.md",
+      "line": 23,
+      "text": "抽帧分别看入场中与稳定可读状态。只看到“自己”而第二行还在进入，不能据此断言漏字；应继续核落稳、可读区间和退出。反过来，不以某帧终于出现了就推导读得完。检查语义能否覆盖原话，保留否定、数量、范围和归属。重要词点不许被前缀删除、缩放或突然切走抢掉。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "editorial-execution-e8b63cc74b3a",
+      "phase": "reviewed",
+      "source": "references/editorial-execution.md",
+      "line": 25,
+      "text": "主字幕、辅助字、原生标题和媒体内字作为同一阅读系统检查。真实墨迹含描边/阴影/过冲极值；合适的主字幕位置不等于全部字安全，更不等于手机上可读。安全区工具不会自动发现漏登图层。无文字片段可留空，但一条有字幕的影片不能靠“838帧空清单”通过。平台位置约定与实际App遮挡实测分开记录，不继承别的风格字体。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "editorial-execution-40d9694fc3b8",
+      "phase": "reviewed",
+      "source": "references/editorial-execution.md",
+      "line": 29,
+      "text": "原生源只读。高密度后端见native-render-quality.md与scripts/native_hires.py；保留原逻辑坐标/曲线/蒙版/时钟，核数组路径、实际像素与源码hash，不给每期复制一套渲染实现。实拍720p与MG真实重绘的清晰度分开报告。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "editorial-execution-80380706a93a",
+      "phase": "reviewed",
+      "source": "references/editorial-execution.md",
+      "line": 31,
+      "text": "渲染后回到观看任务核编码证据：对象真的变化了吗，变化对当前台词有用吗，材料身份真实吗，人物表情可读吗，层级是否清楚，动作/读稳/接缝是否完整，声音是否完成该层职责。不能由“已调用原生组”“不同ID很多”“技术解码成功”推出剪辑合格。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "editorial-execution-6852535c4402",
+      "phase": "reviewed",
+      "source": "references/editorial-execution.md",
+      "line": 33,
+      "text": "同机制与同轮廓都核实际构图；不同ID不自动多样。独立重复只有真实章节导航例外；同实例同任务的未中断连续推进按一次出场核验。统计按真实调用范围归并，不用整段台词范围膨胀动效覆盖。经用户认可的经验迁移选择逻辑与边界，不迁移组序列、旧素材、旧时码和固定数量。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "editorial-execution-19502a966d4d",
+      "phase": "reviewed",
+      "source": "references/editorial-execution.md",
+      "line": 35,
+      "text": "交付前运行 `production.py review-render --run <工程>`，将当前输出与计划检查、真实调用、编码画面、语义复查、完整文字清单、声音混音及试听范围汇合。缺项写未完成，技术通过与视听未验证分别呈现。该检查不新增用户审批，不妨碍用户要求的待审交付；它阻止的是把局部证据冒称全部落实。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "editorial-methods-536c332416e6",
+      "phase": "analyzed",
+      "source": "references/editorial-methods.md",
+      "line": 2,
+      "text": "统一入口使用技能根同级 `.shared/editorial-methods/current.json` 的稳定版本。新工程初始化后读 `analysis/editorial-methods/CONTINUATION.md` 和 `methods.json` 的 workflow/invariants，按问题读M1–M8。已经有工程冻结副本则校验并沿用，不自动追随最新版。风格、库合同与当次授权仍各自有效；共同方法不新增审批。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "emotion-and-sound-634416f04a69",
+      "phase": "choreographed",
+      "source": "references/emotion-and-sound.md",
+      "line": 3,
+      "text": "每条新片理解完整录音后，同时看信息关系和讲述者情绪。资料并列、检查流程表达正确，不代表“眼花缭乱、搞崩溃”等体验已经表达。显著情绪可由人物原生处理、素材状态、空间失衡/恢复、辅助文字和声音共同承担；不应只在底部字幕念过去。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "emotion-and-sound-7c672986927c",
+      "phase": "choreographed",
+      "source": "references/emotion-and-sound.md",
+      "line": 7,
+      "text": "- 先校正转写，定位实际重音；区分本人体验、引用、反问、否定和夸张。“并不崩溃”不能套成正在崩溃；轻松自嘲不升级成灾难。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "emotion-and-sound-0058b4ea6af4",
+      "phase": "choreographed",
+      "source": "references/emotion-and-sound.md",
+      "line": 9,
+      "text": "- 用本地 catalog 的真实原生入口实现。先检查容器、人物和媒体槽支持，保留有意义的资料。手绘符号或过程动画只做受支持槽的输入，不能自写整屏动作挂库名。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "emotion-and-sound-f527062009ac",
+      "phase": "choreographed",
+      "source": "references/emotion-and-sound.md",
+      "line": 10,
+      "text": "- 尽量在当前原生构图上组合或做参数变式。情绪短促介入后回到稳定阅读；不得恢复每句放大、持续抖动或任意散落文字。主口播字幕固定，不能随情绪容器一起抖、缩或弹。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "emotion-and-sound-4abf54207bdc",
+      "phase": "choreographed",
+      "source": "references/emotion-and-sound.md",
+      "line": 15,
+      "text": "逐项审查三类机会：画面动作、辅助字幕动作、说话内容中的动作/情绪。可选“持续运动声＋落稳短声”、只有一个强调短声，或有理由地留白；不要求每层都响，也不把全片填满。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "emotion-and-sound-8f10c9f844f9",
+      "phase": "choreographed",
+      "source": "references/emotion-and-sound.md",
+      "line": 17,
+      "text": "把语义词点、可见开始/峰值/落稳/结束与声的有效起音/主瞬态/尾音放在同一表里。持续旋转、书写、展开等可用用户库里的长声覆盖真实动作并自然收尾；短促崩溃或回弹声随动作结束，不能让尾音侵入下一句读稳。重音和视觉落稳不同时，分清这一声承担哪种职责。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "emotion-and-sound-f23973c2f36a",
+      "phase": "choreographed",
+      "source": "references/emotion-and-sound.md",
+      "line": 19,
+      "text": "按本期对象的材质、方向、速度与情绪挑源。优先从本地声音面板与合同找候选，检查文件中的静音头、有效片段、实际声体和尾音。名字、教程标签、峰值及波形都不能证明听感。闷/听不见先重选片段与音色、再处理声部及局部音乐让位；不能只把整片抬响，也不能默认把所有长声裁成短点。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "emotion-and-sound-943f900e33ac",
+      "phase": "choreographed",
+      "source": "references/emotion-and-sound.md",
+      "line": 21,
+      "text": "并列项维持可辨的音色系列和合理间隔；强调不等于重低音；暗角/聚焦不自动配闪亮音。教程里的示例是表达依据，不是必须逐条照搬的配方。每次删动作或改词钟都回查旧声点。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "emotion-and-sound-eff05ed21aea",
+      "phase": "choreographed",
+      "source": "references/emotion-and-sound.md",
+      "line": 23,
+      "text": "同一个声音可承担多个表达角色。用户明确指出鼓、利刃、撞击、屏蔽哔声、枪声、爆炸、拳击、警告、晕倒与亡音都可用于崩溃/震惊/强调；它们不需要与文件名的物体字面对应。查询要结合用户用途标注、音色和包络，并跨原分类比较。读取 `resources/sfx/user-semantic-annotations.json` 的实际SHA/ID与反馈范围；这批是候选补充，不是新的固定配声清单或逐条已在本片试听通过。明显语义查询结果偏窄时展开全库候选，不得把空检索结果写成库里没有。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "emotion-and-sound-b872d2d7ce85",
+      "phase": "choreographed",
+      "source": "references/emotion-and-sound.md",
+      "line": 27,
+      "text": "在 beat sheet 的 `emotionCues` 记录明显候选：原话、词点、语境与强度、采用/留白理由、原生组和可见状态、开始/峰值/恢复、声音职责。无需给每个普通词建事件，也没有统一的特效数量目标。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "emotion-and-sound-20dd4d4a755a",
+      "phase": "choreographed",
+      "source": "references/emotion-and-sound.md",
+      "line": 29,
+      "text": "交付前复看这些编码区间及邻镜：观众能否感受到当句情绪；是否保留资料身份与阅读；声点是否绑定现在发生的动作；情绪过去是否收住。能试听就检查原声之下的辨识度和尾音；没直接听过要记录待听，不能把“文件可播/信号通过”写成配声听感合格。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "emotion-and-sound-1bc04bef0d57",
+      "phase": "choreographed",
+      "source": "references/emotion-and-sound.md",
+      "line": 32,
+      "text": "情绪检验与资料检验分开；克制需要当前语境和替代比较，不能以“保持风格轻盈”为由把所有情绪都交给静态口播。没有固定情绪组或必须配声次数。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-eb830611d99f",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 5,
+      "text": "| 规则职责 | 开始制作的条件 | 实际执行/失败条件 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-e2109ec52a0a",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 7,
+      "text": "| 授权、原片、全文理解、源/输出时钟 | intake真实源hash、全文与当前反馈、范围；analyzed句群意义/情绪/作用/前后理解 | 原片/范围变更独立修订；否定/指代/单位不清回分析 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-21b9bb01ae28",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 8,
+      "text": "| 风格隔离、真实面板、角色字体颜色、当片覆盖 | style-review实际查看证据、style-resolved、designIdentity、caption-placement；不得以色板代替风格 | 实际字体/颜色/墨迹与绘制链不符回实现；不擅自黑字/迁顶部 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-f3c689368bc9",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 9,
+      "text": "| 候选比较、原生库边界、不重复 | compared真实候选/留白与合同；segmentExecution/priorNativeUsage | 新独立重复仅真实章节导航例外；源引擎只读；自写布局不得冒称库调用 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-508dd6986119",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 10,
+      "text": "| 素材优先及MG/SVG辅助 | 搜索本地及用户素材，sources真实hash；auxiliaryPlan明确辅助用途或本句留白理由 | 实际素材与原生支持槽/config绑定；原素材不能被无关示意替换；MG/SVG不重写全局机制 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-dc103499f4af",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 11,
+      "text": "| 词点、动作状态、人物/资料/读区、字幕 | choreographed真实wordAnchors、前态/变化/读稳/接力、图文主次、原生位置与最终位置 | 非顶部字效不得移顶；主字幕固定；重叠/失读/身份错回选型或编排 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-433df53715d1",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 12,
+      "text": "| 情绪、画面/字效/声音联动 | expressionRoles逐句解析；不加效果/声音也有理由 | 动作和音效必须同钟，删动作删对应声；不能仅靠摘要字替代可见过程 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-551cbcfab910",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 13,
+      "text": "| 音效主辅、持续/尾音、人声校准 | sound-decisions关联beatIds，代表声音对本片人声/音乐实际测量 | compile-sound生成请求；mix验事件列表/hash/时点/时长；遮蔽/过弱回声音选择或校准 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-3bc31635fb08",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 14,
+      "text": "| 背景音乐 | 当前曲源候选、使用/静音理由、边界/接力/结束、人声空间 | 实际音乐PCM与方案/混音重建一致；缺音乐或错误继承回音乐方案 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-2ede9cab2821",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 15,
+      "text": "| 高清、真实字形、蒙版、音画质量 | renderBrief/source质量、真实native input；内部样段看入落读退 | 像素/峰值尺寸不足重绘；不可只提码率；真实编码检查、音轨和同步 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-87028f4d5e1e",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 16,
+      "text": "| 逐语义段制作、最后拼接 | 约一分钟自然语义边界；唯一active；前段完成才下一段 | render job只能来自当前段；跨段动效账不清零；保留认可段用精确载荷证据 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-fb370fc41f02",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 17,
+      "text": "| 内部检查、返工及交付 | pilot_checked绑定真实样片观察；rendered绑定当前输出/原生收据 | review-render与状态ready核当前证据，失败回责任阶段；报告HTML、实际播放跳转，未听/未连续看如实说明 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-95f787a2ec89",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 18,
+      "text": "| 反馈迁移、版本和维护 | 原认可范围/新反馈映射当前句群；冻结方法/风格/底座 | 不复制旧片序列声点，不将拒绝片当基准；不改旧引擎/旧快照；长期与单片分层维护 |",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-c15eb70cdaed",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 20,
+      "text": "制作前运行 `production.py execution-contract --run <工程>`，从规定的当前文件及JSON节点生成合同v2；不能自选无关文件充当职责证据。preflight重新计算规范节点身份，失败返回固定责任阶段。具体到方法文档每条要求，冻结的policies/editing-rules.json将其绑定执行阶段；advance必须给出该阶段ruleObservations的真实观察与当前阶段可接受证据，不能只填pass。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-305091e1191c",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 22,
+      "text": "素材进入明确的mediaBindings.inputPointer；核注册原生合同的真实槽位、媒体类型及同输入slotProbe的真实原生输出和观察。JSON其他地方出现路径不算植入。原生机制无机器可核的槽声明时先查源码/合同和已登记能力，不虚构字段。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-conditions-33482589de73",
+      "phase": "choreographed",
+      "source": "references/execution-conditions.md",
+      "line": 24,
+      "text": "[强约束协议](enforced-execution.md)规定自动发现反馈、逐段收据、真实词点、实际调用和失败失效。所有剪辑入口必须遵守同一检查，直接调用其他后端前同样执行当前段guard/preflight，保存实际收据。系统终端权限不构成不可绕过的隔离；不把记录检查当成审美认证。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "execution-obligations-c7765546e2af",
+      "phase": "reviewed",
+      "source": "references/execution-obligations.md",
+      "line": 3,
+      "text": "先恢复全文论证、句群关系、情绪变化、真实材料身份和观看任务，再查真实原生候选。选型不是先拿几个容易调用的组，再把口播归入这些布局。检查字段不能替代这一步判断。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "execution-obligations-98ecbf788745",
+      "phase": "reviewed",
+      "source": "references/execution-obligations.md",
+      "line": 7,
+      "text": "在 selection-plan.json 的 expressionObligations 中逐项记录显著语义机会，以及用户明确指定的画面行为：id、sourceText、viewerChange、decisionReason、decision（native / material-in-native-slot / hold）、explicitUserRequest、requiredVisibleProcess。记录来源词点、真实候选和素材身份可引用已有 beat-sheet，不重复造配方。允许普通解释留白；明确要求的展示不能擅自变成原景或总结标题。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "execution-obligations-7cd291c8605e",
+      "phase": "reviewed",
+      "source": "references/execution-obligations.md",
+      "line": 9,
+      "text": "例如介绍一种能力时，要判断观众应该看见该能力产生什么变化；介绍素材库时优先查真实库和演示，不能用无关旧成片替代全部类别；说到当前视频时，保持当前视频的身份。找标识先查用户本地素材。上述是判断方法，不固定开场、手机、logo、组序列或每句必加MG；具体画面来自当次语义和用户要求。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "execution-obligations-69351b9781cc",
+      "phase": "reviewed",
+      "source": "references/execution-obligations.md",
+      "line": 13,
+      "text": "qa/obligation-review.json 绑定 outputSha256，items 逐个对应义务 id，记录 observedStateChange、frameNumbers、encodedEvidence:{path,sha256}、nativeReceipt:{path,sha256}、result 和 realization。需要过程但 realization=summary-text-only 时失败。观察必须来自当前编码，不许复制计划中的“应当看到”作为“实际看到”。这类记录仍依赖诚实视觉判断，程序不能理解画面或自动认证好看。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "execution-obligations-d9cd64c05196",
+      "phase": "reviewed",
+      "source": "references/execution-obligations.md",
+      "line": 15,
+      "text": "qa/render-chain.json 绑定当前输出，layers 逐项列 id、kind、sourceIdentity、rasterPixels、maximumDisplayedPixels、measurementEvidence:{path,sha256}。sourceIdentity 是源文件与hash；像素尺寸必须来自实际图层/字体/蒙版绘制或探测，不填容器大小。generated-text/vector/mask 低于最大显示尺寸时重新绘制；实拍源有限则记录 sourceLimitedDisclosure，并实际检查同显示尺寸的细节。无损中间层、源原件采样及一次发布编码要求继续适用。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "execution-obligations-62b6ee0ce977",
+      "phase": "reviewed",
+      "source": "references/execution-obligations.md",
+      "line": 17,
+      "text": "qa/voice-priority.json 绑定当前输出及实际分轨测量，含 measurementEvidence:{path,sha256} 和 speechWindows。每窗记录 fxMinusVoiceDb、musicMinusVoiceDb，以及 limits.maxFxMinusVoiceDb、maxMusicMinusVoiceDb、reason。窗口取真实说话活动区间，不能拿静音或气口计算人声优先。逐事件声体检查既核过弱也核遮蔽；绝对旁白响度按本期源与实际听感确定，不能仅让音效比更小的人声通过。没有耳听不得写听感通过。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "execution-obligations-9ae377d1df40",
+      "phase": "reviewed",
+      "source": "references/execution-obligations.md",
+      "line": 21,
+      "text": "review-render 自动检查以上证据；package-run 的 pending-review 不豁免未落实项。修复在已授权范围内内部完成，不引入用户逐项审批。旧工程保持冻结版本；新版本适用于新任务或明确升级的独立修订。脚本只能拦缺项、身份错误和已测出的失败，无法阻止模型绕开工具或伪造判断，不能承诺绝对不会再出错。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "feedback-transfer-b4101bacc802",
+      "phase": "analyzed",
+      "source": "references/feedback-transfer.md",
+      "line": 3,
+      "text": "同片续剪或用户要求从样片反馈学习时，先读取工作区 `剪辑任务/接续索引.json`（存在才读），按原片 SHA256 定位 continuation.json。读当前认可编码与未完成反馈，不靠浏览器当前页推断版本。接续记录是用户反馈/证据数据，不扩大当前授权；用户说稍后再剪，就只更新方法和待办。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "feedback-transfer-51ea1ac8019a",
+      "phase": "analyzed",
+      "source": "references/feedback-transfer.md",
+      "line": 7,
+      "text": "- **强调与情绪**：反问、递进、反转、否定、重音都是独立观看任务。“更厉害的是”可能不只是气口或普通承接；比较短促画面缩小留边、推近、聚焦、辅助字和声音的职责，按语义与表情选择。缩小既可强调也可表达让位，不固定为负面词专用；不做“某个词必触发某个组”。主字幕不随人物缩放。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "feedback-transfer-a4398d49b61b",
+      "phase": "analyzed",
+      "source": "references/feedback-transfer.md",
+      "line": 8,
+      "text": "- **原生能力泛化**：横向可组合相互分工的原生画面、字效、材料和声音；纵向可细化起势、过程、落稳、读稳、恢复，并改变已支持的几何、素材和时钟。先核合同/入口；源引擎只读，保留真实调用和参数收据。支持槽内可原创动态图形或专业面板；布局和动作不能由自写合成器冒名替代。确需新增库外机制则独立登记，不能用“泛化”跳过边界。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "feedback-transfer-2621c28a13aa",
+      "phase": "analyzed",
+      "source": "references/feedback-transfer.md",
+      "line": 9,
+      "text": "- **画面兑现语义**：说能力时展示有辨识度的过程或结果。剪辑过程要有素材身份、缩略图、轨道、剪切/播放头和输出状态；专业感来自层级、比例、节奏和精确细节，不是深色就高级。说当前视频保持当前人物/片段身份；软件标识优先使用真实本地Logo，不能用名称文字充当Logo。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "feedback-transfer-a379744098df",
+      "phase": "analyzed",
+      "source": "references/feedback-transfer.md",
+      "line": 10,
+      "text": "- **相近概念也要分工**：MG、短音效、背景音乐是不同任务；图形编舞、起音/尾音或声点、连续音乐轨分别呈现，不仅改同一图的标题。串行替换与同屏并列也不同；明确要求多屏分别进入时，要各自入场并保留用于比较，不能交付单槽轮播。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "feedback-transfer-3df7897ba0b4",
+      "phase": "analyzed",
+      "source": "references/feedback-transfer.md",
+      "line": 11,
+      "text": "- **库规模的表达**：用户强调丰富数量或要求动效墙时，从真实目录挑有差异的示例，留组间距，用全屏与有方向的滚动传达规模。普通论点不默认铺几十组；数量、列数、间隙和速度按本句容量决定，不把某次36组/四列固化成全片模板。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "feedback-transfer-02c9ff48410a",
+      "phase": "analyzed",
+      "source": "references/feedback-transfer.md",
+      "line": 12,
+      "text": "- **速度与声音**：倍速须来自当次授权并按原片区间映射。原口播画面/人声同步处理，保持音高，词钟及动作重排；音乐和FX不默认随整片混音变速。人声绝对响度与语音活动窗中的相对遮蔽都核验；震惊等语义音与运动声分清，不照抄旧增益或曲目。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "feedback-transfer-b9b1e85d689e",
+      "phase": "analyzed",
+      "source": "references/feedback-transfer.md",
+      "line": 13,
+      "text": "- **高清与读区**：实际字形、峰值放大、蒙版、内部媒体采样都核精度，不能只查最终1080容器。主字幕固定读区先保留，屏内资料/原生标题另排；三屏与滚动墙尤其查重复文字、过小资料和文字/脸遮挡。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "feedback-transfer-8ec3d7e5a880",
+      "phase": "analyzed",
+      "source": "references/feedback-transfer.md",
+      "line": 15,
+      "text": "以上判断是本次真实反馈支持的迁移候选，不能宣称已证明后续任意内容有效。开场第一帧暗角、某处缩小、1.1倍速、某三屏时点等属于当片指令；未获长期风格授权时，不更改所有风格的profile。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "feedback-transfer-c1f5478a7eea",
+      "phase": "analyzed",
+      "source": "references/feedback-transfer.md",
+      "line": 19,
+      "text": "在新独立段落/修订里冻结新的制作版本，并带入 `analysis/feedback-memory.json`（对应continuation的完整副本）；selection-plan写 `feedbackTransferRequired: true`。既有编码、风格包与旧运行快照不改。此用户授权的skill更新，可在下一次明确续剪时记录独立制作版本升级，不能直接回写已认可编码。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "feedback-transfer-56c9a165bd60",
+      "phase": "analyzed",
+      "source": "references/feedback-transfer.md",
+      "line": 21,
+      "text": "`analysis/feedback-transfer.json` 用memory的SHA绑定，每个items[].id写一项 decision（apply/adapt/not-applicable）、reason、targetBeatIds。apply/adapt写入当前句群及实际 expressionObligations；不适用要说明本段没有该关系，不能给所有条目同一套泛泛理由。可迁移方法保留，不适用的个案动效不硬塞进新片。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "feedback-transfer-d4114ab6f842",
+      "phase": "analyzed",
+      "source": "references/feedback-transfer.md",
+      "line": 23,
+      "text": "`qa/feedback-transfer-review.json` 绑定当前outputSha256，每项记 result、observed、encodedEvidence:{path,sha256}；采用项还要 frameNumbers。待修改项一旦属于当前授权范围，同样要实际编码复查；尚未制作时保留 pending 状态，不把“写进skill/表格”标成已改成片。review-render接入此检查，pending-review不能豁免适用反馈的遗漏。程序只能核覆盖与证据，不能自动评审审美或代替视听。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "maintenance-a6e05bfb679c",
+      "phase": "analyzed",
+      "source": "references/maintenance.md",
+      "line": 5,
+      "text": "风格：长期字体、材质、表现偏好只维护对应profile，增加版本后用register-style发布；仅当前视频的变化写工程overrides。设计证据和用户反馈留在设计工程，不打包成日后的默认案例。新风格用video-style-extraction。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "maintenance-3d664533960d",
+      "phase": "analyzed",
+      "source": "references/maintenance.md",
+      "line": 7,
+      "text": "共用制作：改.shared/video-production的工具和合同，在独立验证目录跑受影响的实际工具，再用publish_runtime.py --version发布新版本。既有版本不可覆盖；版本校验会阻止使用未发布的修改。资源库有自己的manifest和hash，新增音源须同步知识索引。引擎源保持只读。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "maintenance-85d1eb6a81f0",
+      "phase": "analyzed",
+      "source": "references/maintenance.md",
+      "line": 9,
+      "text": "旧名是兼容入口；后续维护新层，别继续向旧两个skill重复添加剪辑方法或工具。正在运行的旧任务若写回旧profile，先对比其最新hash和实际反馈，再显式迁移到新风格版本，不能无条件覆盖。旧文件与已开始工程保留。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "maintenance-aba8692d4a1c",
+      "phase": "analyzed",
+      "source": "references/maintenance.md",
+      "line": 11,
+      "text": "继续工程沿用其冻结的风格、方法、制作代码；要升级需针对当前工程明确范围并保留旧版本。新规则解决什么问题、适用条件和实际检验范围一起记录，不把一条试片的事件或镜头序列上升为通用配方。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "maintenance-2e0a926fa277",
+      "phase": "analyzed",
+      "source": "references/maintenance.md",
+      "line": 13,
+      "text": "更新run-state时合并字段，保留schemaVersion/style/source/method/runtime和材料身份，不以只含output的临时字典覆盖接续记录。resume执行结构及hash检查。交付报告绑定当前编码SHA；旧版抽帧、旧声音检查和继承的文字说明只能作外部参考，不能冒称本版验收。",
+      "failureReturn": "analyzed"
+    },
+    {
+      "id": "motion-variety-9c3e9de8654c",
+      "phase": "compared",
+      "source": "references/motion-variety.md",
+      "line": 3,
+      "text": "画面与辅助字幕按真实独立出场，分别检查同UID、同机制及同轮廓；改词、素材、颜色、ID、人物位置、任务名或必要性说明不能豁免。只允许真正承担章节导航的重复；需semanticRole=chapter-navigation和repeatException={type:chapter-transition,chapterBoundary,navigationReason,boundaryEvidence}。boundaryEvidence引用当前真实章节记录（id、role、fromChapter、toChapter），源与目标章节必须不同。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "motion-variety-c608e2922b99",
+      "phase": "compared",
+      "source": "references/motion-variety.md",
+      "line": 5,
+      "text": "一个未中断、同instance、同continuityTaskId且时段精确相接的原生过程是一次出场；离开后再进入或换独立任务是新出场。同一句群有两次独立动效也查重复，不能以相同beatId跳过。主口播静态字幕、自然原景和常驻支撑底层不用伪装成新组。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "motion-variety-2f024c5d7dd4",
+      "phase": "compared",
+      "source": "references/motion-variety.md",
+      "line": 7,
+      "text": "选型由当前语义、容量、人物、读区和词钟决定，不为避重自造库外排版。章节候选仍比较真实替代与留白。执行选择的mechanism/silhouette必须按实际结构归一化，不能靠改名规避。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "motion-variety-6646ad45361e",
+      "phase": "compared",
+      "source": "references/motion-variety.md",
+      "line": 9,
+      "text": "计划nativeChoices每次独立出场必须有occurrenceId。跨段账由前段segment-complete.json绑定的实际motion-usage生成，不接受手填priorNativeUsage或空账覆盖。只有editing-state inherit的认可/精确payload证据可继承，exactApprovedReuse布尔标志禁止。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "motion-variety-46d805dddbe8",
+      "phase": "compared",
+      "source": "references/motion-variety.md",
+      "line": 11,
+      "text": "实际账analysis/motion-usage.json的occurrences须含id、beatIds、groupId（完整UID）、kind、semanticTask、mechanism、silhouette、start/end、activeSpans、timingBasis、nativeReceipt(path/sha256)、encodedFrames、encodedObservation。连续实例另有instance/continuityTaskId；章导航另有上述例外。receiptRecords绑定真实收据。独立段输出使用whole-film表示当前输出全范围，而非声称原录音整片已交付。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "motion-variety-3ea19e95fc1f",
+      "phase": "compared",
+      "source": "references/motion-variety.md",
+      "line": 13,
+      "text": "segment_policy、motion_variety与mandatory_motion_review共同调用execution_policy.repetition；最终检查重新核前段真实收据。泛化必要性文字不再是放行条件。任一失败回compared，失效当前受影响句群的后续门禁；待审包也不豁免。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "motion-variety-e652d55f7b83",
+      "phase": "compared",
+      "source": "references/motion-variety.md",
+      "line": 15,
+      "text": "检查入/过冲/读稳/退与邻镜，诚实标注轮廓、素材和人物职责。统计用于发现惯性，不以数量证明质量，不重复渲染或扫描精确继承的认可画面。程序核身份和规则覆盖，语义/美术仍需实际观察。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-library-contract-d5bd093b5d11",
+      "phase": "compared",
+      "source": "references/native-library-contract.md",
+      "line": 3,
+      "text": "正式目录覆盖全部 visual/subtitle/recipe，不把当前统计数写成永久容量。以 uid（source:id）识别条目，root 解析相对路径；pkg:// 以该来源包根解析。HTTP /asset/ 是预览资源路由，不是执行入口。不要跨来源按同名 ID 绑定组件。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-library-contract-0a7b72541e1e",
+      "phase": "compared",
+      "source": "references/native-library-contract.md",
+      "line": 7,
+      "text": "- commercial：entrypoint/metadata.entry 按 backend 分别指向 Python、浏览器 JS 或 SVML 场景；contractPath、metadata.input_template、input_schema 提供合同、输入和 schema。缺独立合同可结合输入 schema/源码查能力，不能宣称都存在合同文件。SVML 文件本身不等于执行适配器。按 CLI 帮助及合同调用，不运行旧 legacy 分支替代已登记统一入口。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-library-contract-22727f20070d",
+      "phase": "compared",
+      "source": "references/native-library-contract.md",
+      "line": 9,
+      "text": "- codex-c：组件使用 library.runtime:Components.component；配方的 engine（如 two）只是分支选择器，不是文件入口。实际运行时在 library/runtime.py，继续读其 Components 和 CLI，确认脚本/函数签名、input 和 componentRefs，未找到前记录 execution-unresolved，不能猜测统一共享运行时。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-library-contract-5294d3b7c675",
+      "phase": "compared",
+      "source": "references/native-library-contract.md",
+      "line": 10,
+      "text": "- workbuddy：组件使用 library.runtime:component；配方 bindings.renderer 指向实际脚本，bindings.input 和 componentRefs 是必要依赖，保留本来源时钟及出口。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-library-contract-5605358a2b54",
+      "phase": "compared",
+      "source": "references/native-library-contract.md",
+      "line": 12,
+      "text": "不同来源互不保证可混用。以上是当前目录路由形态，实际条目/源合同变化时重新解析，不静默套用历史命令。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-library-contract-7093b7c7c4c5",
+      "phase": "compared",
+      "source": "references/native-library-contract.md",
+      "line": 16,
+      "text": "保存目录 SHA、UID、根目录、合同/配方/输入 schema、实际入口（脚本或 module:function，类方法保留完整符号）、调用命令或函数参数、源码 SHA、输入 SHA、参数补丁、媒体槽及类型、画布/帧率/时钟、输出 SHA 和原生 receipt。媒体类型、字体/边缘/分辨率参数是否支持要读合同和源码确认，不能从条目名称推断。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-library-contract-c816660802e2",
+      "phase": "compared",
+      "source": "references/native-library-contract.md",
+      "line": 18,
+      "text": "参数预设必须是可追踪的实际字段和值。布局/人物蒙版/运动/切换仍归原生组；作者素材记录槽位和角色。检查原生标题、素材自带字与主字幕，合并重复辅助层。新搭配保留各层时钟和 alpha 语义，验证遮挡与接力；原组合回归不认证新搭配。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-library-contract-97193575a6b9",
+      "phase": "compared",
+      "source": "references/native-library-contract.md",
+      "line": 22,
+      "text": "补充目录 example/local-path 与正式catalog分开查询。补充组需核对自己的入口、合同、样片、收据及授权／认可范围，不把个案授权当跨风格默认扩展许可。库不足先查其他合适条目／已登记变体；全局布局与槽内素材责任保持明确。跨风格的选组与编舞判断见 editing-workflow.md。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-library-contract-f0fccbe6ec75",
+      "phase": "compared",
+      "source": "references/native-library-contract.md",
+      "line": 24,
+      "text": "scripts/audit_native_catalog.py 输出每个条目的路径依赖、同源组件与路由缺口。它只做静态文件核验；模块文件存在不等于符号签名或调用成功。catalog 的 currentCallRegression 等是历史证据，不能改成本期通过。选中的条目须在独立实例实际调用，再看编码阶段和相邻镜头；未使用条目不要求为了样片全部重渲染，但不得宣称全库本期渲染通过。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-library-contract-6881f5971b52",
+      "phase": "compared",
+      "source": "references/native-library-contract.md",
+      "line": 26,
+      "text": "库能力不足时先搜其他条目或已登记变体，明确缺口和可实现替代。新增机制需要单独的扩展任务/登记/样片/合同/收据，不能在风格换肤中偷偷自写整组。源库和引擎保持只读。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-library-contract-c1f8c21b1770",
+      "phase": "compared",
+      "source": "references/native-library-contract.md",
+      "line": 28,
+      "text": "SVML 的商业库现有执行链：包根 adapter.py render-group → commercial_runtime/worker.py → commercial_runtime.special:hypit_render。读取输入 job schema 和 adapter 帮助后调用；必须在实例 bindings 中绑定已安装 tools.hypit_module、Chrome、真实媒体/字体，Hypit Build 后取得输出并完整解码。静态场景与 adapter 存在不保证运行环境/构建服务就绪；缺工具时精确报告并继续其他可用组，不偷偷改成自绘。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-render-quality-f15f8b37b467",
+      "phase": "pilot_checked",
+      "source": "references/native-render-quality.md",
+      "line": 3,
+      "text": "共用高密度绘制实现现位于 `scripts/native_hires.py`，不再每期从历史测试工程复制。独立进程中加载原生模块后，调用 `install(scale, roots)`；roots只列实际使用的原生家族目录。Pillow绘制经包装，逻辑尺寸/事件仍原样；用 `pixels(layer)` 取真实物理像素。不同原生家族有不同逻辑画幅时，分别设置当前S并核实际尺寸。它不是任意数组/OpenCV路径自动高清化的保证，需按下面逐模块核验。源文件只读，保留前后hash、原生入口、输入、真实输出精度与编码样本。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "native-render-quality-7d9e761d0089",
+      "phase": "pilot_checked",
+      "source": "references/native-render-quality.md",
+      "line": 6,
+      "text": "- 在交付尺寸检查真实字体、细线、黑描边、曲线和动态阶段，不拿容器分辨率当有效绘制精度。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "native-render-quality-655739db4c13",
+      "phase": "pilot_checked",
+      "source": "references/native-render-quality.md",
+      "line": 7,
+      "text": "- 优先原生高分辨率入口。缺入口时可用独立实例的高密度绘图后端：逻辑坐标、曲线、时钟和真实原生入口保持，字体/绘图/蒙版/crop/thumbnail/仿射在物理像素同步缩放；不替换整组排版，不修改源引擎。逐模块核验动态加载及局部导入，防止只有一半图层缩放。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "native-render-quality-d50a5fe83bd3",
+      "phase": "pilot_checked",
+      "source": "references/native-render-quality.md",
+      "line": 8,
+      "text": "- 检查数组/OpenCV路径是否偷偷降回逻辑尺寸。未升级部分如实登记；不把纯上采样说成重绘。素材槽内文字和原创图表同样需从原函数与真实字体重绘；实拍回原件采样。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "native-render-quality-0fc78c25f2e4",
+      "phase": "pilot_checked",
+      "source": "references/native-render-quality.md",
+      "line": 9,
+      "text": "- 每个使用的引擎家族先检查入/过冲/阅读/退阶段，以及alpha、边框、素材内容是否丢失。高密度后端必须处理所有实际调用的方法，尤其thumbnail更改后的逻辑尺寸。外框变清楚但内容消失不能算完成。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "native-render-quality-92e1af144fd4",
+      "phase": "pilot_checked",
+      "source": "references/native-render-quality.md",
+      "line": 10,
+      "text": "- 逐帧安全区按交付像素重新测实际字形含描边阴影。主/原生辅助字与素材内文字分别记覆盖范围；登记不全不报全片所有文字通过。平台UI未实测则保留未验证。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "native-render-quality-c7d24cfdfbf9",
+      "phase": "pilot_checked",
+      "source": "references/native-render-quality.md",
+      "line": 11,
+      "text": "- 无损中间层后只做一次发布编码。对比相同显示尺寸的旧版放大与新真实重绘，再检查编码后的文字/细线，完整解码、声音是否原样和播放器跳转。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "native-render-quality-2980290359ce",
+      "phase": "pilot_checked",
+      "source": "references/native-render-quality.md",
+      "line": 12,
+      "text": "- 低清源人物不能靠1080容器恢复真实细节。输出说明区分MG重绘、原片采样、仍受源限制的内容，不用超清标签代替证据。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "native-selection-230b7b1776d1",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 3,
+      "text": "计划→原生调用→编码观察必须闭环，具体读 [editorial-execution.md](editorial-execution.md)。不是选了原生组就完成了表达；显著语义要在最终编码验证，入场中未出现与落稳后缺失分开判断。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-2e637985d800",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 5,
+      "text": "选组前必读本文件、当前风格design-reference.json、工程完整转录及共同方法。先说明观众在本句后需要多理解什么，再决定画面动作。库查询服务表达，不以容易调用的两个组代替完整选型。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-753ffca15263",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 9,
+      "text": "校正否定、数量、单位、引用和夸张；先建立全文论证／情绪走向，再划完整句群。每句记当前状态、想让观众理解的变化、需保留上下文，以及人物／真实材料／作者示意各自能证明什么。稳定人物、结果停留、留白均是候选；它们不应成为漏掉显著关系或情绪任务的借口。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-82b033c1c0e9",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 13,
+      "text": "从目录的说明、预览、媒体槽、人物布局、时钟和出口检索，按当前任务读取少量真实候选的完整合同与样片。范围包括正式目录与已登记扩展，不只搜索熟悉ID。说明候选怎样让对象发生变化：并列／比较的顺序与共同尺度；证据／检查的当前焦点；替换前后关系；过程逐步发生；判断／情绪的短暂变化与恢复；章节与收束的接力。它们是关系维度，不是固定关系→组表。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-bfa1dc516807",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 15,
+      "text": "显著任务、改变主读层的任务以及准备重复的机制，需比较真实可用候选及“不新增动作”。记录真实UID、合同/预览依据、支持的输入及本处优劣。一个候选不支持媒体或高清入口，是执行缺口，不是语义不适合；保留创意首选与可执行替代的区别。常规同一任务延续可简记，不要求每句写固定数量的排除项。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-398f2a12ba1f",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 19,
+      "text": "按当前口播意义、语气表情、对象关系和素材条件，选择单独画面动效、单独辅助字幕动效、两者搭配或原景/停留。四种都可以成立；不要求每个句群联合选型、配齐两类或逐一比较四案，不设数量/占比，不将字幕动效限定在反问、否定等固定句型。主口播静态字幕与辅助字幕动效分开处理。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-5858b3b7bb63",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 21,
+      "text": "先确定观众需要看懂或感受到什么，再决定最有效的载体。画面可以呈现人物、资料、对象关系与过程；文字动效也能组织信息、引导注意、建立阅读顺序、承载语言节奏或表达态度。不能先固定画面组再随手补标题，也不能因画面已动而不考虑更合适的字幕机制。单用字幕动效不强配资料容器，单用画面不为凑种类附加字效，原景足够时允许稳定停留。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-4cd01fae406c",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 23,
+      "text": "新增一层看实际增益：是否补足对象归属、信息层级、阅读顺序、情绪或状态变化；若只是重复图内标题、复述同一结论、遮挡或无关装饰，就删减或替换。组合时明确主次与接管：可以同步展开、先画后字、文字引导画面或交替承接，按真实词点和原生阶段协调；不规定一律错峰。一个任务保持清楚的当前辅助主阅读层，不将此理解成禁止图文组合。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-bfd163adac0a",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 25,
+      "text": "普通承接或同任务延续可直接简记选择，沿用已有观看任务、层职责、holdReason或留白理由，不新增逐句联合选型表。出现多种有价值的表达路径、准备新增图/字层、已有表现惯性或实际试片失效时，再查看相关真实候选与留白并作有针对性的比较；不用无关候选填数量。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-e13516145f5d",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 27,
+      "text": "在自然段落及相邻句群一起回看主导载体、动静、密度和阅读接力。单句成立但连续多句只查同一类库、机械人物窗加摘要字，需重新判断字幕/画面/留白哪种更有效；不能为追求变化硬塞两类或凑比例。已有图内题、原生标题、辅助强调同义时删重复层。计划/编码检查关注表达贡献、主次、词点和真实呈现，不以是否凑齐两类判定质量。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-7eb6358acda0",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 29,
+      "text": "主字幕保持选定风格和静态字形。先给竖版主字幕保留已建立读区，再选人物和资料构图；布局不足就改原生参数、材料空白或改选机制，不下移到平台遮挡区。画面与原生字效完整接管原话时，可明确隐藏该区间主字幕，记录语言如何被完整承载及何时恢复，不能口播信息无声消失。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-c6a622375d43",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 33,
+      "text": "人物是讲解／判断／演示／让位的构图角色：原景、原生抠像、下半幅大人物、矩形或圆窗、短时无人像按本期任务选择，不默认角标或永远同一窗。资料保留真实身份；测可见内容边界，不以空容器变大冒充资料更大。辅助字与被解释对象共轴、共边或有清楚邻接，字级按角色，不能缩角落或拉扁来通过安全区。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-bed96ed85ade",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 37,
+      "text": "写可见的前状态→变化→落定/阅读→退场或下一对象接力，绑定本期实际词点。过程真是观看任务时要发生过程，而非只放结果板；只讲结果／情绪／承接时可以不新增过程。重音在句中时，不能镜头起点就提前给答案。对象未进入前不用空板等几秒。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-00262ea1b1ed",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 39,
+      "text": "每个新增原生调用核媒体类型、容量、人物几何、动效时钟、alpha及输出精度，留下源码/输入/输出hash和收据。源引擎拥有全局布局、人物蒙版和运动；原创过程素材只填支持槽。配对前先检查实际引擎时基与分辨率，不只在表里放原生名字。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-9710c66b2db9",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 43,
+      "text": "排案时和实际调用后各审画面/字幕的独立出场、主导时长、相邻轮廓与人物/资料职责。优先尚未使用且适合的机制；再次独立出场只允许有实际边界证据的章节导航；普通比较、对象回收或必要性说明不能放行重复。“风格统一”“有图片”“轻盈克制”“避免喧闹”“圆窗不好”都不能单独证明只能重复该组。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "native-selection-9a2a658bf1db",
+      "phase": "compared",
+      "source": "references/native-selection.md",
+      "line": 49,
+      "text": "看实际编码的入、过冲、落、读、退与邻镜：是不是正在解释口播对象；资料是否推进关系；情绪是否只有字幕念过；是否机械放大；人物能否读表情；字是否组成阅读单元；声音是否落在现在的动作。先定位问题层和范围，再重选/重排，不用增加动作数量掩盖选择不当。技术成功和用户认可分别记录。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "panel-first-method-ed1712d753a3",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 6,
+      "text": "2. 完整主题色、每色职责及实际配对；在口播示例里看到至少主/辅/强调角色如何协同，不能七块色卡加一张全深蓝字图。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-c292a307b5e8",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 7,
+      "text": "3. 纯背景/材质样片，说明光感、颗粒、柔光、边缘/圆角、透明与投影。屏幕里的卡片透明材质不等于人物窗要加同样模糊，保留真人可读性。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-31079dd9db32",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 8,
+      "text": "4. 字体角色表及真实中英样张：mainCaption/auxiliaryTitle/cardTitle/bodyLabel/smallNote。主字幕还要常规/强调两个色角色；文字样式独立于字体名。中文/英文对应实际文件、内部名、真实字重、TTC faceIndex、自然比例、字号基准、墨迹上限和位置。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-44b9eb941875",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 9,
+      "text": "5. 真人口播剪辑实景（不是网站工作台截图）：主字幕、辅助字/资料标签、人物与背景同时可见；标明各部分字体/颜色/职责和是否示例文案。优先用当前真实输入；没有新口播时只用用户当前明确允许的演示素材；缺输入就标缺项，不读取旧测试人物，不假称词点／语义已验证。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-5724274fc93d",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 10,
+      "text": "6. 基础库一个完整画面组＋一个字幕组：名称、来源限定UID、原始库演示、本次换肤可播放编码、真实入口/参数/收据、支持与不支持项。原版按目录预览hash，不能把自己重绘的before叫库内原样。静帧不能代替动态示例。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-a8ea83c9cba9",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 11,
+      "text": "7. 声音库/BGM/native mixer绑定与角色方案；是否已实际配声、试听。panel默认视觉可无声，声音不凭口头“绑定过”作证明。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-bed004d5df6b",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 12,
+      "text": "8. 下一步与审核范围：默认当前完整面板待审；用户明确给出的更广范围授权优先，不新增审批门槛。内部勾选/浏览器标记不是用户认可。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-450ce189411c",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 16,
+      "text": "背景和字体的新参考判断及首交复核见 [背景与字幕证据复核](background-and-type-review.md)。在实际面板中同时看纯底和原生构图，不把低对比硬圆环当成所有磨砂背景；主字幕的底框也必须独立核验。参考宣传标题与口播字幕应区分，中文迁移要写清提案依据。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-9e9fde6bdf36",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 18,
+      "text": "- 固定旧风格：把旧IP黑描边带进无描边参考。方法：每项字段都有证据/用户要求/提案来源；参考不支持的旧习惯不能默认继承。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-319520332bad",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 19,
+      "text": "- 形容词代替像素：把柔光磨砂理解成降饱和，改成灰蓝。方法：先重建可见色场与材质独立样本，再接入原生槽检查；颜色身份与表面处理分开。已认可图直接使用，转换仅限必要画布适配。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-97d02eae532f",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 20,
+      "text": "- 看不到搭配：色板完整而样图所有文字同色。方法：在同一口播阅读任务上展示标题/说明/强调/背景的色彩分工，控制字幕色数；检验真实大小下主次与对比，不能靠多颜色堆砌。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-63982a39655c",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 21,
+      "text": "- 字体只有名字：Arial汉字回退、Regular过细、用描边伪造粗重。方法：检字体内部名/face/字重和覆盖，真实样本同内容同字号比较；角色各取合适分量，不把“高级”直接等同细或粗。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-9bb260f1a8f7",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 22,
+      "text": "- 演示跑成网站：工作台UI不足以看口播字体。方法：审核载体可以是网页，但被审核对象必须是真人口播画面。示例不能替代内容合适性，明确原生布局和素材内部排版各自归属。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-216f8ba83395",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 23,
+      "text": "- 原生调用名不够：整体缩放UI虽用了基础primitive，未展示用户要的完整画面组。方法：选择保留人物/资料关系的完整原生组；原版可追溯，换肤参数和动作阶段都可见。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-0a21c4774e62",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 24,
+      "text": "- 修一处丢一块：新页面遗漏主题色，旧样张还显示旧字体。方法：每个风格一个稳定入口，章节与manifest为不变交付合同；修订时查字体/颜色影响的所有资产和文字，保留旧hash快照。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-03f472347488",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 25,
+      "text": "- 静态检查当能力认证：目录字段≠引擎可跑。方法：资源文件hash、符号/CLI、selected两组真实渲染、声音mixer小调用分别验证。静态全库审核不夸大为全库新输入成功。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-f9a03fcbe85f",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 29,
+      "text": "顶层：schemaVersion=1.0、styleId、title、profile（path/sha256）、references（[{asset:path/sha256, observation, kind:image|video}]）、palette（[{role,color,use}]）、background（asset/说明）、roleSamples、talkingExample、motionSamples、sound、resourceCheck、review。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-6d4e31ce648c",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 31,
+      "text": "roleSamples 每项含role、label、sample（path/sha256实际渲染图）、fonts（实际文件记录）、style（字号/颜色/描边/阴影/画布基准的对象）；五个role都要有。无独立cardTitle可与bodyLabel共用字体但仍说明该角色；英文不适用时说明，不伪造回退样张。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-977a2288b935",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 33,
+      "text": "talkingExample 包含asset、receipt（均文件记录）、captionRole、colorUse（颜色角色说明）、scope（静帧/演示文案/词点范围）。布局/运动归属写receipt。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-b6cb73ce8646",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 35,
+      "text": "motionSamples 至少两项：kind=visual或subtitle、uid、label、original、adapted、receipt（文件记录）、routeFiles（入口/合同等文件记录）、limitations。一个visual＋一个subtitle；uid来自资源检查绑定的目录。原样须匹配目录该UID预览，adapted匹配原生渲染收据及本期参数。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-9df9b02dd44b",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 37,
+      "text": "sound.status=bound-visual-only或scored；bgm/sfx/mixer路径已通过resourceCheck，notes说明计划/未试听。无声不强行配一个无语义叮声充数。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-8e3407690b8a",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 39,
+      "text": "resourceCheck 是check_resources.py报告文件记录。review 包含status=awaiting-user-review、scope、continuousViewing、directListening、browser（status=passed|limited，notes），limits。passed必须有实际打开及媒体交互证据，HTTP200单独用limited。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "panel-first-method-e26c9276ea5f",
+      "phase": "pilot_checked",
+      "source": "references/panel-first-method.md",
+      "line": 41,
+      "text": "每个图/视频都用hash记录；构建器使用相对URL和hash查询参数避免旧缓存。完整记录写panelManifest和state；机器检查不判断高级感或风格相似度。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "pilot-feedback-ec2016836e86",
+      "phase": "reviewed",
+      "source": "references/pilot-feedback.md",
+      "line": 3,
+      "text": "默认样片审核页提供：当前编码播放/跳转、按角色字号与常规字体样式实时预览、可编辑时间段、真实基础库画面组与辅助字幕组选择及原样预览、本段与整体意见、整批保存/导出。常规样式包含加粗、斜体、阴影开关/颜色/强度/柔化/水平垂直偏移、描边宽度/颜色和字间距；全局设置与本段覆盖均随批次保存。用户不需要把每项改动重新发一遍。明确不要交互页或已授权完整剪辑时遵循当次范围，不增加停顿。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "pilot-feedback-fa57b244fd3e",
+      "phase": "reviewed",
+      "source": "references/pilot-feedback.md",
+      "line": 7,
+      "text": "渲染器另输出同尺寸、同帧率、同时间线的**无新增文字底片**和当前文字轨道。底片保留真实原生画面构图/运动与当前声音；原素材水印不冒称已移除。浏览器加载所选实际字体文件，叠加主字幕、辅助标题、批注、开场等轨道。不能在已有烘焙字幕的视频上再叠一个新字号，也不能缩放整段视频冒充调字号。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "pilot-feedback-c383f6774652",
+      "phase": "reviewed",
+      "source": "references/pilot-feedback.md",
+      "line": 9,
+      "text": "页面标明字号单位和预览范围：实时预览用于字级/颜色/读区判断；原生字效动作与精确墨迹、字距、阴影、遮挡以重渲染后的编码为准。用户选组是修改要求，不表示组已适配或已应用。只能列真实目录UID、类型和可用原样片；不伪造兼容性，原样片缺失如实说明。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "pilot-feedback-05dca21d3ade",
+      "phase": "reviewed",
+      "source": "references/pilot-feedback.md",
+      "line": 11,
+      "text": "实时加粗/斜体可能由浏览器模拟；执行时优先使用实际Bold/Italic字面，缺少时按用户允许的原生扩墨/斜度参数处理并记录，不能冒称原字体已有该字重。字体样式修改按角色或片段保留，成片重新检查字形、描边、阴影和字距的最终墨迹边界。默认加载当前真实设置，不能为了补控件把所有风格预设成粗边重影；也不能把“无描边”的设计约定当成不给用户提供描边开关的理由。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "pilot-feedback-fd18412cc9b5",
+      "phase": "reviewed",
+      "source": "references/pilot-feedback.md",
+      "line": 13,
+      "text": "已确认的角色字体/字面颜色默认锁定。反馈只改字号时，不连带换字族、字色、背景皮肤。不能为通过对比度静默改成黑字；先处理用户允许的阴影、阅读面或原生构图，仍有不足记录实际限制。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "pilot-feedback-dd7691c0e8d3",
+      "phase": "reviewed",
+      "source": "references/pilot-feedback.md",
+      "line": 17,
+      "text": "- `roles`：按实际职责命名；每项含 `label,family,fontPath,size,color`，size为当前编码像素；fontStyle提供当前实际加粗、斜体、阴影、描边和字距，不能把控件默认值伪装成实际成片设置。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "pilot-feedback-387b1e251c42",
+      "phase": "reviewed",
+      "source": "references/pilot-feedback.md",
+      "line": 18,
+      "text": "- `tracks`：每项 `id,role,text,start,end,x,y`；x为居中锚点，y为墨迹顶；可含 `shadow:{color,blur,dx,dy}`，只有当前可见的完整语言与批注。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "pilot-feedback-b51c11ded7ca",
+      "phase": "reviewed",
+      "source": "references/pilot-feedback.md",
+      "line": 19,
+      "text": "- `segments`：每项 `id,label,start,end,current`，按实际句群及编排写默认时间段，不固定为某个旧片的顺序。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "pilot-feedback-364c64276c28",
+      "phase": "reviewed",
+      "source": "references/pilot-feedback.md",
+      "line": 26,
+      "text": "入口是 `/review/`。工具复制字体、UI和本地反馈服务到工程，保存工具hash。旧工程接入是显式的审核工具扩展，不替换其冻结渲染runtime、方法或风格快照。检查当前原片与实时字号切换、真实字体加载、片段定位、库预览、刷新恢复、整批保存和导出；测试提交必须在隔离副本进行，不能把模拟意见留作真实用户反馈。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "pilot-feedback-1caf1fa0d9bf",
+      "phase": "reviewed",
+      "source": "references/pilot-feedback.md",
+      "line": 30,
+      "text": "保存到 `feedback/latest.json` 与独立history，绑定原样片SHA、reviewId、风格/源身份、字号、逐段UID搭配、范围和原话。浏览器草稿与已落盘提交分别标识；保存成功才说已提交。旧标签页版本冲突不能覆盖新意见。保存不启动任意命令、不自动触发Codex、不等同认可成片或发布风格。告知用户保存后回到对话说“按已保存意见修改”，无需逐项复述。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "pilot-feedback-d1b5ead92445",
+      "phase": "reviewed",
+      "source": "references/pilot-feedback.md",
+      "line": 32,
+      "text": "继续修片时先读 `run-state.feedback` 和 `feedback/latest.json`，核原样片身份。运行 `<原审核工程>/review/tools/feedback_resolution.py --run <原审核工程>`（也可用共享 `tool feedback-plan`）建 `analysis/feedback-resolution.json`：每项原话/字号/时间段/组搭配为待处理任务，不能生成就标已落实。保留原片，在独立修订中统一落实；组搭配按真实接口、材料、词点、文字读区核验，不兼容时记录原因与实际替代，不能偷偷换组。检查相邻镜、移除动作对应旧声、重编码和当前QA；HTML逐项显示已落实/受限/未做与对应编码证据。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "pilot-feedback-c7b370569eb3",
+      "phase": "reviewed",
+      "source": "references/pilot-feedback.md",
+      "line": 36,
+      "text": "“只改本片”留工程；“长期风格偏好候选”先保留原话、理由、适用条件和待验证状态。修订样片获确认后，把明确长期字体/字号/字色/动作气质更新到该style的新版本，维护唯一共享profile；用户已明确要求立即永久生效的具体选择无需再次求确认。把表达方法与风格偏好分开；当前组ID、组序列、个人材料、时间戳、声点只作本片证据，不固化为新片配方。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "pilot-feedback-4d9964a5e221",
+      "phase": "reviewed",
+      "source": "references/pilot-feedback.md",
+      "line": 38,
+      "text": "更新后以新任务验证可迁移范围；反例用于收窄/撤回规则。新片读取该风格已认可的最新偏好，旧工程继续自身快照。没有真实反馈或认可，不能声称模板已学习成功。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "preproduction-275dada56d38",
+      "phase": "choreographed",
+      "source": "references/preproduction.md",
+      "line": 3,
+      "text": "先读[语义分段与禁止循环](semantic-segments.md)。全片理解、分段制作：每次只制作当前约一分钟的语义段，完成后再推进下一段，最后拼接；跨段已用组账不能清零。preflight先检查segmentExecution、priorNativeUsage、当前句群素材搜索与复用，泛化重复理由不再放行。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "preproduction-4a04adb0408e",
+      "phase": "choreographed",
+      "source": "references/preproduction.md",
+      "line": 7,
+      "text": "1. 理解完整录音和当前用户反馈，恢复选定风格的真实面板。先判断句群的观看任务、关系、情绪与前后状态，再看真实原生候选。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "preproduction-7126f6bd6523",
+      "phase": "choreographed",
+      "source": "references/preproduction.md",
+      "line": 8,
+      "text": "2. 在现有 `selection-plan.json` 写齐当前语义段的每个句群的画面、辅助字幕、情绪和声音职责（`expressionRoles`）、人物/资料/阅读交接、真实词点、候选取舍和少重复判断。每句群的 `musicDecision:{decision,reason}` 与全局音乐方案对应。未新增的画面/辅助字幕层可复用已有holdReason、观看任务或留白说明，不强制每句联合选型、另填两类比较表或配齐两类；声音/音乐的使用或留白仍须有本句依据，不能漏掉整个专业环节。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "preproduction-1a680678640b",
+      "phase": "choreographed",
+      "source": "references/preproduction.md",
+      "line": 9,
+      "text": "3. `sound-decisions.json` 保持原 opportunities schema，以 `beatIds` 关联句群。先比较主语义/情绪、运动辅声、持续段/尾音和留白，再决定源/切片/时点。`music-decisions.json` 同时决定 use/silence/preserve、任务/情绪/节奏/人声空间、真实候选、选择和结束方式；不用到成片后才补BGM。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "preproduction-c8bb8f0d91b4",
+      "phase": "choreographed",
+      "source": "references/preproduction.md",
+      "line": 10,
+      "text": "4. `selection-plan.voiceBrief` 冻结本片原声文件身份、speed、pitch和levelApproach；`renderBrief` 冻结width/height/fps/nativeRasterStrategy。先用本片有声句群准备少量代表主声与持续辅声，测声体、人声参考、音乐遮蔽；`audio-calibration.json` 绑定 voiceSource、measurementEvidence 和 examples（id/role/preparedEvent/bodyDbfs/speechReferenceDbfs/bodyVsMusicDb）。没有直接听过要如实记录，校准不能冒称听感通过。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "preproduction-d40618978a82",
+      "phase": "choreographed",
+      "source": "references/preproduction.md",
+      "line": 11,
+      "text": "5. `production.py preflight --run <工程>` 直接运行既有视觉/选声判断检查、当前段逐句群声音覆盖、音乐计划和校准检查；缺项在开工前处理。素材准备、库候选预览和代表声点校准允许提前；不得借“样片”绕过整段制作前判断。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "preproduction-f89577263be1",
+      "phase": "choreographed",
+      "source": "references/preproduction.md",
+      "line": 12,
+      "text": "6. 画面job由当前句群决定，`nativeChoices[].renderInput` 绑定真实输入path/SHA；实际入口拒绝计划外UID或不同job。选声完成后每个事件保存 `nativeEvent`（原生混音器实际asset_id/anchor_seconds/source_start_seconds/trim_duration_seconds/gain_db/pan），`compile-sound` 从这些事件生成请求；`mix --run ...` 验计划身份、事件清单、时点/时长与请求一致，再调用原生混音器。处理后文件另留源与预处理收据，不能换文件冒充原源。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "preproduction-d9a0d2476a43",
+      "phase": "choreographed",
+      "source": "references/preproduction.md",
+      "line": 13,
+      "text": "7. 渲染/混音从同一份当前方案执行，不另起临时默认配置或声点表。发生新判断先改受影响句群，再刷新派生输入；纯增益微调只重校准/混音，纯音频修订复用原画面payload，不重新画画面。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "preproduction-c6481a7857b5",
+      "phase": "choreographed",
+      "source": "references/preproduction.md",
+      "line": 15,
+      "text": "末端只核当前输出与方案有没有偏离、声音是否完成职责及实际编码问题。`ready` 重新调用正式验收，任意侧文件写 complete=true 不能代替。`pending-review` 只表示等待用户判断，不豁免未做的方法。无法直接试听/连续观看等限制保留，不虚构已做。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "preproduction-96091ebeb45f",
+      "phase": "choreographed",
+      "source": "references/preproduction.md",
+      "line": 17,
+      "text": "这些程序能拦缺项、未校准、计划外调用和过期证据，不能代替选型判断，也不能从系统权限上阻止模型自行运行shell或伪造观察。禁止绕过入口，不能声称已实现无法绕过的审美自动机。新任务冻结新版本；旧任务不静默升级。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "preproduction-22f1284a3307",
+      "phase": "choreographed",
+      "source": "references/preproduction.md",
+      "line": 19,
+      "text": "当前强约束字段、逐条规则覆盖、素材槽probe和自动失败失效见[强约束协议](enforced-execution.md)，不使用旧任意evidence合同。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "quality-abaf18a93de9",
+      "phase": "reviewed",
+      "source": "references/quality.md",
+      "line": 3,
+      "text": "所有风格使用同一原生目录、字体资源、SFX/BGM和混音器，风格不另带渲染器或音效副本。源引擎只读。原生布局／人物蒙版／容器／运动归真实条目，原创SVG与过程媒体只进入实际支持槽。见 native-library-contract.md 与 native-render-quality.md。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "quality-d22f910cb7be",
+      "phase": "reviewed",
+      "source": "references/quality.md",
+      "line": 5,
+      "text": "透明圆角素材编码RGB前，合成到准确场景背景局部；不能直接把透明黑转RGB，亦不能整张照片按颜色擦边。风格的边线规则只影响对应材质，不擅改人物、照片和字形。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "quality-9ebb364544ea",
+      "phase": "reviewed",
+      "source": "references/quality.md",
+      "line": 7,
+      "text": "源允许时使用真实原生1080等交付尺寸；低清源、数组蒙版或中间环节限制如实报告。查最小实际栅格与真实字形，不用提高最终尺寸／码率冒称恢复。无损／高保真中间层与PCM混音，发布尽量一次有损编码。CRF、增益、FPS、字幕位置由当前素材和检查确定，不冻结旧值。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "quality-f6b43bc44cac",
+      "phase": "reviewed",
+      "source": "references/quality.md",
+      "line": 9,
+      "text": "检查实际编码的入／过冲／读／退和邻镜，字体、内容边界、alpha、脸、所有重要字与平台遮挡。字幕审查显式传当前profile；数字安全边界通过不说明构图或真实UI通过。完整解码、帧数时基、音频有限值／峰值／同步／单声道兼容分别核。能直接试听才记听过，启动播放不是听觉判断。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "quality-ec8f2c12d768",
+      "phase": "reviewed",
+      "source": "references/quality.md",
+      "line": 11,
+      "text": "只做检查所需输出，不因集成skill而自动开始试剪、发布或发消息。默认高质量MP4及目录；HTML依任务与报告要求，用户明确不要则不加。当前任务认可范围绑定具体版本，不继承旧测试片段、镜头表、曲目和事件增益。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "semantic-segments-313f9daa2747",
+      "phase": "compared",
+      "source": "references/semantic-segments.md",
+      "line": 3,
+      "text": "用户明确的新制作规则（2026-11-15），优先于旧文档中“表达需要即可复用”的宽泛例外。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "semantic-segments-0943d7bd2bad",
+      "phase": "compared",
+      "source": "references/semantic-segments.md",
+      "line": 5,
+      "text": "- 先理解全片，再按约一分钟的完整语义单元分段制作；不是按整60秒硬切。逐段深入分析、选素材、比较原生机制、编排、内部检查和编码，当前段完成后再做下一段，最后拼接。整片授权仍有效，不因此每段额外等待审批；用户要求分段审看时遵从。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "semantic-segments-9496255639a0",
+      "phase": "compared",
+      "source": "references/semantic-segments.md",
+      "line": 6,
+      "text": "- 全片共用已用动效账，分段不清零。禁止把前段动效组序列轮换/循环铺到后段；禁止独立任务重复画面动效、字幕动效、同机制或换ID却同轮廓。只有真正承担章节切换等统一导航职责的动效可重复，须有具体章节边界与导航用途；“不同素材/不同任务/适合/统一风格/有必要性文字”均不能豁免。一个未中断实例内持续解释不算重新出场；修复或精确保留已认可原片不算新增复用。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "semantic-segments-cac9419fed62",
+      "phase": "compared",
+      "source": "references/semantic-segments.md",
+      "line": 7,
+      "text": "- 优先寻找本地素材或者用户提供的素材，并且再用MG／SVG辅助原生基础动效。不是“没有素材才用MG/SVG”：真实素材承担证据/对象身份，MG/SVG辅助关系、过程与强调，两者结合当前口播分配职责，不强迫每句话堆装饰。记录搜索位置、用户素材、实际源身份及辅助用途；MG/SVG只进入原生支持槽，不替代全局排版与运动。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "semantic-segments-2b0f029a3c16",
+      "phase": "compared",
+      "source": "references/semantic-segments.md",
+      "line": 8,
+      "text": "- 每句群先写口播意义、情绪和论证作用、观众前后理解变化，再确定实际素材状态变化。画面、辅助字幕、音效与音乐让位都对齐真实词点和可见动作；动作结束则相应声尾结束/自然释放。保留有理由的无新增动作/声音，不为凑数量逐字配声。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "semantic-segments-c7c5eb604323",
+      "phase": "compared",
+      "source": "references/semantic-segments.md",
+      "line": 9,
+      "text": "- 制作前在同一selection-plan登记 `segmentExecution`：`mode=semantic-sequential`、`activeSegmentId`、`segments:[{id,beatIds,semanticBoundaryReason,status}]`。只有一个active；其余是planned或complete，下一段开始前当前段必须complete。预先理解全片不等于同时批量制作全片。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "semantic-segments-cd931a2313f1",
+      "phase": "compared",
+      "source": "references/semantic-segments.md",
+      "line": 10,
+      "text": "- 已做前段的真实动效账由completionReceipt绑定的usage自动导出，priorNativeUsage不接受手填替代。当前段各nativeChoice记录归一化mechanism与silhouette；重复仅可用 `repeatException:{type:'chapter-transition',chapterBoundary, navigationReason}`，且实际确为导航动效。每句群 `materialDecision:{strategy:'existing-local'|'authored-mg-svg'|'presenter-only',searchRoots,reason,...}`；前两者需有真实 `sources:[{path,sha256}]`，原创还需支持该槽的nativeSlot说明。引用源不是证明已植入，最终调用收据仍须对应。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "semantic-segments-7326ec95fbad",
+      "phase": "compared",
+      "source": "references/semantic-segments.md",
+      "line": 12,
+      "text": "失败回到选型/编排，在制作前阻断；不能靠末端补理由表把循环放行。字段核验不是审美认证，不能诚称技术通过就是完整按方法完成。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "semantic-segments-1ce43a25c765",
+      "phase": "compared",
+      "source": "references/semantic-segments.md",
+      "line": 14,
+      "text": "执行以enforced-execution.md v2为准：前段complete必须有不可变完成收据，当前段独立实例；布尔认可复用不放行。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "sound-and-delivery-99cfc70e5cf6",
+      "phase": "reviewed",
+      "source": "references/sound-and-delivery.md",
+      "line": 3,
+      "text": "混音前必须读 [实际配声与声体检查](sound-mix-execution.md)，落实逐源声体/相位、语义主辅、尾音、局部让位及真实分轨检查；选声记录与峰值通过不能替代。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "sound-and-delivery-aee93cd52b72",
+      "phase": "reviewed",
+      "source": "references/sound-and-delivery.md",
+      "line": 5,
+      "text": "配声前读sound-judgment.md、emotion-and-sound.md与本期sound-brief。当前完整库身份以resources.json与runtime-assets.json为准，不把历史102/123/125条数当上限。refresh只在发现资源更新时执行；先保留清单与hash，再重建画像。主库、用户命名音效、保存的教程裁切各保留身份，preferred_asset_id只表示曾保存/优选的片段，不证明纯净独立。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "sound-and-delivery-8702b5b78495",
+      "phase": "reviewed",
+      "source": "references/sound-and-delivery.md",
+      "line": 7,
+      "text": "按完整语义、情绪、可见动作三轴盘点机会。主声表达判断/体验，辅声承托运动；不能用鼠标点击代替告诫或用轻滑代替受挫。长声覆盖真实持续区间并自然收尾，短声锚定有效起音/瞬态/接触。并列保持系列而非随机换音色；动作删除同步清掉旧声点。候选名、频谱、峰值不能证明听感。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "sound-and-delivery-03200f3be2b0",
+      "phase": "reviewed",
+      "source": "references/sound-and-delivery.md",
+      "line": 9,
+      "text": "声音闷小先看声体、源切片/污染、相位和遮蔽，再调事件增益或频段/音乐让位，不抬整片补救。保存voice/FX/music/mix PCM与源ID/hash、切片、词点/阶段、增益、声像、duck。旧曲目和固定事件次数不带到新片。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "sound-and-delivery-66c6d200a0a2",
+      "phase": "reviewed",
+      "source": "references/sound-and-delivery.md",
+      "line": 11,
+      "text": "完整原片探测尺寸/SAR/旋转/帧率/时长/声道/采样率。高清按native-render-quality.md查最小栅格，文字/线条/蒙版在真实交付像素重绘，实拍回原件；不能把上采样叫恢复。无损/高保真中间层和PCM后尽量一次有损发布。编码参数按本期画面检查，不以文件大证明清晰。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "sound-and-delivery-ae9e50b723d2",
+      "phase": "reviewed",
+      "source": "references/sound-and-delivery.md",
+      "line": 13,
+      "text": "交付前看实际编码阶段与相邻切口，核真实词点、否定/数目、脸与资料、字形/alpha；全量解码与帧数时基、峰值/有限值/静音/同步/单声道分别核。能直接试听则听关键机会与接缝，不能听就明确范围。播放器实际打开/播放/暂停/中尾跳转与结束，确认跳转后稳定在目标附近，不以立即设置currentTime当成功。未连续观看或直接听不得写成听感通过。",
+      "failureReturn": "reviewed"
+    },
+    {
+      "id": "sound-decisions-299767232507",
+      "phase": "choreographed",
+      "source": "references/sound-decisions.md",
+      "line": 3,
+      "text": "创建 `analysis/sound-decisions.json`，顶层为 `opportunities` 数组。机会来自完整句群的画面、辅助字幕、情绪和判断，按实际表达合并，不给每秒或每个词强制建项。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-decisions-c1e4c3a78951",
+      "phase": "choreographed",
+      "source": "references/sound-decisions.md",
+      "line": 6,
+      "text": "- `id`, `spokenMeaning`, `visibleAction`, `salient`, `requiredRoles`（角色ID见sound-families），`intensity`（本句1–3，不是源音量）。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-decisions-682106feb671",
+      "phase": "choreographed",
+      "source": "references/sound-decisions.md",
+      "line": 8,
+      "text": "- `comparedCandidates`记录实际候选ID与比较理由，不是选声目录的完整复印。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-decisions-38dc8ce2a782",
+      "phase": "choreographed",
+      "source": "references/sound-decisions.md",
+      "line": 9,
+      "text": "- `events`每项：`assetId`, `sha256`, `semanticRole`, `primaryOrSupport`, `anchorSeconds`, `sourceStartSeconds`, `durationSeconds`, `alignment`（有效起音/主瞬态/持续区间），`auditionStatus`（实际范围；未听写`not-directly-auditioned`）。需要时加`peakOffsetSeconds`, `naturalTailEnd`, `gainDb`, `musicRoom`, `transferReason`（知识库未列出的功能转用理由），`nativeActionReceipt`。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-decisions-6e60cd8addc9",
+      "phase": "choreographed",
+      "source": "references/sound-decisions.md",
+      "line": 11,
+      "text": "混音时为显著主声记录本期实际声体、旁白/音乐遮蔽与目标理由，执行sound-mix-execution.md和sound_mix_audit.py。固定gainDb并不证明可辨，实际分轨重建和本句对比才能发现丢失声体。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-decisions-82881ee924b8",
+      "phase": "choreographed",
+      "source": "references/sound-decisions.md",
+      "line": 13,
+      "text": "主声完成语义或情绪，辅声完成必要运动；一个声音可以同时承担二者，明确它的主要职责即可。合理的新转用写理由，不能被既有标签禁止。主口播字幕静态，不能为它虚构打字动作。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-decisions-cd05e3d9e847",
+      "phase": "choreographed",
+      "source": "references/sound-decisions.md",
+      "line": 15,
+      "text": "配声前 `sound_knowledge.py recommend --role <role> --query <context> --limit 0`比较候选；混音后 `sound_knowledge.py review --plan <本期>/analysis/sound-decisions.json`检查身份和漏项。发现与原声/画面的不适配需由助手修正，不能让数值通过冒充听感通过。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-decisions-23e51774e060",
+      "phase": "choreographed",
+      "source": "references/sound-decisions.md",
+      "line": 17,
+      "text": "`comparedCandidates`须使用真实库ID，并逐候选写本处的`reason`：声义、音色/声体、时间形态、旁白遮蔽或明确留白理由。复制画像说明/basis不等于比较。`finalMixInput`记录最终编码实际PCM的path/SHA，供review-render核对混音审计与编码输入。源未耳听、峰体处理未听过，继续标未验证；不能用更高RMS替代音色判断。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-judgment-829f840ff7a3",
+      "phase": "choreographed",
+      "source": "references/sound-judgment.md",
+      "line": 3,
+      "text": "每期声音设计前读取本文件，按表达任务用 `sound_knowledge.py recommend` 查询 `sound-knowledge.json`，不必把全库资料一次灌入上下文。后者覆盖当前运行库全部声源的稳定ID/SHA、候选表达、使用边界、声音时间特征、原教程依据及用户纠正。它是可检索的判断资料，不是自动定案的选声表；不把未经耳听的音色或候选用途写成事实。来源变了按SHA重建，不能拿旧序号套新文件。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-judgment-124429252d45",
+      "phase": "choreographed",
+      "source": "references/sound-judgment.md",
+      "line": 7,
+      "text": "先看完整句群和当前画面，写清这一声应让观众感受到什么。信息关系（并列、选择、纠错、完成）、人物态度（无奈、惊讶、告诫、得意）、视觉运动（纸片、位移、收束、接触）是不同判断轴。否定、引用、反问、夸张和真实经验先分清；“不会崩溃”不配正在崩溃。强度以台词和画面为准，不以声源的名称为准。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-judgment-16483d4d47ff",
+      "phase": "choreographed",
+      "source": "references/sound-judgment.md",
+      "line": 11,
+      "text": "`sound_knowledge.py recommend --role <用途> --intensity 1|2|3 --window <可用秒数>` 从全库比较，不靠名字包含某词。角色可组合：主声表达语义，辅声表达运动；两者重复时留一个更准确的声音。`--limit 0`查看全部匹配，当前推荐前几条不是白名单。没找到合适候选时扩大邻近表达族、查看全库与真实教程，不能把窄检索当成资源不存在；新增未画像资源显示为待认识，不自动排除或虚构用途。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-judgment-ba461fafe112",
+      "phase": "choreographed",
+      "source": "references/sound-judgment.md",
+      "line": 15,
+      "text": "同级枚举先建立共同音色、完整声体和实际落稳，再用间距与重量递进。持续检查用有持续质感的源，逐字才配书写节奏；稳定文字不持续响键盘。投入等过程可用持续声承托下落，短声收口。聚焦、标题上移、判断分别识别职责；聚焦不自动配闪亮魔法尾音，普通显现不自动配成功声。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-judgment-39b756f13b3d",
+      "phase": "choreographed",
+      "source": "references/sound-judgment.md",
+      "line": 22,
+      "text": "2. 先听几种表达形态，再在同族比较音色/重量/尾音。候选的开始、主瞬态和持续段要与其职责一致；不要为了套一个好听录音而改内容含义。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-judgment-df2bf8e02c41",
+      "phase": "choreographed",
+      "source": "references/sound-judgment.md",
+      "line": 24,
+      "text": "4. 同一声源的不同切片可能承担不同角色；保存切片有效起音、主瞬态偏移和自然尾音。已认可旧片的切片只是原例，不能当新片通用时间窗。`anchor+offset`是混音器素材起点，不会自动把峰值放到视觉落点。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-judgment-4b0fe5018a98",
+      "phase": "choreographed",
+      "source": "references/sound-judgment.md",
+      "line": 25,
+      "text": "5. 并列先建立共同音色，再以间距、重量和最后收束形成句法。选择、纠错、结论或情绪转折可换声音身份；不为了避免重复把同级项做成杂乱音色。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-judgment-725ce17e266b",
+      "phase": "choreographed",
+      "source": "references/sound-judgment.md",
+      "line": 26,
+      "text": "6. 人声/BGM/FX分轨。声闷或听不清先查切片声体、相位/声道、音乐与旁白遮盖，再调整增益或必要的频段；不直接抬整片。只剩尖峰、尾音截断、强弱关系错误都不能靠峰值数值解释为好听。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-judgment-4eb2ed6eddb5",
+      "phase": "choreographed",
+      "source": "references/sound-judgment.md",
+      "line": 27,
+      "text": "7. 真正对比音画组合：在本句、前后接缝、全段节奏与常见播放音量下检查。连续录音里的笑声、尖叫、人群、提示音可能改变人物态度或增加另一说话者，须适合IP；教程截段检查人声/配乐污染。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-judgment-b6316ce92eb0",
+      "phase": "choreographed",
+      "source": "references/sound-judgment.md",
+      "line": 31,
+      "text": "选声后按 [从判断到混音](sound-mix-execution.md)落实；声音身份正确但声体埋没仍未完成职责，不以统一衰减或风格轻盈跳过逐声点检查。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-judgment-0cb3b4a3d181",
+      "phase": "choreographed",
+      "source": "references/sound-judgment.md",
+      "line": 33,
+      "text": "`init_run.py`自动生成 `analysis/sound-brief.json`，记录方法/全库知识/用户标注/认可成片事件的路径、SHA和覆盖状态。知识缺失或过期写明，不能标已加载。配声前可用 `sound_knowledge.py bootstrap --run <本期目录>` 重新生成。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-judgment-b16e1fbfe1d5",
+      "phase": "choreographed",
+      "source": "references/sound-judgment.md",
+      "line": 35,
+      "text": "每项声音决策记录：语义与画面任务、主/辅/留白、角色和强度、比较候选、最终选择理由、实际源ID/SHA、词点/阶段、素材起点与主瞬态偏移、结束/尾音、遮盖处理、试听范围。`sound_knowledge.py review --plan <声音决策JSON>`查已知错误：有情绪任务却只配运动声、警告误用确认声、已删动作遗留声、源身份不符、缺实际时点或试听范围。它不能判断审美合格或替代耳听。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-judgment-946e7f195456",
+      "phase": "choreographed",
+      "source": "references/sound-judgment.md",
+      "line": 37,
+      "text": "交付前助手主动回查所有已识别的显著语义机会及相邻切口；无法直接耳听就如实写出，不把技术QA或用户曾认可旧片当新片听感通过。应把能内部发现的机械配声、漏配、无关音、闷小声和尾音冲突先修掉，不能等用户逐词提醒。不能保证每条新视频免校验一次成功，也不把反馈流程变成默认让用户替助手选声。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "sound-mix-execution-8a27d1ac421e",
+      "phase": "pilot_checked",
+      "source": "references/sound-mix-execution.md",
+      "line": 8,
+      "text": "- 轻度无奈、明显受挫、从困惑到明白要有强弱与身份变化，不把所有负面体验做成同一重击，也不把所有落字当答对。鼓、利刃、撞击等允许跨物体转用，按声体/冲击/尾音及语境比较全库。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "sound-mix-execution-7d57fa0dd8ad",
+      "phase": "pilot_checked",
+      "source": "references/sound-mix-execution.md",
+      "line": 9,
+      "text": "- 并列先有同族声体和落稳，再用间距、重量或最后收口形成句法。干薄响指不等于清楚；换有完整声体的短啵/卡嗒，优先于加尖峰。声闷时比较明亮来源与局部存在感处理，保留有用重量。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "sound-mix-execution-f94c6448da36",
+      "phase": "pilot_checked",
+      "source": "references/sound-mix-execution.md",
+      "line": 10,
+      "text": "- 长声承托正在持续的输入、检查、显现或强调区间，自然尾音随表达收束；读稳后停止。不把所有长源裁成短点，不为稳定主字幕捏造键盘。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "sound-mix-execution-a79fd6277618",
+      "phase": "pilot_checked",
+      "source": "references/sound-mix-execution.md",
+      "line": 11,
+      "text": "- 聚焦按收束/干吸表达，普通暗角不自动附闪亮魔法尾音。禁用/批准按原反馈语境迁移，不把某时点变成全局音色禁令。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "sound-mix-execution-0113806e90c8",
+      "phase": "pilot_checked",
+      "source": "references/sound-mix-execution.md",
+      "line": 16,
+      "text": "先在本片录音的有声句群中校准代表主声与持续辅声，再批量生成声音请求，见[前置制作](preproduction.md)。不能取重音恰逢气口的几十毫秒来决定增益；测量使用邻近有声20ms窗口的稳健参考。主声须声明声体/活动人声/音乐三项本期目标；主声声体低于同期音乐不能自动通过。阈值只作本片检查边界，不是固定全库增益或听感认证。完整并列组先建立系列声体，不让词间气口造成无意的几十dB差异。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "sound-mix-execution-c37acd27d2fe",
+      "phase": "pilot_checked",
+      "source": "references/sound-mix-execution.md",
+      "line": 18,
+      "text": "1. 核源ID/SHA，听/查看完整候选与计划切片，辨静音头、主瞬态、持续声体和释放尾音。记录真实试听范围；教程截段另查人声/配乐污染。未听不能写纯净或适配已听证实。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "sound-mix-execution-7404d422aaf9",
+      "phase": "pilot_checked",
+      "source": "references/sound-mix-execution.md",
+      "line": 19,
+      "text": "2. 同一个切片按原生混音器的单声道折叠检查相消；需选完整声道时实例内另存，保留原源。高尖峰而声体弱，先换片段/源；必要峰体控制记录算法，不统一压缩代替选择。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "sound-mix-execution-bba9c381bee2",
+      "phase": "pilot_checked",
+      "source": "references/sound-mix-execution.md",
+      "line": 20,
+      "text": "3. 依据本句旁白、音乐、主辅层级确定事件声体与瞬态。gain_db=-20不是绝对响度。同一增益作用不同源相差很大；禁止给全片套统一衰减区间，也不把固定dBFS或FX/旁白比例写进风格。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "sound-mix-execution-16c0537230a1",
+      "phase": "pilot_checked",
+      "source": "references/sound-mix-execution.md",
+      "line": 21,
+      "text": "4. 语义瞬态对实际词重音；运动声对原生起势/过程；接触声对落稳。anchor只是文件起点，要减源内偏移。画面早于口播重音时可先轻起过程，主声等词点，不提前到铺垫词。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "sound-mix-execution-9c020fbddced",
+      "phase": "pilot_checked",
+      "source": "references/sound-mix-execution.md",
+      "line": 22,
+      "text": "5. 分轨后逐事件测实际增益下20ms有效声体、峰值、声体/旁白、声体/音乐及尾音。不足就解决源、切片、相位、增益与局部BGM让位，不抬整片或压低全程旁白伪造改善。让位用平滑包络，不硬切音量台阶。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "sound-mix-execution-01db1e23fa1d",
+      "phase": "pilot_checked",
+      "source": "references/sound-mix-execution.md",
+      "line": 23,
+      "text": "6. 在本句、接缝、全段常见音量下检查角色、听字、主辅及尾音。同位置A/B保持播放器音量一致，不各自自动归一化。不能直接耳听则明确待听，但内部能发现的极弱片段、错声义、错时点和断尾先修正。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "sound-mix-execution-64ad8d4a1acd",
+      "phase": "pilot_checked",
+      "source": "references/sound-mix-execution.md",
+      "line": 27,
+      "text": "运行 `production.py tool sound-mix -- --plan <mix-audit-plan.json> --output <qa.json>`。输入voice/music/fx/mix各自path,gainDb；events含实际renderedEventPath、anchorSeconds、mixGainDb、semanticRole、primaryOrSupport、必要pan、本事件expectation。增益包含最终母线；音效输入为混音器实际使用的预处理文件。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "sound-mix-execution-969d90293046",
+      "phase": "pilot_checked",
+      "source": "references/sound-mix-execution.md",
+      "line": 29,
+      "text": "expectation可写本期minBodyDbfs、minBodyVsVoiceDb、minBodyVsMusicDb和理由，是本事件回查边界，不是全库标准。显著主声不可缺。工具重建FX和总混音，检查实际计划与测量/未达项。数值通过不证明音色、听清度或审美通过。编码另核AAC峰值/同步、全量解码及播放器声音开关/音量。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "sound-mix-execution-4e51da5c21d6",
+      "phase": "pilot_checked",
+      "source": "references/sound-mix-execution.md",
+      "line": 31,
+      "text": "保存决策、源与预处理SHA、切片/包络、原生收据、分轨、混音检查和试听状态。报告区分方法接入、信号检查与实际听感。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-implementation-6b9654d9d0b3",
+      "phase": "pilot_checked",
+      "source": "references/style-implementation.md",
+      "line": 5,
+      "text": "先按 [背景与字幕证据复核](background-and-type-review.md) 识别参考角色。底框／遮罩与描边、投影分别记录；none 要在样图中落实为没有。白色字幕优先放在参考支持且语义合适的实拍阅读区，不擅自加深色圆角条。英文原字体未知时保留未知并给实际相近字形样张，不以品牌字标推断全部正文。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-implementation-ca378263ee0e",
+      "phase": "pilot_checked",
+      "source": "references/style-implementation.md",
+      "line": 7,
+      "text": "每个文字角色记录中文与英文实际字体文件、SHA256、字体内部 family/face、实际字重/可变轴、目标画布下字号区间、行距/字距、最大墨迹宽高、颜色、描边与阴影数值、阅读位置和动效拥有者。角色至少覆盖本片实际存在的主字幕、辅助标题、卡片标题、标签、重点/结论；不存在的角色写不适用，不硬添。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-implementation-bc514251a10d",
+      "phase": "pilot_checked",
+      "source": "references/style-implementation.md",
+      "line": 9,
+      "text": "对英文参考适配中文时，区分未知的参考字体身份和实际采用的替代字体。用包含本片汉字、英文大小写、数字及标点的样本检查缺字和字宽；不要靠系统 fallback 或合成粗体蒙混。主字幕固定不动；辅助动效按库合同，二者不能抢同一阅读任务。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-implementation-44743bdf62ba",
+      "phase": "pilot_checked",
+      "source": "references/style-implementation.md",
+      "line": 11,
+      "text": "HTML 用实际 @font-face（或已核验的渲染图）展示每个角色的中英文字样及实际颜色/边缘。只写字体名、路径或“Regular/Bold”不足以审核。浏览器字体加载与原生渲染字体加载分别验证；网页好看不能证明原生参数生效。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-implementation-5ee078d14aca",
+      "phase": "pilot_checked",
+      "source": "references/style-implementation.md",
+      "line": 15,
+      "text": "每项绑定写清：参考证据 ID/时间点 → 风格角色/token → 来源限定 UID → 原生输入字段 → 实际值 → 合同/源码支持位置 → 成品检查。不能只给 parameterPreset 一个名称。当前设计工程 native-group-plan 中 parameterBindings 的 inputPath 是 JSON 字段路径，不是磁盘路径；support 是支持该字段的真实合同/源码文件。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-implementation-17cc39d78dd2",
+      "phase": "pilot_checked",
+      "source": "references/style-implementation.md",
+      "line": 17,
+      "text": "记录 inherited（刻意保留）、applied（已实际应用）、unsupported（缺口）和 unverified（待短样）项。未支持的玻璃材质、边框或高分辨率入口先查全库其他合适组；必要时在支持槽里制作材料，明确其拥有的像素范围。不能从旧编码成片整体叠色滤镜代替角色级改造，不能修改只读引擎。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-implementation-73f2006a9c2e",
+      "phase": "pilot_checked",
+      "source": "references/style-implementation.md",
+      "line": 21,
+      "text": "- 可追溯参考截帧/视频时点，说明实际观看范围。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-implementation-f63c37ff3cc7",
+      "phase": "pilot_checked",
+      "source": "references/style-implementation.md",
+      "line": 23,
+      "text": "- 按角色的真实中英文字体样本与参数。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-implementation-2f858b0676ae",
+      "phase": "pilot_checked",
+      "source": "references/style-implementation.md",
+      "line": 24,
+      "text": "- 原版与换肤版画面组/字幕组可播放对照，各自标 UID、实际参数与局限。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-implementation-f396404253c8",
+      "phase": "pilot_checked",
+      "source": "references/style-implementation.md",
+      "line": 25,
+      "text": "- 目标画幅的共同阅读区、人物与媒体示例；不靠空框示意声称已验证原生输出。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-implementation-8a62128021e4",
+      "phase": "pilot_checked",
+      "source": "references/style-implementation.md",
+      "line": 26,
+      "text": "- 明确本次待审核范围、未完成项、用户反馈；不把 JS 勾选状态当成用户认可证据。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-implementation-a8e22fedc85f",
+      "phase": "pilot_checked",
+      "source": "references/style-implementation.md",
+      "line": 28,
+      "text": "双组微样和真人口播样式均为首份完整面板的内部准备，不单独交半成品索要额外批准；首份面板确认且已有本期实际素材后，用完整句群组成约30秒试片。原生组不能支持的参考特征保留为明确缺口，成功范围按实际编码与查看证据陈述。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-implementation-b381af657ef7",
+      "phase": "pilot_checked",
+      "source": "references/style-implementation.md",
+      "line": 32,
+      "text": "profile.roles 记录可复用文字角色，visualTokens记录可复用背景／材质／人物处理偏好；数值写明适用画幅或归一化单位。设计工程单独记录canvas、observations、native-group-plan、parameterBindings、routeFiles和实际调用收据，不能写回发布profile。候选未验证就保持candidate；实际调用后按证据标resolved/rendered，不能以占位入口冒充实现。声音绑定和实际配声状态写当前工程及面板；视觉微样可无声，含声样段需解析实际mixer和素材路径。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-implementation-0d290aaa5ad1",
+      "phase": "pilot_checked",
+      "source": "references/style-implementation.md",
+      "line": 34,
+      "text": "当前面板首交合同、反馈方法和资源索引分别以 panel-first-method.md、state-machine.json、共享根resources.json 为准。不把既有风格的选择带成新风格默认皮肤。",
+      "failureReturn": "pilot_checked"
+    },
+    {
+      "id": "style-isolation-fa5306d4a7e0",
+      "phase": "compared",
+      "source": "references/style-isolation.md",
+      "line": 3,
+      "text": "共用动效、字体、声音、渲染工具不意味着共用成套美术。每次选定styleId只加载该包的profile、design-reference与所指原面板。选组前实际查看该风格的纯背景、角色字体/主字幕、人物/资料实景和原生动态阶段，记录当前可见证据。JSON的hash通过不证明已经看过或相似。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "style-isolation-05a3693feb69",
+      "phase": "compared",
+      "source": "references/style-isolation.md",
+      "line": 5,
+      "text": "设计身份包含材质/色场在画面中的比例与职责、实拍承载方式、人物/资料关系、文字层级、运动语法和声音气质，不能压缩成色板＋某一字体。面板的组ID是已展示的适配证据，可选其他合适组，但新选择要维持这些关系并有逐项对照，不能套另一风格布局只换颜色。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "style-isolation-bc63eee54c70",
+      "phase": "compared",
+      "source": "references/style-isolation.md",
+      "line": 7,
+      "text": "角色级修订只影响该角色。最新主字幕截图不覆盖辅助标题/标签字体，不覆盖背景与动效语法。用户指定白/橙主字幕就不能为排版方便改成黑字；选合适实拍阅读面、调整原生构图或做明确阅读接管。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "style-isolation-5c8a6ee5264b",
+      "phase": "compared",
+      "source": "references/style-isolation.md",
+      "line": 9,
+      "text": "辅助字的颜色必须与其实际承载背景一起选择。注册包的默认白色不代表浅象牙底也用白；读取该角色surfaceColors允许的主题色，在真实字形覆盖的背景区域验证对比。用户明确要求本角色随背景换有对比的主题色时，浅底采用深色主题墨/深橙，橙底或实拍按实际局部核验；不为掩盖不可读文字擅自改整片背景。`scripts/role_surface.py`按真实背景与原生alpha采样，输出候选/对比度及未达项；一次阅读任务固定选色，避免逐帧闪色。它不授权修改另一个明确锁定的角色或跳过实际编码检查。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "style-isolation-67f001440303",
+      "phase": "compared",
+      "source": "references/style-isolation.md",
+      "line": 11,
+      "text": "用户已确认面板的具体角色字色时，该选择覆盖profile中更宽的候选表；不能因为候选存在就静默把彩字换成黑字。仅允许改字号的反馈不连带改字色。保持字面颜色，使用已允许的阴影、阅读面或原生构图改善可读性；限制如实记录。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "style-isolation-ecf5967d7550",
+      "phase": "compared",
+      "source": "references/style-isolation.md",
+      "line": 13,
+      "text": "字体/背景路径允许包内相对路径。执行取工程的analysis/style-resolved.json，或显式相对profile所在目录解析，不能把相对路径当当前工作目录的文件。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "style-isolation-26a1b8c42354",
+      "phase": "compared",
+      "source": "references/style-isolation.md",
+      "line": 15,
+      "text": "最终 `qa/contrast-review.json` 绑定当前outputSha256，标实际覆盖的辅助角色/阅读区间及使用或未使用原因；tasks含role、readingRange、reason、checks（role_surface输出path/SHA），覆盖实际适配角色后才写coverageComplete。review-render读取这份记录；对比度检查没有执行就不能仅因配色候选存在而标通过。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "style-isolation-f9c7e6bef895",
+      "phase": "compared",
+      "source": "references/style-isolation.md",
+      "line": 17,
+      "text": "未知与冲突字段保持来源与状态。原面板、后续用户变更、当前profile分别辨别；用户后续明确修改的字段优先，其余按已确认设计基准。不能由旧个人IP习惯补未知项。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "style-isolation-7b5d0e3aa82e",
+      "phase": "compared",
+      "source": "references/style-isolation.md",
+      "line": 19,
+      "text": "新工程保存style-review.json：所选styleId、profileHash、designContractHash、已实际查看的面板/参考路径和hash、查看范围，以及背景/人物资料/角色字形/运动/配声的本期落实。显著偏离先在独立内部样段修正；没有用户要求的新审批门槛。检查后不能只写“风格通过”，应与原基准并列呈现实际编码和具体差异。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "style-isolation-21b639e95030",
+      "phase": "compared",
+      "source": "references/style-isolation.md",
+      "line": 21,
+      "text": "个人试剪台词、人物、旧镜头顺序和声点不打进风格包。原风格面板是设计证据，保留外部路径/hash以按需查看；示例人物/文案不复制为新片素材或执行默认。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "style-pack-695c7f791e03",
+      "phase": "compared",
+      "source": "references/style-pack.md",
+      "line": 3,
+      "text": "profile.json只含风格身份和版本、分项状态、角色字体与样式、色板／材质／纯背景、可覆盖的剪辑偏好、已建立的样段流程、真实资源hash。shared registry记录当前发布版本及profile hash；工程拷贝style目录和版本后按相对路径读取。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "style-pack-df04baf6d25e",
+      "phase": "compared",
+      "source": "references/style-pack.md",
+      "line": 5,
+      "text": "不放旧台词、镜头序列、测试人物、测试图、试片MP4、旧词点／声点／增益、旧组ID白名单或布局坐标。纯背景和字体是可复用风格资源，需核验来源后单独迁移。历史原始profile、试片收据与审批证据仍在原处及外部整合报告，不进入默认上下文。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "style-pack-dc1844ffca33",
+      "phase": "compared",
+      "source": "references/style-pack.md",
+      "line": 7,
+      "text": "editingPreferences表达“何时／为何偏向”，不能直接规定每句一个效果、固定组序列或配声次数。content任务和当次明确覆盖优先，工具能力不足就换真实可行路线。个人风格的字幕安全范围不成为新风格默认。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "style-pack-1c24be0417c6",
+      "phase": "compared",
+      "source": "references/style-pack.md",
+      "line": 9,
+      "text": "新提炼先保留draft与未知；按用户反馈更新对应字段与其状态，不把面板认可变成整片认可。发布使用独立新版本并保存旧版；普通单片覆盖只存在本期。已开始工程不自动迁移；缺省scope与用户完整授权区分。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "style-pack-4f362858e843",
+      "phase": "compared",
+      "source": "references/style-pack.md",
+      "line": 11,
+      "text": "设计合同designIdentity是发布必需项，只记录该风格的整体关系与原面板/参考路径hash；它不是旧个人案例包。captionPlacement/captionSafety明确分开字体皮肤与竖版已约定的位置：当前工程caption-placement政策优先，不使用早先XIXI较低建议带来替代主字幕约定。",
+      "failureReturn": "compared"
+    },
+    {
+      "id": "entry-a6ba53df9f5b",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 8,
+      "text": "负责新视频与修片。风格包是可覆盖的表现偏好；内容目标、关系与材料身份仍需本期判断。不得将某风格的认可视为当前成片认可。用户当次范围、素材与交付要求优先。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-95e1925e9cf3",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 12,
+      "text": "使用 `scripts/production.py styles` 查看准确风格ID，`check --style <id>`核查资源。准确登记以styles命令为准。加载所选profile的designIdentity及设计参考，实际查看其原HTML面板、真实背景、角色字体、人物/资料实景和动态阶段；只有色板与字体路径不构成风格恢复。只加载所选风格，其余包不是默认候选皮肤。用户指定其一就加载该包，不重做风格发现；名称未知或要求新参考时交给同级 `video-style-extraction`。未指定风格时先按当前会话明确选择，不擅自默认XIXI。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-e22a4f528e52",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 14,
+      "text": "唯一共享底座：技能根同级 `.shared/video-production/`。选组前完整读其 [选型执行方法](assets/video-production/references/native-selection.md)、[编排与修订](assets/video-production/references/editorial-decisions.md)、[风格隔离](assets/video-production/references/style-isolation.md)，再读 [统一工作流](assets/video-production/references/editing-workflow.md)、[风格包合同](assets/video-production/references/style-pack.md)、[原生调用合同](assets/video-production/references/native-library-contract.md)。共同方法在 `.shared/editorial-methods/`，按工程冻结副本读CONTINUATION、workflow/invariants和当前所需M1–M8。源库只读。分别安装的两个入口按同一套运行规则工作。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-7fd1bd667606",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 18,
+      "text": "创建独立实例：",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-9582c2e204d7",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 22,
+      "text": "用户只要样段时改 `--scope pilot --seconds <实际范围>`；修片用revision并在计划标明范围。明确整片授权不因风格默认30秒而停下。初始化仅保存原输入、风格／方法／底座版本、资源绑定和声音简报，不自动完成剪辑。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-51f929abb742",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 24,
+      "text": "继续现有工程用 `resume --run <目录>`，读取该工程的style、方法与production-runtime快照，不把最新版风格覆盖旧片。旧格式工程先检查其已有记录，迁移方案及版本写入独立目录，原片不动。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-a588fd7bb502",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 26,
+      "text": "`--overrides <JSON>`只改变本期roles、visualTokens和editingPreferences；不得借覆盖伪造认可或变更工具路径。不写回共享风格。要永久修改风格时由明确风格维护任务更新版本。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-5753bbe05976",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 30,
+      "text": "**所有剪辑要求按[执行条件总表](assets/video-production/references/execution-conditions.md)进入制作关卡，而不是仅阅读建议。** 每条必须映射到当前阶段的真实计划/输入/样片/编码证据或有理由的不适用；制作前缺失不得开做，实际调用不符不得渲染/混音，失败回到责任阶段。优先寻找本地素材或者用户提供的素材，并且再用MG／SVG辅助原生基础动效；不是找不到素材才准使用MG/SVG。新工程使用执行合同v2和冻结的逐条规则书；执行合同只允许规定的当前文件/JSON节点，不接收任意证据。每条方法规则绑定负责状态和实际阶段观察；缺项不得推进。具体接口与字段见[强约束执行协议](assets/video-production/references/enforced-execution.md)。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-f8d02a18a2e3",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 32,
+      "text": "开工先读[语义分段与禁止循环](assets/video-production/references/semantic-segments.md)。先理解全片，但按约一分钟、语义自然闭合的段落逐段精剪、内部验收、编码，最后拼接；跨段共用已用动效账。禁止轮换前段动效序列，禁止独立任务重复画面/字幕组、同机制或同轮廓；仅真实章节切换等导航动效可例外，旧文档的泛化“有必要性即可重复”不再放行。优先寻找本地素材或者用户提供的素材，并且再用有表达职责的MG／SVG辅助原生基础动效，进入其支持槽；不以素材不足作为使用MG/SVG的前提。画面/字幕/音效/音乐必须随当前口播意义、情绪、作用与真实词点编排。preflight在制作前核当前语义段、跨段复用及素材决策，不能先循环制作再补理由。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-409835c53720",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 34,
+      "text": "**先按方法形成完整方案，再制作，不能先做后补表。** 开工先读共享[前置制作](assets/video-production/references/preproduction.md)：在现有 selection-plan 的每个真实句群中一起落实语义/情绪、原生画面、字幕、声音和音乐；sound-decisions 用 beatIds 接到同一计划。先完成本片人声/代表主声与持续辅声校准，再运行 `production.py preflight --run <工程>`。计划存在缺项时只做材料准备/候选查看/声音校准，不启动整段原生制作和混音。声音请求用 `compile-sound` 从当前计划生成，画面实际 job 必须绑定该句群 renderInput；不临时另写一套声点和布局。质量检查负责发现执行偏差，不代替前置剪辑判断。局部改动只重做受影响计划与证据，已确认且未变的内容按精确复用收据继承。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-8109384d99b6",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 36,
+      "text": "**必须按[制作状态机](assets/video-production/references/editing-state-machine.md)推进**：全文与风格/当次反馈冻结后，对实际句群依次完成分析→真实候选比较→词点编排→内部样段复查→正式编码→表达复查→可交付。每次推进用共享 `scripts/editing_state.py` 绑定实际证据与ruleObservations；失败退回负责环节，改动使受影响下游证据失效。未经对应状态不开始正式制作或交付，不能先选熟悉动效再倒填理由。内部样段是内部检查，不增加用户审批；已认可且确实未改的片段按精确复用收据继承，不重渲染/重逐帧检查。程序只核顺序、证据身份和明确失败，不认证情绪/审美；观察必须来自真实样片与当前编码。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-676eb4cf92d3",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 38,
+      "text": "新剪辑与重剪先读共享 [执行义务](assets/video-production/references/execution-obligations.md)。不能把读过方法、字段通过或实际调用过原生组当作方法已落实。逐项把用户明确画面要求和本期显著表达机会写入 selection-plan.expressionObligations；交付复查必须核当前编码、绘制链及人声优先测量。检查失败就在授权范围内修正，不新增用户审批停顿，不用待审绕过。旧工程保持快照；明确修订时在独立版本记录升级。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-40b0336287b9",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 42,
+      "text": "开始排案时读[跨风格的句群判断与导出复核](assets/video-production/references/editorial-regression.md)。把本句应记住的原话、并列词点与原件阅读目标接入已有 beat。修片扩展到全片同类事件，保留指定例外。高清派生版逐份运行 compare-export 并在 review-render 核对当前母版与输出；参考文档给出字段和可运行命令。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-90aa7f13c4a6",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 46,
+      "text": "同片续剪、样片反馈学习或分段测试时，先读 [反馈迁移](assets/video-production/references/feedback-transfer.md)，按工作区 `剪辑任务/接续索引.json` 的原片身份恢复认可版本、当片设置及待改项。下一段必须把适用方法映射到新的句群和当前编码证据，不复制前段组序列/时码；写入skill只算接入，后段实剪后才能报告迁移验证。用户暂不剪片时仅保存接续，不启动渲染。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-0ad595c427b7",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 48,
+      "text": "完整落实 [剪辑判断到编码的执行闭环](assets/video-production/references/editorial-execution.md)。尤其按观看任务选择状态变化，比较真实候选，区分入场过程/稳定阅读，逐项回应本期用户已指出的问题。原生调用或计划字段通过都不证明表达成立。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-607d83a8ae56",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 50,
+      "text": "初始化后先完成本期 `analysis/style-review.json` 和 `selection-plan.json`，允许句群简记。所选风格的整体设计基准、后续角色级修订与本期覆盖分别记录，不以最新主字幕截图覆盖所有字体/构图。不复制旧案例台词或组序列，也不因排除案例而丢失原风格面板的设计证据。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-c280e8831d64",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 52,
+      "text": "执行资源路径用 `analysis/style-resolved.json`，不要按当前工作目录猜包内相对路径。用户确认的角色字面颜色优先锁定，不能为处理浅背景静默换黑字；先处理允许的阴影、阅读面或原生构图。仅在用户允许背景适配的角色中，按surfaceColors与真实背景成对选择，用共享 `role_surface.py` 检查实际字形区域。主字幕的明确外观约定与其他角色分开处理。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-e9d96c0f4bad",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 55,
+      "text": "1. 探测并完整理解原声／文案，校正否定数字单位，建立源时间到剪后映射。划句群，写观看任务、真实关系、上下文和情绪，不按每行字幕起镜。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-8fafa0c386c0",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 56,
+      "text": "2. 给每个句群写前状态→变化→读稳／恢复与观看任务，比较素材、人物、文字和声音的职责与不新增候选。用当前风格的材质、字级、运动和声音偏好筛选，不能反过来用固定布局改内容。简单句群可简记。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-c8d536c2e385",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 57,
+      "text": "3. 按表达任务在单独画面动效、单独辅助字幕动效、两者搭配、原景/停留之间选择；不强制每句联合选型或配齐两类，不设数量/比例，也不按固定句型触发。不要默认只查画面组；是否深入比较另一类，取决于当前表达收益、可行替代和段落惯性。组合要有各自贡献与阅读主次；单用/留白可简记并复用已有理由，详见共享native-selection的取舍方法。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-d9816368de16",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 59,
+      "text": "查询共享正式及补充目录，按完整选型方法比较真实样片与合同，积极设计画面组和辅助字效的职责配合。显著任务、阅读接管和重复机制不能只写“轻盈克制/统一风格”就定案；比较实际替代与留白，并说明关系、容量、时钟、人物/媒体和风格的优劣。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-9aa5dbad066e",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 61,
+      "text": "按来源UID解析真实入口、合同和输入；核媒体类型、数量、人物几何、时钟／出口、高清与边缘能力。所有风格可选同一全库，不固化组序列或ID白名单。原生组拥有全局布局／人物／容器与运动；作者素材只进入真实支持槽。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-16da58da21e0",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 62,
+      "text": "4. 先保留竖版口播已约定的独立读区，读 [主字幕位置与安全](assets/video-production/references/caption-safe-zone.md) 及本期caption-placement.json。当前9:16参考目标字顶约71.46%画高，1080×1920约1372，读区约1356–1460；只迁移位置，不继承其他风格字体。资料/人物围绕读区安排，空间不足用原生参数、材料留白或换机制，不能把主字幕下推到平台UI区。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-c94d06efda19",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 64,
+      "text": "按本期真实词钟安排入、落、读、退和相邻交接。允许人物主导、资料主导、短时无人像或稳定原景。主字幕固定且自然字形，位置／隐藏接管按style与当前任务；重要语言不丢，所有字按真实墨迹及UI检查。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-3ada708d0c34",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 66,
+      "text": "**字幕动效不得擅自上置**：只有原生完整动效组本身设计在顶部的字幕动效可以保留顶部位置；其他字幕动效不准放到顶部，不能为给人物或资料腾空间而把中部／下部字效移到头顶，也不能通过整体平移、裁切或缩放观察画布伪装成原生顶部设计。先核原生样片／合同和实际字层位置，再在其原有位置关系内编排；空间不足换组或调整人物／资料。此规则约束动效字幕，不把固定主口播字幕连带改位。详见共享caption-safe-zone。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-f09474f2e015",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 68,
+      "text": "安全区覆盖辅助标题、章节和槽内图字；原生局部坐标须核最终合成后的墨迹。已知稳定阅读越界先修复；有意入退场仅凭实际编码、原生时钟及界内读稳证据逐项解释，见caption-safe-zone。不能把“待审”或未完成全字清单当作放过已知问题的理由。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-8359ddb29047",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 69,
+      "text": "5. 配声前完整读 [声音判断](assets/video-production/references/sound-judgment.md)、[情绪与音画联动](assets/video-production/references/emotion-and-sound.md)、[声音执行与交付](assets/video-production/references/sound-and-delivery.md)。显著情绪要记录当前状态/变化/恢复及采用或克制理由；不能所有情绪只靠静态主字幕或用“风格轻盈”一概留白。使用共享sound工具比较主语义／情绪与辅动作、持续／尾音、留白理由；不继承旧曲目、增益、数量或时点。显著机会需主动判断，不能等用户逐词提醒。混音执行 [声体与遮蔽检查](assets/video-production/references/sound-mix-execution.md)，逐源校准后用 `tool sound-mix` 核真实分轨；不套全片统一低增益，风格轻盈不等于主声消失。动作删除就检查并移除对应旧声音。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-5ee3ac858892",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 70,
+      "text": "6. **强制禁止循环和独立重复**：画面与辅助字幕分别按真实独立出场检查同UID、同机制和同轮廓。仅真实章节导航可凭边界证据重复；“同对象比较、不同任务、换素材、统一风格、写必要性”都不豁免。未中断的同实例同任务连续状态是一次出场；精确保留认可片按继承收据核验。排案、实际调用后和交付共用同一判定。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-4a2a181acae9",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 72,
+      "text": "在现有beat-sheet、sound-decisions、motion-usage、text-safe-zone记录理由和实际收据。先运行 `validate-edit-plan --run <工程>`，处理风格/读区/缺决策记录问题，再做本期原生样段。该工具检查当前证据和字段，不代替真实选型判断。用共享渲染／混音／检查工具落实，不用“套了风格”冒称实际原生调用。真实编码阶段、邻镜、解码、音画同步与直接视听范围分别记录。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-c96b817f7215",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 74,
+      "text": "用户要求改词、替字、隐藏某个词或调整其发音时，先按[逐词修订与导出核对](references/word-revision.md)定位画面字幕、口播主字幕、素材原字与声音，逐处登记允许改动的字符和轨道。运行 scripts/check_word_edit.py 对照完整句及受保护层，再对每个正式导出逐项核实画面和音轨。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-0258e7e00e7b",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 78,
+      "text": "样片交付默认用[可编辑样片审核流程](assets/video-production/references/pilot-feedback.md)：同时间线无字底片＋真实字体轨道供角色字号、加粗/斜体、阴影、描边和字距预览，支持全局与本段样式覆盖；指定时间段的真实画面/字幕组搭配及库原样预览，本段/整体意见整批保存。不能放大烘焙视频冒充改字体，不能把选组/保存说成已重渲染。用户明确不要此页时遵从。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-b7207662afcc",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 80,
+      "text": "继续修片先读工程 `feedback/latest.json`，用共享 `feedback-plan` 建逐项落实账，在独立修订统一执行与核验，不要求用户重述全部意见。当前片覆盖、长期风格候选和通用判断分别维护；认可范围明确后发布适用的风格新版本，旧片时间表与组顺序不成为配方。审核工具扩展不替换当前工程的冻结渲染快照。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-e755ac3e0fcd",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 84,
+      "text": "每段完成后运行complete-segment封存真实编码、ready状态、最终检查和实际动效账；后段使用新独立实例及前段完成收据，不能回写前段计划造成证据失效。全片最后运行assembly-preflight核完整有序收据链，之后按原生/编码合同拼接并检查接缝。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-58bebc45ea98",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 86,
+      "text": "每次最终编码之后运行 `scripts/production.py review-render --run <工程>`。编码、语义观察、全部字层、实际动效区间和实际混音须关联当前输出；未知/缺项留在报告。统一encode在可识别工程内自动写这份复查，package-run默认重查，显式待审包用--pending-review并保留缺项。它不新增用户审批或强制逐镜确认，也不认证审美通过。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-c438c9fce31f",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 88,
+      "text": "运行 `scripts/production.py --help`。`validate-edit-plan`核本期风格查看记录、候选依据、表意职责、角色保护和主字幕位置；caption-audit仍负责实际全帧墨迹检查。`native-inspect --uid <source:id>`读取真实目录路由；`render-native`对已读合同且准备好的商业库job调用真实adapter。其他来源须按合同的实际脚本／函数执行，不能猜统一命令。`mix`调用同一原生SFX混音器；完整人声／音乐／FX混合按本期PCM分轨及实际源合同完成。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-b9918cb44a77",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 90,
+      "text": "`tool`转发audit-native、check-resources、build-panel、validate-panel、caption-audit（显式传当前边界）、motion-audit、sound、sfx、manifest、package-run，以及feedback-panel／feedback-server／feedback-plan。先查看对应帮助；初始化／静态核验不认证任意输入自动剪辑成功。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-d96eda65f6b7",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 92,
+      "text": "具体读 [共用品质](assets/video-production/references/quality.md)、[高清](assets/video-production/references/native-render-quality.md)、[句群记录](assets/video-production/references/beat-sheet.md)、[声音记录](assets/video-production/references/sound-decisions.md)。不同风格共享精度、alpha、混音、编码与QA；profile只描述表现差异。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-5fd365204fdb",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 94,
+      "text": "交付按用户本期范围；已授权整片在内部必要样段检查后继续。要求先审样段则等待该范围反馈。不额外加素材／字体逐项审批。只改skill的请求不启动剪片。报告HTML，用户明确不要HTML成片页则遵循。未连续看或直接听要说明。此入口不授权发布或发消息。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-b9f53e6f462c",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 96,
+      "text": "后续更新按[分层维护](assets/video-production/references/maintenance.md)处理：通用方法、风格、制作工具各维护一处，旧入口不再积累重复实现。",
+      "failureReturn": "choreographed"
+    },
+    {
+      "id": "entry-59522f66c6fe",
+      "phase": "choreographed",
+      "source": "installed-skill-entrypoint",
+      "line": 100,
+      "text": "解压后保留本 Skill 目录及 assets 内的制作底座，先按 [安装说明](references/public-install.md) 配置你自己的风格、动效与声音。",
+      "failureReturn": "choreographed"
+    }
+  ],
+  "limits": "Observation identities and coverage enforced; semantics/aesthetics require honest actual inspection."
+}

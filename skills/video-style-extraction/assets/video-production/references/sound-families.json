@@ -1,0 +1,925 @@
+{
+  "schemaVersion": 1,
+  "basis": "Reusable functional hypotheses and human annotations; no film event table; audition required in new context.",
+  "roles": {
+    "emphasis": [
+      "强调",
+      "重点",
+      "重音",
+      "突出"
+    ],
+    "shock": [
+      "震惊",
+      "惊讶",
+      "意外",
+      "反转"
+    ],
+    "collapse": [
+      "崩溃",
+      "受挫",
+      "踩坑",
+      "泄气"
+    ],
+    "warning": [
+      "警告",
+      "告诫",
+      "禁止",
+      "错误"
+    ],
+    "confirmation": [
+      "正确",
+      "确认",
+      "采纳",
+      "完成"
+    ],
+    "reveal": [
+      "揭晓",
+      "亮相",
+      "发现",
+      "惊喜"
+    ],
+    "question": [
+      "疑问",
+      "困惑",
+      "犹豫"
+    ],
+    "awkward": [
+      "尴尬",
+      "冷场",
+      "无奈"
+    ],
+    "humor": [
+      "幽默",
+      "调侃",
+      "滑稽"
+    ],
+    "celebration": [
+      "庆祝",
+      "赞赏",
+      "欢呼"
+    ],
+    "tension": [
+      "紧张",
+      "悬疑",
+      "等待"
+    ],
+    "motion": [
+      "移动",
+      "滑入",
+      "展开",
+      "推进"
+    ],
+    "focus": [
+      "聚焦",
+      "收束",
+      "暗角",
+      "吸入"
+    ],
+    "bounce": [
+      "弹性",
+      "回弹",
+      "挤压"
+    ],
+    "contact": [
+      "接触",
+      "落稳",
+      "落定",
+      "碰撞"
+    ],
+    "parallel": [
+      "并列",
+      "枚举",
+      "分类",
+      "逐项"
+    ],
+    "typing": [
+      "逐字",
+      "打字",
+      "输入",
+      "书写"
+    ],
+    "texture": [
+      "持续过程",
+      "机械节奏",
+      "连续推进"
+    ],
+    "recall": [
+      "回顾",
+      "倒带",
+      "回忆",
+      "重来"
+    ],
+    "atmosphere": [
+      "氛围",
+      "环境",
+      "放松",
+      "空旷"
+    ],
+    "interrupt": [
+      "打断",
+      "消音",
+      "截停"
+    ],
+    "acceleration": [
+      "加速",
+      "逃跑",
+      "赶快"
+    ],
+    "notification": [
+      "提示",
+      "通知",
+      "提醒"
+    ],
+    "snapshot": [
+      "定格",
+      "证据",
+      "截图",
+      "展示照片"
+    ]
+  },
+  "families": [
+    {
+      "key": "sparkle",
+      "names": [
+        "bling",
+        "bling~渐进效果音",
+        "仙女变身",
+        "仙女魔法音",
+        "仙尘音效",
+        "华丽转身",
+        "叮铃～闪亮效果音2",
+        "叮铃～魔法音效",
+        "闪亮登场音效",
+        "魔法音效"
+      ],
+      "roles": {
+        "reveal": 3,
+        "celebration": 2,
+        "emphasis": 1
+      },
+      "intensity": [
+        1,
+        2
+      ],
+      "phases": [
+        "reveal",
+        "phrase"
+      ],
+      "transfer": "闪亮/变身标签可提示揭晓、惊喜或夸张出场；按片段音色与尾音再确认。",
+      "avoid": "压暗收束的焦点通常不需要闪亮奖励含义。"
+    },
+    {
+      "key": "gentle-notice",
+      "names": [
+        "Ding，可爱提示音",
+        "叮叮叮",
+        "嘟咚，提示音1",
+        "提示音",
+        "滴，提示音",
+        "一滴水滴声",
+        "餐厅铃声",
+        "电子音",
+        "综艺开始"
+      ],
+      "roles": {
+        "notification": 3,
+        "emphasis": 2,
+        "question": 1,
+        "parallel": 1
+      },
+      "intensity": [
+        1,
+        2
+      ],
+      "phases": [
+        "semantic",
+        "settle"
+      ],
+      "transfer": "可提示新信息、注意转折、细小困惑；是否带成功含义要听实际片段，普通提示不自动等于正确。",
+      "avoid": "告诫强度很高时不能仅凭轻提示替代警示；旋律尾音可能遮盖连贯旁白。"
+    },
+    {
+      "key": "message",
+      "names": [
+        "iphone消息提示音"
+      ],
+      "roles": {
+        "notification": 3,
+        "interrupt": 2,
+        "question": 1
+      },
+      "intensity": [
+        1,
+        2
+      ],
+      "phases": [
+        "semantic",
+        "reveal"
+      ],
+      "transfer": "消息到达或突然打断的注意力提示；也可作语境明确的通知类比。",
+      "avoid": "没有消息事件不要伪造操作；不拿通知替代正确判断。"
+    },
+    {
+      "key": "drum-impact",
+      "names": [
+        "Tom鼓",
+        "哐，撞击轻响",
+        "碰撞",
+        "综艺开头音效",
+        "综艺开头-咚",
+        "Kenney tile-land"
+      ],
+      "roles": {
+        "emphasis": 3,
+        "contact": 3,
+        "shock": 2,
+        "collapse": 2,
+        "parallel": 1
+      },
+      "intensity": [
+        1,
+        3
+      ],
+      "phases": [
+        "settle",
+        "semantic"
+      ],
+      "transfer": "落点重量可转成心理受击、结论接管或突然领悟；多种力度比较，不限真实碰撞。",
+      "avoid": "低鼓或极短尖峰可能在旁白里闷/听不见；不能仅凭峰值判断力度。"
+    },
+    {
+      "key": "weapon-impact",
+      "names": [
+        "匕首",
+        "枪声",
+        "手枪开枪声",
+        "格斗声~踢",
+        "砰，拳击声"
+      ],
+      "roles": {
+        "shock": 3,
+        "emphasis": 3,
+        "collapse": 2,
+        "interrupt": 2,
+        "warning": 1
+      },
+      "intensity": [
+        2,
+        3
+      ],
+      "phases": [
+        "semantic",
+        "settle"
+      ],
+      "transfer": "突发冲击可比喻认知被击中、踩坑、犀利反问、惊讶；需结合语气和剪辑重量。",
+      "avoid": "强攻击感不适合每个轻松小点；不要只因台词有强调就连续开枪。"
+    },
+    {
+      "key": "explosion",
+      "names": [
+        "火球爆炸",
+        "炸弹爆炸",
+        "炸裂爆炸声"
+      ],
+      "roles": {
+        "collapse": 3,
+        "shock": 3,
+        "emphasis": 3,
+        "reveal": 1
+      },
+      "intensity": [
+        3,
+        3
+      ],
+      "phases": [
+        "semantic",
+        "settle",
+        "phrase"
+      ],
+      "transfer": "爆发与扩张可比喻情绪爆掉、量级变化、强反转；不必表现真实爆炸。",
+      "avoid": "长低频/尾音检查人声遮盖；轻微不满不应升级为灾难，不能每句重击。"
+    },
+    {
+      "key": "warning",
+      "names": [
+        "系统警告"
+      ],
+      "roles": {
+        "warning": 3,
+        "shock": 2,
+        "emphasis": 2,
+        "collapse": 1,
+        "interrupt": 2
+      },
+      "intensity": [
+        2,
+        3
+      ],
+      "phases": [
+        "semantic",
+        "reveal"
+      ],
+      "transfer": "告诫、错误状态、危险或不对劲的顿感；语义范围只标当前错误对象。",
+      "avoid": "不要否定整句或污染正确建议；普通小元素落稳不必用警告。"
+    },
+    {
+      "key": "censor",
+      "names": [
+        "屏蔽脏话"
+      ],
+      "roles": {
+        "interrupt": 3,
+        "collapse": 2,
+        "shock": 2,
+        "warning": 2,
+        "emphasis": 2,
+        "humor": 1
+      },
+      "intensity": [
+        2,
+        3
+      ],
+      "phases": [
+        "semantic"
+      ],
+      "transfer": "消音/截停标签可类比脑内短路、强行打住、难以置信或自嘲。",
+      "avoid": "不能真遮掉必须听清的否定/数字；避免让观众误会人物说了脏话。"
+    },
+    {
+      "key": "whoosh",
+      "names": [
+        "“呼”1",
+        "“呼”的转场音效",
+        "“咻 ”3",
+        "厚重的嗖",
+        "唰",
+        "嗖嗖",
+        "换镜头",
+        "旋风",
+        "旋风2",
+        "轻快的嗖",
+        "woosh",
+        "嗖，咻"
+      ],
+      "roles": {
+        "motion": 3,
+        "texture": 1,
+        "acceleration": 2,
+        "focus": 1
+      },
+      "intensity": [
+        1,
+        3
+      ],
+      "phases": [
+        "motion",
+        "exit"
+      ],
+      "transfer": "按方向、速度、重量把运动承托给文字、人物或资料；可制造注意转场，长声覆盖真实持续段。",
+      "avoid": "单独的唰不表达崩溃/警告/正确；稳定阅读不铺风，圆形不自动有缩窗动作。"
+    },
+    {
+      "key": "inward",
+      "names": [
+        "啾",
+        "咕啾"
+      ],
+      "roles": {
+        "focus": 3,
+        "motion": 2,
+        "bounce": 1,
+        "contact": 1
+      },
+      "intensity": [
+        1,
+        2
+      ],
+      "phases": [
+        "focus",
+        "motion",
+        "exit"
+      ],
+      "transfer": "收束/吸入或短聚焦；不同啾声先比较有效片段，保留当前动作身份。",
+      "avoid": "圆形外观本身不意味收缩/心跳；并非所有啾都适合相同焦点。"
+    },
+    {
+      "key": "spring",
+      "names": [
+        "卡通弹簧音1",
+        "卡通弹簧音2",
+        "卡通弹跳音1",
+        "卡通弹跳音2",
+        "卡通弹跳音",
+        "反弹",
+        "咻，抛物弹簧音",
+        "卡通弹簧拉伸",
+        "综艺卡通挤压"
+      ],
+      "roles": {
+        "bounce": 3,
+        "humor": 2,
+        "collapse": 2,
+        "shock": 1,
+        "motion": 1,
+        "contact": 1
+      },
+      "intensity": [
+        1,
+        3
+      ],
+      "phases": [
+        "motion",
+        "settle",
+        "semantic"
+      ],
+      "transfer": "真实过冲、回弹、压扁可借为受挫/滑稽失衡；用主反弹组织一次事件。",
+      "avoid": "平滑放大不自动配弹簧；不为每次小振荡重复触发。"
+    },
+    {
+      "key": "pop",
+      "names": [
+        "啵1",
+        "啵，轻气泡音3",
+        "开瓶塞"
+      ],
+      "roles": {
+        "contact": 3,
+        "parallel": 3,
+        "notification": 1,
+        "bounce": 1,
+        "emphasis": 1
+      },
+      "intensity": [
+        1,
+        2
+      ],
+      "phases": [
+        "settle",
+        "reveal"
+      ],
+      "transfer": "轻贴合、卡片落定、逐项到位；开瓶塞可功能转用而无需真的开瓶。",
+      "avoid": "轻点不能包办强告诫、强崩溃或答题正确；系列内声体要完整可辨。"
+    },
+    {
+      "key": "snap-staple",
+      "names": [
+        "打响指声",
+        "打响指的声音",
+        "订书机2"
+      ],
+      "roles": {
+        "contact": 3,
+        "parallel": 3,
+        "emphasis": 2,
+        "interrupt": 1
+      },
+      "intensity": [
+        1,
+        2
+      ],
+      "phases": [
+        "settle",
+        "semantic"
+      ],
+      "transfer": "清晰结点/锁定/分项节拍，取主瞬态与可见落点对齐。",
+      "avoid": "过短尖峰可能不够可辨；没有接触/判断任务时不机械加声。"
+    },
+    {
+      "key": "click",
+      "names": [
+        "鼠标单击",
+        "鼠标敲击声",
+        "鼠标点击声",
+        "按钮",
+        "按空格键",
+        "Kenney tile-swap"
+      ],
+      "roles": {
+        "contact": 3,
+        "notification": 2,
+        "parallel": 2,
+        "interrupt": 1
+      },
+      "intensity": [
+        1,
+        2
+      ],
+      "phases": [
+        "settle",
+        "reveal"
+      ],
+      "transfer": "选择、切换检查项或轻提示；是否真实操作/功能类比说明清楚。",
+      "avoid": "选中不等于选对；点击不能代替确认/警告/情绪；不伪造不存在的UI操作。"
+    },
+    {
+      "key": "positive",
+      "names": [
+        "任务完成",
+        "回答正确",
+        "答对",
+        "正确",
+        "Kenney tile-match"
+      ],
+      "roles": {
+        "confirmation": 3,
+        "celebration": 2,
+        "notification": 1,
+        "reveal": 1
+      },
+      "intensity": [
+        1,
+        3
+      ],
+      "phases": [
+        "semantic",
+        "settle",
+        "reveal"
+      ],
+      "transfer": "正确建议、采纳、修正结果或流程完成；结论可见时配判断，轻确认与强庆祝区分。",
+      "avoid": "纯运动/增长/放大不表示成功；避免对错误对象做奖励提示。"
+    },
+    {
+      "key": "money",
+      "names": [
+        "叮，收银机提示音1",
+        "金币"
+      ],
+      "roles": {
+        "notification": 2,
+        "confirmation": 1,
+        "emphasis": 1,
+        "reveal": 1
+      },
+      "intensity": [
+        1,
+        2
+      ],
+      "phases": [
+        "semantic",
+        "settle"
+      ],
+      "transfer": "价格、花费、回报/收益的语义提示；反讽智商税可比较但保留亏损含义。",
+      "avoid": "亏损不能听成赚钱庆祝；抽象增长不自动是金币。"
+    },
+    {
+      "key": "camera",
+      "names": [
+        "咔嚓，拍照声3",
+        "咔嚓，拍照声5",
+        "宝丽来拍照声",
+        "拍照声1",
+        "拍照声2",
+        "拍照声3",
+        "拍照声4"
+      ],
+      "roles": {
+        "snapshot": 3,
+        "emphasis": 2,
+        "contact": 1,
+        "recall": 1
+      },
+      "intensity": [
+        1,
+        2
+      ],
+      "phases": [
+        "reveal",
+        "settle"
+      ],
+      "transfer": "定格、证据截取、记住此刻；可以标记资料成为观察对象，不限真实相机。",
+      "avoid": "持续视频不每帧配快门；宝丽来可能含较长过程，不当作同长度短点。"
+    },
+    {
+      "key": "typing",
+      "names": [
+        "打字声",
+        "打字声3",
+        "打字机键盘敲击声2",
+        "机械键盘打字",
+        "机械键盘打字声",
+        "打字（字幕专用）"
+      ],
+      "roles": {
+        "typing": 3,
+        "texture": 2,
+        "acceleration": 1
+      },
+      "intensity": [
+        1,
+        2
+      ],
+      "phases": [
+        "texture",
+        "motion"
+      ],
+      "transfer": "跟随真实文字增量、输入、删除和快速处理；近同时多字作为音簇，持续动作保持可辨节奏。",
+      "avoid": "静态主字幕不响打字；停止输入后收声，不把普通回弹误当逐字。"
+    },
+    {
+      "key": "film-mechanism",
+      "names": [
+        "倒带",
+        "胶卷过卷声",
+        "胶片放映"
+      ],
+      "roles": {
+        "texture": 3,
+        "recall": 2,
+        "motion": 2,
+        "typing": 1
+      },
+      "intensity": [
+        1,
+        2
+      ],
+      "phases": [
+        "texture",
+        "motion"
+      ],
+      "transfer": "回顾/重来、资料卷页、选区连续推进、逐帧查看；连续机械质感可借用，但不冒称别的原版录音。",
+      "avoid": "静态时序示意没有真实倒带时不能乱配回退；过程结束收住。"
+    },
+    {
+      "key": "comic-downfall",
+      "names": [
+        "乌鸦飞过",
+        "呵呵",
+        "综艺尴尬背景音",
+        "韩剧搞笑配乐",
+        "落荒而逃",
+        "嘟噜噜，飞快逃跑",
+        "咚，晕倒效果音",
+        "亡音"
+      ],
+      "roles": {
+        "awkward": 3,
+        "humor": 3,
+        "collapse": 2,
+        "shock": 1,
+        "acceleration": 1
+      },
+      "intensity": [
+        1,
+        3
+      ],
+      "phases": [
+        "semantic",
+        "phrase",
+        "exit"
+      ],
+      "transfer": "尴尬、无奈、自嘲、退缩或泄气形成反差；由人物态度选择，情绪过后回到叙述。",
+      "avoid": "笑声/配乐片段可能带另一说话者；教程亡音保留来源，检查配乐旁白；不能每个停顿都嘲讽。"
+    },
+    {
+      "key": "scream",
+      "names": [
+        "土拨鼠尖叫",
+        "哇呜"
+      ],
+      "roles": {
+        "shock": 3,
+        "collapse": 3,
+        "humor": 2,
+        "emphasis": 2
+      },
+      "intensity": [
+        2,
+        3
+      ],
+      "phases": [
+        "semantic",
+        "phrase"
+      ],
+      "transfer": "夸张反应、受不了、极度意外；选择有效反应区间，保留语气反差。",
+      "avoid": "可能包含可理解的人声并抢主讲；轻微问题不必都升级成尖叫。"
+    },
+    {
+      "key": "suspense",
+      "names": [
+        "悬疑声",
+        "轰恐怖",
+        "诡异的滴水声",
+        "叮咚（紧张）",
+        "沉重心跳声"
+      ],
+      "roles": {
+        "tension": 3,
+        "question": 2,
+        "warning": 1,
+        "shock": 1,
+        "atmosphere": 1
+      },
+      "intensity": [
+        1,
+        3
+      ],
+      "phases": [
+        "phrase",
+        "semantic",
+        "texture"
+      ],
+      "transfer": "等待答案、风险揭晓前、困惑或压力；持续声用来建立情境而不只有末尾一击。",
+      "avoid": "心跳不因圆窗/放大而自动出现；轻松语气不随意恐怖化，答案揭晓后及时退。"
+    },
+    {
+      "key": "cheer",
+      "names": [
+        "人群欢呼鼓掌声1"
+      ],
+      "roles": {
+        "celebration": 3,
+        "confirmation": 2,
+        "reveal": 1
+      },
+      "intensity": [
+        2,
+        3
+      ],
+      "phases": [
+        "semantic",
+        "phrase"
+      ],
+      "transfer": "成果获得认可、夸张赞赏；人群能量作主要反应而非风声。",
+      "avoid": "原目录曾误被whoosh正则归类（欢呼含呼）；不能继承这个分类。检查旁白遮盖。"
+    },
+    {
+      "key": "water",
+      "names": [
+        "倒水声",
+        "喝水声",
+        "煮汤沸腾声"
+      ],
+      "roles": {
+        "texture": 2,
+        "atmosphere": 2,
+        "humor": 1
+      },
+      "intensity": [
+        1,
+        2
+      ],
+      "phases": [
+        "texture",
+        "semantic"
+      ],
+      "transfer": "真实物体拟音、生活停顿、沸腾/积累的内容类比；先判断画面和语义是否需要。",
+      "avoid": "不是通用转场或通用正确音；没有对象/隐喻关联不能硬贴。"
+    },
+    {
+      "key": "nature",
+      "names": [
+        "风吹树叶"
+      ],
+      "roles": {
+        "atmosphere": 3,
+        "texture": 2,
+        "awkward": 1
+      },
+      "intensity": [
+        1,
+        2
+      ],
+      "phases": [
+        "phrase",
+        "texture"
+      ],
+      "transfer": "安静、空旷、松弛、阅读环境或语境清楚的冷场对比；长声按真实区间使用。",
+      "avoid": "风的环境感不自动等于所有UI滑入；长声不能无目的铺满。"
+    },
+    {
+      "key": "speed-change",
+      "names": [
+        "嘟噜噜，变化音",
+        "突然加速"
+      ],
+      "roles": {
+        "acceleration": 3,
+        "motion": 2,
+        "humor": 2,
+        "shock": 1
+      },
+      "intensity": [
+        1,
+        3
+      ],
+      "phases": [
+        "motion",
+        "semantic"
+      ],
+      "transfer": "快速变化、拆分、急转、逃离或赶进度的节奏类比；实际动作阶段决定切片。",
+      "avoid": "稳定画面不虚构高速；不让连续声越过恢复阅读。"
+    },
+    {
+      "key": "music-phrase",
+      "names": [
+        "中华小当家配乐",
+        "前奏2",
+        "电影标题转场音效"
+      ],
+      "roles": {
+        "reveal": 2,
+        "emphasis": 2,
+        "tension": 1,
+        "humor": 1,
+        "atmosphere": 1
+      },
+      "intensity": [
+        1,
+        3
+      ],
+      "phases": [
+        "phrase",
+        "reveal"
+      ],
+      "transfer": "开场、预备、转折或短情境承托；前奏2名称不提供确切情绪，先试听再定用途。",
+      "avoid": "不把片名推断成已知乐器/情绪；长乐句可能与BGM和声冲突，保留切片边界。"
+    },
+    {
+      "key": "unresolved-wan09",
+      "names": [
+        "不顾"
+      ],
+      "roles": {
+        "emphasis": 1,
+        "contact": 1
+      },
+      "intensity": [
+        1,
+        3
+      ],
+      "phases": [
+        "semantic",
+        "settle"
+      ],
+      "transfer": "教程WAN-09标签含义不明；仅保留冲击/强调的低置信候选，先看原教程再听，不能宣称准确音色。",
+      "avoid": "禁止靠含糊名称脑补声音；未知不是不可用，也不是已认知充分。"
+    },
+    {
+      "key": "whistle",
+      "names": [
+        "口哨音"
+      ],
+      "roles": {
+        "notification": 2,
+        "humor": 2,
+        "reveal": 1,
+        "interrupt": 1
+      },
+      "intensity": [
+        1,
+        2
+      ],
+      "phases": [
+        "semantic",
+        "reveal"
+      ],
+      "transfer": "口哨可作唤起注意、调侃、轻松亮相或人物反应；以实际音高走向与语境定用途。",
+      "avoid": "不可凭口哨名称认定赞赏或挑衅；可能改变主讲态度，先听。"
+    },
+    {
+      "key": "moving-impact",
+      "names": [
+        "快速移动碰撞"
+      ],
+      "roles": {
+        "motion": 3,
+        "contact": 3,
+        "shock": 2,
+        "emphasis": 2,
+        "collapse": 1
+      },
+      "intensity": [
+        2,
+        3
+      ],
+      "phases": [
+        "motion",
+        "settle",
+        "semantic"
+      ],
+      "transfer": "一条录音可能有移动起势和碰撞结点，拆分职责后可表现冲撞、突然打击或强强调。",
+      "avoid": "不把整条首尾同时堆到单一落点；检查主瞬态与真实动作对齐。"
+    },
+    {
+      "key": "question-reaction",
+      "names": [
+        "疑问-啊？"
+      ],
+      "roles": {
+        "question": 3,
+        "shock": 2,
+        "humor": 2,
+        "interrupt": 1
+      },
+      "intensity": [
+        1,
+        3
+      ],
+      "phases": [
+        "semantic"
+      ],
+      "transfer": "疑问、反问、不解或意外反应；结合人物语气可作心理旁白。",
+      "avoid": "含人声可能造成第二说话者，不盖住关键否定或被误听为主讲话。"
+    }
+  ]
+}

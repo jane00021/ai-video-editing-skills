@@ -1,0 +1,4 @@
+interface:
+  display_name: "动效复刻教练"
+  short_description: "逐步任务卡带领原素材复现、动作测量、编码对照与三组一批返工"
+  default_prompt: "使用 $motion-replica-coach 复刻我提供的新视频，先观察完整视频，再完成第一批三组的原素材基准与同钟对照。"

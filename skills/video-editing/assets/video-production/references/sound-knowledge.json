@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-13",
+  "runtimeManifestSha256": "3ff5f36c9d4b232659ddd88f4d22f3f01d313884e5a22190bda7a07a235333fa",
+  "judgmentInputHashes": {
+    "families": "e2500e8293ed9f8dbd22a76c3175034c0c1e53694439e3eb69e9b07f2cb98fde",
+    "humanAnnotations": "7ac95e45b04a5c19ea9b867cb1d89603f07fd8e6d97b5fc81a7d6f34972e8fdd"
+  },
+  "assetIdentity": [],
+  "roleDefinitions": {
+    "emphasis": [
+      "强调",
+      "重点",
+      "重音",
+      "突出"
+    ],
+    "shock": [
+      "震惊",
+      "惊讶",
+      "意外",
+      "反转"
+    ],
+    "collapse": [
+      "崩溃",
+      "受挫",
+      "踩坑",
+      "泄气"
+    ],
+    "warning": [
+      "警告",
+      "告诫",
+      "禁止",
+      "错误"
+    ],
+    "confirmation": [
+      "正确",
+      "确认",
+      "采纳",
+      "完成"
+    ],
+    "reveal": [
+      "揭晓",
+      "亮相",
+      "发现",
+      "惊喜"
+    ],
+    "question": [
+      "疑问",
+      "困惑",
+      "犹豫"
+    ],
+    "awkward": [
+      "尴尬",
+      "冷场",
+      "无奈"
+    ],
+    "humor": [
+      "幽默",
+      "调侃",
+      "滑稽"
+    ],
+    "celebration": [
+      "庆祝",
+      "赞赏",
+      "欢呼"
+    ],
+    "tension": [
+      "紧张",
+      "悬疑",
+      "等待"
+    ],
+    "motion": [
+      "移动",
+      "滑入",
+      "展开",
+      "推进"
+    ],
+    "focus": [
+      "聚焦",
+      "收束",
+      "暗角",
+      "吸入"
+    ],
+    "bounce": [
+      "弹性",
+      "回弹",
+      "挤压"
+    ],
+    "contact": [
+      "接触",
+      "落稳",
+      "落定",
+      "碰撞"
+    ],
+    "parallel": [
+      "并列",
+      "枚举",
+      "分类",
+      "逐项"
+    ],
+    "typing": [
+      "逐字",
+      "打字",
+      "输入",
+      "书写"
+    ],
+    "texture": [
+      "持续过程",
+      "机械节奏",
+      "连续推进"
+    ],
+    "recall": [
+      "回顾",
+      "倒带",
+      "回忆",
+      "重来"
+    ],
+    "atmosphere": [
+      "氛围",
+      "环境",
+      "放松",
+      "空旷"
+    ],
+    "interrupt": [
+      "打断",
+      "消音",
+      "截停"
+    ],
+    "acceleration": [
+      "加速",
+      "逃跑",
+      "赶快"
+    ],
+    "notification": [
+      "提示",
+      "通知",
+      "提醒"
+    ],
+    "snapshot": [
+      "定格",
+      "证据",
+      "截图",
+      "展示照片"
+    ]
+  },
+  "sourceEvidence": [
+    {
+      "id": "tutorial-map",
+      "path": "resources/sfx/动作音效映射.json",
+      "sha256": "fa0cda17e8d9776bfa0f847f8813d27cea91fa40c8364e3a73fe94db97f4374a",
+      "available": true
+    },
+    {
+      "id": "human-roles",
+      "path": "resources/sfx/user-semantic-annotations.json",
+      "sha256": "7ac95e45b04a5c19ea9b867cb1d89603f07fd8e6d97b5fc81a7d6f34972e8fdd",
+      "available": true
+    }
+  ],
+  "profiles": [],
+  "approvedUses": [],
+  "coverage": {
+    "runtimeAssets": 0,
+    "profiles": 0,
+    "unresolved": [],
+    "approvedEventRecords": 0,
+    "assetsUsedInApprovedFilm": 0,
+    "directListening": false
+  },
+  "scope": "Full current runtime candidate understanding, evidence, estimated temporal features and transfer hypotheses. It is not automatic scoring, whole-library auditory recognition or new-film approval."
+}

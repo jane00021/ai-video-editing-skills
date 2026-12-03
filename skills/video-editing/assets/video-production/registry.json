@@ -1,0 +1,7 @@
+{
+  "schemaVersion": "1.0",
+  "productionVersion": "1.5.1",
+  "styles": {},
+  "resourceBindings": "resources.json",
+  "testCasesIncluded": false
+}

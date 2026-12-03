@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reusable style pack; design and episode evidence stay outside",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "styleId",
+    "version",
+    "displayName",
+    "status",
+    "roles",
+    "visualTokens",
+    "editingPreferences",
+    "workflow",
+    "designIdentity"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0"
+    },
+    "styleId": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{1,63}$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "roles": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "visualTokens": {
+      "type": "object",
+      "required": [
+        "palette"
+      ]
+    },
+    "editingPreferences": {
+      "type": "object"
+    },
+    "status": {
+      "type": "object",
+      "required": [
+        "visual",
+        "newEpisode"
+      ]
+    },
+    "workflow": {
+      "type": "object"
+    },
+    "designIdentity": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    }
+  },
+  "not": {
+    "anyOf": [
+      {
+        "required": [
+          "nativeMapping"
+        ]
+      },
+      {
+        "required": [
+          "transcript"
+        ]
+      },
+      {
+        "required": [
+          "cues"
+        ]
+      },
+      {
+        "required": [
+          "events"
+        ]
+      },
+      {
+        "required": [
+          "demoPresenter"
+        ]
+      },
+      {
+        "required": [
+          "trialOutputs"
+        ]
+      },
+      {
+        "required": [
+          "groupSequence"
+        ]
+      }
+    ]
+  }
+}

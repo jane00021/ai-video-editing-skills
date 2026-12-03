@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "workspace": ".",
+  "motion": {
+    "catalog": "resources/motion/catalog.json",
+    "server": "resources/motion/serve.py",
+    "extensions": "resources/motion/extensions/catalog.json",
+    "inspectionUrl": "http://127.0.0.1:8899/"
+  },
+  "fonts": {
+    "manifest": "resources/fonts/manifest.json",
+    "root": "resources/fonts",
+    "supplementaryRoots": []
+  },
+  "sfx": {
+    "root": "resources/sfx",
+    "manifest": "resources/sfx/runtime-assets.json",
+    "mixer": "resources/sfx/mix.py",
+    "userSourceRoot": "resources/sfx",
+    "upstreamRoot": "resources/sfx"
+  },
+  "bgm": {
+    "root": "resources/bgm"
+  },
+  "tools": [
+    "python",
+    "ffmpeg",
+    "ffprobe"
+  ],
+  "soundKnowledge": "references/sound-knowledge.json",
+  "productionRoot": "."
+}

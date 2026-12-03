@@ -1,0 +1,41 @@
+{
+  "id": "portrait-speech-established-v1",
+  "status": "User-requested reuse of established Xiaolin portrait speech placement; not official platform measurement",
+  "canvasReference": [
+    540,
+    960
+  ],
+  "safeRect": [
+    0.05,
+    0.08,
+    0.95,
+    0.85
+  ],
+  "speechBand": [
+    0.07407407407407407,
+    0.70625,
+    0.9259259259259259,
+    0.7604166666666666
+  ],
+  "speechBandMode": "hard",
+  "speechAnchor": [
+    0.5,
+    0.7145833333333333
+  ],
+  "targetInkTopNormalized": 0.7145833333333333,
+  "inkPaddingNormalizedToWidth": 0.002,
+  "visibleAlphaThreshold": 8,
+  "maxSpeechLines": 2,
+  "uiEvidence": {
+    "measured": false,
+    "source": "User-established placement; actual app overlay not remeasured"
+  },
+  "placementSource": {
+    "path": "example/local-path",
+    "sha256": "64c7a4afd48d09d054051ae95de66220d24713f9ee2c371ee98e2d3b9aa5b289",
+    "runtimePath": "example/local-path",
+    "runtimeSha256": "6aaf31dbb1330392310dbf334fc9614ebef86d98bd0a60cac899edb1713173a4"
+  },
+  "scope": "Main speech only uses established band. Auxiliary/document text uses broad safeRect and native geometry. Font, fill, emphasis, shadow, material remain selected-style roles.",
+  "overridePolicy": "Current explicit user placement override or measured UI calibration can update per-run policy with rationale; layout inconvenience is not authorization."
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0",
+  "firstUserDeliverable": "panel-review",
+  "defaultStop": "panel-review",
+  "transitions": [
+    [
+      "input-collected",
+      "evidence-recorded"
+    ],
+    [
+      "evidence-recorded",
+      "resources-bound"
+    ],
+    [
+      "resources-bound",
+      "profile-drafted"
+    ],
+    [
+      "profile-drafted",
+      "native-mapped"
+    ],
+    [
+      "native-mapped",
+      "micro-rendered"
+    ],
+    [
+      "micro-rendered",
+      "panel-validated"
+    ],
+    [
+      "panel-validated",
+      "panel-review"
+    ],
+    [
+      "panel-review",
+      "panel-revision"
+    ],
+    [
+      "panel-revision",
+      "panel-validated"
+    ],
+    [
+      "panel-review",
+      "panel-approved"
+    ],
+    [
+      "panel-approved",
+      "pilot-rendered"
+    ],
+    [
+      "pilot-rendered",
+      "pilot-review"
+    ],
+    [
+      "pilot-review",
+      "style-baseline-approved"
+    ]
+  ],
+  "gates": {
+    "resources-bound": [
+      "resourceCheck",
+      "catalogAudit"
+    ],
+    "panel-validated": [
+      "styleProfile",
+      "observations",
+      "nativeGroupPlan",
+      "microReceipt",
+      "qa",
+      "panelManifest",
+      "resourceCheck",
+      "background-and-type visual evidence: pure fields, native composition, no unauthorized caption backing, real font roles"
+    ],
+    "panel-review": [
+      "validate_panel passed",
+      "show stable HTML",
+      "stop for user feedback"
+    ],
+    "panel-approved": [
+      "explicit user approval of panel artifact and scoped parts"
+    ],
+    "pilot-rendered": [
+      "current user workflow: panel confirmed + actual inputs ->30s pilot, or explicit scope override",
+      "panel approval or explicit override",
+      "real native renders and receipt",
+      "full-recording context and current beat-sheet decisions",
+      "shared sound knowledge bootstrap and current sound decisions for scored pilot",
+      "encoded phase, neighbor, reading and audio review scope"
+    ],
+    "pilot-review": [
+      "deliver actual30s or complete-clause boundary explained",
+      "wait for user review unless explicit broader authorization"
+    ]
+  },
+  "revisionRule": "Preserve complete panel chapters and stable URL; update all affected assets/profile/receipts, save previous artifact hashes",
+  "scopeRule": "This state graph is not authorization. Explicit user scope and existing authorization prevail; do not create extra micro-approval gates.",
+  "defaultPilotSeconds": 30,
+  "afterPanelApproval": "If actual recording/materials are available, proceed to30s pilot under user standing workflow, then pilot-review. Do not start work on a skill-only update."
+}

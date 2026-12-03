@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "authoringSource": "example/local-path",
+  "files": {
+    "CONTINUATION.md": "48f540d96282a9171ae7602156e5f239590baad5c9cf8ab6973883956fccea67",
+    "methods.json": "77a1d0c86235d0870e9cad6010bef566c1dc0aec08b8bbc6311511e45026832f",
+    "decision-record.template.json": "0e9893144f67bf90e26e6d45e4ace8c72586431b87966ea043d22e693ef1eab8",
+    "paper-transfer.json": "1415343762f57927134ce69f8d4d54bd7b54419a32544666a55fac63cb9046aa",
+    "index.html": "12972a6d5336752ceaf19a567cee9ba23fcb47f71a19a8d485160f268475eebf",
+    "style.css": "6095ca7a28d83f793dc8cc54a18df0ac933349e09e3eb7e58f659f7c208115d2"
+  },
+  "scope": "editorial judgement; no style tokens or new approval gates",
+  "evidence": "tutorial support, inference and paper transfer remain distinct"
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "state",
+    "styleId",
+    "styleVersion",
+    "styleProfileSha256",
+    "methodVersion",
+    "requestedScope",
+    "source",
+    "currentFilmApproved"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 2
+    },
+    "state": {
+      "type": "string"
+    },
+    "requestedScope": {
+      "enum": [
+        "full",
+        "pilot",
+        "revision"
+      ]
+    },
+    "currentFilmApproved": {
+      "type": "boolean"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256"
+      ]
+    },
+    "materials": {
+      "type": "array"
+    }
+  }
+}

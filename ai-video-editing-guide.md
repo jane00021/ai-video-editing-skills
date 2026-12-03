@@ -133,6 +133,14 @@
 
 ## 对应的五个 Skill
 
+如果你的 Agent 支持 Skills CLI，可以从这个 GitHub 仓库直接安装，再按本期需要选择 Skill。
+
+```bash
+npx skills add jane00021/ai-video-editing-skills
+```
+
+[浏览五个 Skill 的源码目录](skills/)。
+
 | Skill | 用途 | 领取 |
 | --- | --- | --- |
 | `motion-replication-pipeline` | 参考画面与字幕动效拆解、可编辑重建和换内容 | [下载 ZIP](https://github.com/jane00021/ai-video-editing-skills/releases/download/v1.0.0/motion-replication-pipeline.zip) · 原公开包，仅限非商用 |
