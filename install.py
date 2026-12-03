@@ -82,6 +82,17 @@ def filesystem_path(path):
     return Path("\\\\?\\" + value)
 
 
+def place_installation_notes(staged):
+    common = staged / "INSTALL.md"
+    for name in ("video-style-extraction", "video-editing"):
+        skill = staged / name
+        shutil.copyfile(common, skill / "references/public-install.md")
+        entry = skill / "SKILL.md"
+        notes = entry.read_text(encoding="utf-8")
+        entry.write_text(notes.replace("(../INSTALL.md)", "(references/public-install.md)"),
+                         encoding="utf-8", newline="\n")
+
+
 def install(skills_dir, staged):
     pending = []
     for relative in TARGETS:
@@ -133,6 +144,7 @@ def main():
                     raise FileNotFoundError(f"缺少 {name}/SKILL.md")
             if not (staged / TARGETS[-1] / "runtime-manifest.json").is_file():
                 raise FileNotFoundError("共享制作底座缺少版本清单")
+            place_installation_notes(staged)
             install(root, staged)
     finally:
         lock.unlink()
